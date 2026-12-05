@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "compressioncraft:block/auto_compressor"
+    }
+  }
+}

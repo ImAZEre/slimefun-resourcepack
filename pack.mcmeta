@@ -1,6 +1,6 @@
 {
   "pack": {
-    "description": "Combined Slimefun NeoForge resource pack for Minecraft 26.3 (scaffold)",
+    "description": "Combined Slimefun NeoForge resource pack for Minecraft 26.3 (official MIT + addon placeholders)",
     "min_format": [97, 1],
     "max_format": 97
   }

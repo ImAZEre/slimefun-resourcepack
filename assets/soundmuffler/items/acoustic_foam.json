@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "soundmuffler:item/acoustic_foam"
+  }
+}

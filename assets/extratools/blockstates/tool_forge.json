@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "extratools:block/tool_forge"
+    }
+  }
+}

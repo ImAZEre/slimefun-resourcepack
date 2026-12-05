@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "simpleutils:block/block_breaker"
+    }
+  }
+}

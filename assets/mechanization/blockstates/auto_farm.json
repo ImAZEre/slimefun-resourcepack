@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "mechanization:block/auto_farm"
+    }
+  }
+}

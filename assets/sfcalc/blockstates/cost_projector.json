@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "sfcalc:block/cost_projector"
+    }
+  }
+}

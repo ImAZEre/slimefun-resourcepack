@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "mechanization:block/heavy_water_reactor_cell"
+    }
+  }
+}

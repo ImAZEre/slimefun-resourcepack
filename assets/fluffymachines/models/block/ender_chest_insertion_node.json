@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "fluffymachines:item/ender_chest_insertion_node"
+  }
+}

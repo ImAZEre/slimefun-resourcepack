@@ -2,8 +2,6 @@
 
 Combined Minecraft **Java Edition** resource pack for the Slimefun NeoForge mods targeting **Minecraft 26.3**.
 
-This repository is a **scaffold**: valid pack layout and documentation only. Third-party textures and models are **not** vendored yet.
-
 ## Target version
 
 | Field | Value |
@@ -12,36 +10,53 @@ This repository is a **scaffold**: valid pack layout and documentation only. Thi
 | Resource pack format | **97.1** |
 | `pack.mcmeta` | `min_format: [97, 1]`, `max_format: 97` |
 
-`pack_format` / `supported_formats` are omitted on purpose: this pack only targets the post-1.21.9 format range (26.3).
+## What is included
+
+1. **Official Slimefun Resourcepack (MIT)** textures under `assets/slimefun/`, adapted to 26.3 `items/` + `models/item` definitions.
+2. **Coverage for every registered NeoForge item/block** in `slimefun-addons-neoforge` (Wave 1–3 + Mechanization) and core bridge samples — each gets `assets/<modid>/items/<path>.json`, `models/item`, and a texture.
+3. **Procedural placeholders** where redistributable art is unavailable (ARR packs are not vendored).
+
+See `THIRD_PARTY.md` and `generated/inventory.json` for license notes and counts.
 
 ## Layout
 
 ```
 pack.mcmeta
+pack.png
 assets/
-  minecraft/models/item/    # vanilla overrides (empty)
-  minecraft/textures/item/
-  slimefun/models/item/     # Slimefun / addon assets (empty)
-  slimefun/textures/item/
+  slimefun/{items,models,textures,blockstates}/
+  <addon-modid>/{items,models,textures,blockstates}/
+generated/
+  inventory.json
+  covered-ids.txt
+tools/
+  generate_pack.py
+  validate_pack.py
 ```
 
-Empty directories are kept with `.gitkeep` so the tree is tracked before assets land.
+NeoForge registers real items as `<modid>:<path>`. Clients resolve `item_model` → `assets/<modid>/items/<path>.json` → `models/…` → textures. No vanilla `custom_model_data` overrides are required for mod items.
 
-## Planned merge sources
+## Regenerate
 
-Do **not** bulk-download these into the repo until licenses are cleared and size limits are acceptable. Prefer original authors' terms, attribution, and any redistributable subsets.
+Requires sibling checkouts (or edit paths in the script):
 
-| Source | Link | License (as published) | Notes |
-| --- | --- | --- | --- |
-| **To Infinity** | [modrinth.com/resourcepack/to-infinity](https://modrinth.com/resourcepack/to-infinity) | **ARR** (All Rights Reserved) | Racingsky. Do not vendor without permission. |
-| **EpicTech: Slimefun Chronicles** | [CurseForge](https://www.curseforge.com/minecraft/texture-packs/epictech-slimefun-chronicles) | **All Rights Reserved** | MechanicalOdyssey. OptiFine/CIT-oriented; do not vendor without permission. |
-| **Official Slimefun Resourcepack** | [github.com/Slimefun/Resourcepack](https://github.com/Slimefun/Resourcepack) | **MIT** | Safe candidate to merge (keep copyright notice). Older `pack_format`; needs 26.3 adaptation. |
+- `/agent/repos/slimefun-addons-neoforge`
+- `/agent/repos/slimefun4-neoforge`
+- Official pack clone at `/tmp/slimefun-official-pack` (MIT)
 
-When merging is authorized:
+```bash
+pip install pillow
+python3 tools/generate_pack.py
+python3 tools/validate_pack.py
+```
 
-1. Record attribution and license files under something like `licenses/` or `THIRD_PARTY.md`.
-2. Adapt models/textures to Minecraft 26.3 item model / pack format rules.
-3. Prefer NeoForge-friendly namespaces (`slimefun`, addon ids) over legacy plugin CIT-only paths where possible.
+## Planned merge sources (not vendored)
+
+| Source | License | Status |
+| --- | --- | --- |
+| **To Infinity** | ARR | Gap — client optional; not in this repo |
+| **EpicTech: Slimefun Chronicles** | ARR | Gap — client optional; not in this repo |
+| **Official Slimefun Resourcepack** | MIT | Merged (textures + 26.3 models) |
 
 ## Sibling repos
 
@@ -50,4 +65,4 @@ When merging is authorized:
 
 ## Status
 
-WIP scaffold — structure + docs only.
+Playable coverage pack: official MIT core art + full registered-ID placeholders for addons/Mechanization.

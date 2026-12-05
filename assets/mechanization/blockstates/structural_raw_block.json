@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "mechanization:block/structural_raw_block"
+    }
+  }
+}

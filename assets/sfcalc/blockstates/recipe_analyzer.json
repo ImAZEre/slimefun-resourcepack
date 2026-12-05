@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "sfcalc:block/recipe_analyzer"
+    }
+  }
+}

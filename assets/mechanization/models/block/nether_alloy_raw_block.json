@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "mechanization:item/nether_alloy_raw_block"
+  }
+}

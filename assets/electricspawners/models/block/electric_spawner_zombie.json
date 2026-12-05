@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "electricspawners:item/electric_spawner_zombie"
+  }
+}

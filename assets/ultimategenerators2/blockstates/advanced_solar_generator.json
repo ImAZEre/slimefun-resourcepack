@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "ultimategenerators2:block/advanced_solar_generator"
+    }
+  }
+}

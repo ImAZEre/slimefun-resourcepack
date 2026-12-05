@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "coloredenderchests:block/ender_chest_linker"
+    }
+  }
+}

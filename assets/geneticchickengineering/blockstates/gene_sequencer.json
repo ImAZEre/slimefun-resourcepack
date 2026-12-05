@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "geneticchickengineering:block/gene_sequencer"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "dynatech:item/wireless_energy_bank"
+  }
+}

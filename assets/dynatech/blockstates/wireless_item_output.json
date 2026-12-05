@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "dynatech:block/wireless_item_output"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "betternucleargenerator:block/fuel_enricher"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+#!/usr/bin/env python3
+"""Validate generated pack integrity for CI."""
+
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+ASSETS = ROOT / "assets"
+
+
+def main() -> int:
+    errors: list[str] = []
+    meta = json.loads((ROOT / "pack.mcmeta").read_text(encoding="utf-8"))
+    pack = meta.get("pack", {})
+    if pack.get("min_format") != [97, 1] or pack.get("max_format") != 97:
+        errors.append(f"Unexpected pack.mcmeta format fields: {pack}")
+
+    inventory = ROOT / "generated" / "inventory.json"
+    if not inventory.is_file():
+        errors.append("missing generated/inventory.json — run tools/generate_pack.py")
+    else:
+        data = json.loads(inventory.read_text(encoding="utf-8"))
+        counts = data.get("counts", {})
+        if counts.get("official_items", 0) < 200:
+            errors.append(f"official_items too low: {counts.get('official_items')}")
+        if counts.get("addon_registered_items", 0) < 1000:
+            errors.append(f"addon_registered_items too low: {counts.get('addon_registered_items')}")
+
+    json_files = list(ASSETS.rglob("*.json"))
+    if len(json_files) < 1000:
+        errors.append(f"too few asset JSON files: {len(json_files)}")
+
+    for path in json_files:
+        try:
+            json.loads(path.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as exc:
+            errors.append(f"invalid JSON {path.relative_to(ROOT)}: {exc}")
+
+    # Every items/*.json should point at an existing models/*.json
+    for item_def in ASSETS.rglob("items/**/*.json"):
+        # path assets/<ns>/items/<id>.json
+        try:
+            rel = item_def.relative_to(ASSETS)
+            ns = rel.parts[0]
+            data = json.loads(item_def.read_text(encoding="utf-8"))
+            model = data["model"]["model"]  # ns:item/...
+            if ":" not in model:
+                errors.append(f"{item_def}: model missing namespace")
+                continue
+            mns, mpath = model.split(":", 1)
+            model_file = ASSETS / mns / "models" / f"{mpath}.json"
+            if not model_file.is_file():
+                errors.append(f"missing model for {item_def.relative_to(ROOT)} -> {model}")
+        except Exception as exc:  # noqa: BLE001
+            errors.append(f"{item_def.relative_to(ROOT)}: {exc}")
+
+    if errors:
+        print("VALIDATION FAILED")
+        for e in errors[:50]:
+            print(" -", e)
+        if len(errors) > 50:
+            print(f" ... and {len(errors) - 50} more")
+        return 1
+
+    print(
+        "OK:",
+        len(json_files),
+        "json files;",
+        "inventory counts",
+        json.loads(inventory.read_text())["counts"],
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
