@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "mechanization:block/unlimited_storage_unit"
+    }
+  }
+}

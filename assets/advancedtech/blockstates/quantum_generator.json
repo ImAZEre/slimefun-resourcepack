@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "advancedtech:block/quantum_generator"
+    }
+  }
+}

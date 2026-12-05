@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "betternucleargenerator:block/nuclear_reactor"
+    }
+  }
+}

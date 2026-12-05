@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "slimefun:item/multiblocks/enhanced_crafting_table"
+  }
+}

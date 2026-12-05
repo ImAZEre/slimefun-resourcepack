@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "galactifun:item/advanced_processing_unit"
+  }
+}

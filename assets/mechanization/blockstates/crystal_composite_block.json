@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "mechanization:block/crystal_composite_block"
+    }
+  }
+}

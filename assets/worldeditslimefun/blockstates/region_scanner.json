@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "worldeditslimefun:block/region_scanner"
+    }
+  }
+}

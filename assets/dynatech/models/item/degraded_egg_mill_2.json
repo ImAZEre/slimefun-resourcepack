@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "dynatech:item/degraded_egg_mill_2"
+  }
+}

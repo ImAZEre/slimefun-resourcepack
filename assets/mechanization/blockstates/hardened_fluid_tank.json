@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "mechanization:block/hardened_fluid_tank"
+    }
+  }
+}

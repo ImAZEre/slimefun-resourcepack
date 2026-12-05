@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "fluffymachines:block/ender_chest_insertion_node"
+    }
+  }
+}

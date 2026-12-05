@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "supreme:block/lumium_generator"
+    }
+  }
+}
