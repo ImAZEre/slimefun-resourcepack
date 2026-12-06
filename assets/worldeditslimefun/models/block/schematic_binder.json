@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "worldeditslimefun:item/schematic_binder"
+    "all": "worldeditslimefun:misc/schematic_binder"
   }
 }

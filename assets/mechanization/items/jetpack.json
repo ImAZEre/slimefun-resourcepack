@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/jetpack"
+    "model": "mechanization:misc/jetpack"
   }
 }

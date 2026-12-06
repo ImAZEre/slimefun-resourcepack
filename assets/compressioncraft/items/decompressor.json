@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "compressioncraft:item/decompressor"
+    "model": "compressioncraft:machines/decompressor"
   }
 }

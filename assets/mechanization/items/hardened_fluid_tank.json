@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/hardened_fluid_tank"
+    "model": "mechanization:misc/hardened_fluid_tank"
   }
 }

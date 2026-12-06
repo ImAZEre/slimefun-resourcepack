@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "slimefunorechunks:item/chunk_grinder"
+    "model": "slimefunorechunks:machines/chunk_grinder"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/dragon_fruit"
+    "model": "exotic_garden:fruits/dragon_fruit"
   }
 }

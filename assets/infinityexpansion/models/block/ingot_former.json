@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "infinityexpansion:item/ingot_former"
+    "all": "infinityexpansion:materials/ingot_former"
   }
 }

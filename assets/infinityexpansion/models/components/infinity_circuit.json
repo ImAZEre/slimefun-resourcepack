@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "infinityexpansion:components/infinity_circuit"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "supreme:item/adamantium_capacitor"
+    "all": "supreme:misc/adamantium_capacitor"
   }
 }

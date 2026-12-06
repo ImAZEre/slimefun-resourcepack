@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fluffymachines:item/scythe"
+    "model": "fluffymachines:tools/scythe"
   }
 }

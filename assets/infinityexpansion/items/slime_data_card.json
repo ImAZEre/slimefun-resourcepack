@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/slime_data_card"
+    "model": "infinityexpansion:mob_simulation/slime_data_card"
   }
 }

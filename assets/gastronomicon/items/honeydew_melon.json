@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/honeydew_melon"
+    "model": "gastronomicon:misc/honeydew_melon"
   }
 }

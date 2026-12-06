@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fnamplifications:item/amplifier_station"
+    "model": "fnamplifications:misc/amplifier_station"
   }
 }

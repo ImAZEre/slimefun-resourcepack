@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "coloredenderchests:item/linked_pearl"
+    "model": "coloredenderchests:materials/linked_pearl"
   }
 }

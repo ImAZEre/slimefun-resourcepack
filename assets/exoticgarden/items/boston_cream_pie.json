@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/boston_cream_pie"
+    "model": "exotic_garden:foods/boston_cream_pie"
   }
 }

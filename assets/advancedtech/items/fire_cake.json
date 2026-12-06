@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "advancedtech:item/fire_cake"
+    "model": "advancedtech:foods/fire_cake"
   }
 }

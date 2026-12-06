@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/electric_motor_frame"
+    "model": "foxymachines:machines/electric_motor_frame"
   }
 }

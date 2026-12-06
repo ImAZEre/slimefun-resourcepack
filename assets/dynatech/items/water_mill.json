@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/water_mill"
+    "model": "dynatech:machines/water_mill"
   }
 }

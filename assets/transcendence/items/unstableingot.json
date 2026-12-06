@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "transcendence:item/unstableingot"
+    "model": "transcendence:materials/unstableingot"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "betternucleargenerator:item/uranium_pellet"
+    "model": "betternucleargenerator:materials/uranium_pellet"
   }
 }

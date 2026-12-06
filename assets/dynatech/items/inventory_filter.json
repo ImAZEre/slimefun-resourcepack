@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/inventory_filter"
+    "model": "dynatech:misc/inventory_filter"
   }
 }

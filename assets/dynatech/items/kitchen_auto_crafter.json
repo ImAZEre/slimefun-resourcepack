@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/kitchen_auto_crafter"
+    "model": "dynatech:machines/kitchen_auto_crafter"
   }
 }

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/reinforced_structural_block"
+    "all": "mechanization:misc/reinforced_structural_block"
   }
 }

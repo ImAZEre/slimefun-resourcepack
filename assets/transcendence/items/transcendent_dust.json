@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "transcendence:item/transcendent_dust"
+    "model": "transcendence:materials/transcendent_dust"
   }
 }

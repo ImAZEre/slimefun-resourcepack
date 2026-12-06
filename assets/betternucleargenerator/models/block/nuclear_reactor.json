@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "betternucleargenerator:item/nuclear_reactor"
+    "all": "betternucleargenerator:machines/nuclear_reactor"
   }
 }

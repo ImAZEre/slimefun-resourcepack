@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "slimefunwarfare:item/explosive_dust"
+    "model": "slimefunwarfare:materials/explosive_dust"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/fermented_mash"
+    "model": "gastronomicon:misc/fermented_mash"
   }
 }

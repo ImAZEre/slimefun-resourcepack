@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/improvement_core"
+    "model": "foxymachines:materials/improvement_core"
   }
 }

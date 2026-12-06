@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/copper_rod"
+    "model": "mechanization:materials/copper_rod"
   }
 }

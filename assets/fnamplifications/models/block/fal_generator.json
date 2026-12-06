@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "fnamplifications:item/fal_generator"
+    "all": "fnamplifications:machines/fal_generator"
   }
 }

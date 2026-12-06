@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fluffymachines:item/ancient_book"
+    "model": "fluffymachines:misc/ancient_book"
   }
 }

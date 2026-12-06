@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/deluxe_cheeseburger"
+    "model": "exotic_garden:foods/deluxe_cheeseburger"
   }
 }

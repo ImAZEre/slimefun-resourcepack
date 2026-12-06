@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fastmachines:item/stacked_ancient_pedestal"
+    "model": "fastmachines:misc/stacked_ancient_pedestal"
   }
 }

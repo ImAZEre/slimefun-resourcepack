@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "infinityexpansion:item/cobble_press"
+    "all": "infinityexpansion:machines/cobble_press"
   }
 }

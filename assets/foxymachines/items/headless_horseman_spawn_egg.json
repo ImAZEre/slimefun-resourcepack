@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/headless_horseman_spawn_egg"
+    "model": "foxymachines:misc/headless_horseman_spawn_egg"
   }
 }

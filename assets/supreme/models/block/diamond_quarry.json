@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "supreme:item/diamond_quarry"
+    "all": "supreme:machines/diamond_quarry"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/soybeans"
+    "model": "gastronomicon:misc/soybeans"
   }
 }

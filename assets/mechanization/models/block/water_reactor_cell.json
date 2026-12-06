@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/water_reactor_cell"
+    "all": "mechanization:machines/water_reactor_cell"
   }
 }

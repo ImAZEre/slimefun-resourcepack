@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "betternucleargenerator:item/super_freezer"
+    "model": "betternucleargenerator:misc/super_freezer"
   }
 }

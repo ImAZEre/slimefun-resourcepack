@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/titanium_chestplate"
+    "model": "supreme:armor/titanium_chestplate"
   }
 }

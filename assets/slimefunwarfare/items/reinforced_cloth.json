@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "slimefunwarfare:item/reinforced_cloth"
+    "model": "slimefunwarfare:misc/reinforced_cloth"
   }
 }

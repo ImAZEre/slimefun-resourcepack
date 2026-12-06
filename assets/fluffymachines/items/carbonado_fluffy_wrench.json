@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fluffymachines:item/carbonado_fluffy_wrench"
+    "model": "fluffymachines:wrenches/carbonado_fluffy_wrench"
   }
 }

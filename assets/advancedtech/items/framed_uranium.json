@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "advancedtech:item/framed_uranium"
+    "model": "advancedtech:misc/framed_uranium"
   }
 }

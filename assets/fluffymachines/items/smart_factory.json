@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fluffymachines:item/smart_factory"
+    "model": "fluffymachines:machines/smart_factory"
   }
 }

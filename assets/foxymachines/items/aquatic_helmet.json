@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/aquatic_helmet"
+    "model": "foxymachines:armor/aquatic_helmet"
   }
 }

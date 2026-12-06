@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/advanced_anvil"
+    "model": "infinityexpansion:misc/advanced_anvil"
   }
 }

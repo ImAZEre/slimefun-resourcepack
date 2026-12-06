@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "dynatech:machines/degraded_wind_mill"
+  }
+}

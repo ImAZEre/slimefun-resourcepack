@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/gear_fabricator"
+    "model": "supreme:machines/gear_fabricator"
   }
 }

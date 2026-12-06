@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/soy_sauce"
+    "model": "gastronomicon:foods/soy_sauce"
   }
 }

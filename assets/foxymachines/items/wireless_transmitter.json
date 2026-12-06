@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/wireless_transmitter"
+    "model": "foxymachines:misc/wireless_transmitter"
   }
 }

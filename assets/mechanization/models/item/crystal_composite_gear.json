@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "mechanization:item/crystal_composite_gear"
-  }
-}

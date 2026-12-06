@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/marmalade_sandwich"
+    "model": "gastronomicon:foods/marmalade_sandwich"
   }
 }

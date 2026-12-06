@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/steel_pot"
+    "model": "gastronomicon:misc/steel_pot"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/diamond_singularity"
+    "model": "infinityexpansion:singularities/diamond_singularity"
   }
 }

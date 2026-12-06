@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "dynatech:item/bandaid_manager"
+    "all": "dynatech:misc/bandaid_manager"
   }
 }

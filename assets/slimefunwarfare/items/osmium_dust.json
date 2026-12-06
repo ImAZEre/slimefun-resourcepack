@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "slimefunwarfare:item/osmium_dust"
+    "model": "slimefunwarfare:resources/osmium_dust"
   }
 }

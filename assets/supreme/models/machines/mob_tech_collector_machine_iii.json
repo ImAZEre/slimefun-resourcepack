@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "supreme:machines/mob_tech_collector_machine_iii"
+  }
+}

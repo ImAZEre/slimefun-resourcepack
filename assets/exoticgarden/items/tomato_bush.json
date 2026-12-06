@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/tomato_bush"
+    "model": "exotic_garden:fruits/tomato_bush"
   }
 }

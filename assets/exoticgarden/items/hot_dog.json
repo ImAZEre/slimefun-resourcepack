@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/hot_dog"
+    "model": "exotic_garden:foods/hot_dog"
   }
 }

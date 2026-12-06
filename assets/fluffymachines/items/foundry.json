@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fluffymachines:item/foundry"
+    "model": "fluffymachines:multiblocks/foundry"
   }
 }

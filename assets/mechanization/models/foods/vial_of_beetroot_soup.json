@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mechanization:foods/vial_of_beetroot_soup"
+  }
+}

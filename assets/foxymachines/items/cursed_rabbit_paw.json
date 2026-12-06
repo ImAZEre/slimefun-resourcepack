@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/cursed_rabbit_paw"
+    "model": "foxymachines:misc/cursed_rabbit_paw"
   }
 }

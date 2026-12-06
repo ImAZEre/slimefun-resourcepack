@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/fried_calamari"
+    "model": "gastronomicon:misc/fried_calamari"
   }
 }

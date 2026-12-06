@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/space_suit_boots"
+    "model": "galactifun:armor/space_suit_boots"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/celestial_panel"
+    "model": "infinityexpansion:materials/celestial_panel"
   }
 }

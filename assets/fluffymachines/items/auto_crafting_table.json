@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fluffymachines:item/auto_crafting_table"
+    "model": "fluffymachines:machines/auto_crafting_table"
   }
 }

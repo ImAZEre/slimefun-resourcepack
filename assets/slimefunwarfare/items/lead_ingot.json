@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "slimefunwarfare:item/lead_ingot"
+    "model": "slimefunwarfare:materials/lead_ingot"
   }
 }

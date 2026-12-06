@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "geneticchickengineering:item/gene_sequencer"
+    "model": "geneticchickengineering:misc/gene_sequencer"
   }
 }

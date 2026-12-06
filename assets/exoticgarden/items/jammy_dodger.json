@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/jammy_dodger"
+    "model": "exotic_garden:foods/jammy_dodger"
   }
 }

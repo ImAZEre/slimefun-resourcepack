@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/sweet_potato"
+    "model": "exotic_garden:fruits/sweet_potato"
   }
 }

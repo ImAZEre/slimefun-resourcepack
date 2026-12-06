@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/adamantium_chestplate"
+    "model": "supreme:armor/adamantium_chestplate"
   }
 }

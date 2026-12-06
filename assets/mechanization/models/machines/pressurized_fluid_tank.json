@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mechanization:machines/pressurized_fluid_tank"
+  }
+}

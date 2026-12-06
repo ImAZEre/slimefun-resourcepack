@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/plum_sapling"
+    "model": "exotic_garden:fruits/plum_sapling"
   }
 }

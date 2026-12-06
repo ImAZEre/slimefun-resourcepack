@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/thornium_chestplate"
+    "model": "supreme:armor/thornium_chestplate"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/weather_controller"
+    "model": "dynatech:misc/weather_controller"
   }
 }

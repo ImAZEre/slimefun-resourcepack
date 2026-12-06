@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "transcendence:item/vertical_polarizer"
+    "model": "transcendence:misc/vertical_polarizer"
   }
 }

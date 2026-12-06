@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/mushroom_ravioli"
+    "model": "gastronomicon:misc/mushroom_ravioli"
   }
 }

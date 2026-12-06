@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/sweet_berry_pancakes"
+    "model": "exotic_garden:foods/sweet_berry_pancakes"
   }
 }

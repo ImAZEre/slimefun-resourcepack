@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/thermoelectric_generator"
+    "all": "mechanization:machines/thermoelectric_generator"
   }
 }

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/mob_grinder"
+    "all": "mechanization:machines/mob_grinder"
   }
 }

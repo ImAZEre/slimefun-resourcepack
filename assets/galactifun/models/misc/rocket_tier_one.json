@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "galactifun:misc/rocket_tier_one"
+  }
+}

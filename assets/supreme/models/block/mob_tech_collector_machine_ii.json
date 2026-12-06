@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "supreme:item/mob_tech_collector_machine_ii"
+    "all": "supreme:machines/mob_tech_collector_machine_ii"
   }
 }

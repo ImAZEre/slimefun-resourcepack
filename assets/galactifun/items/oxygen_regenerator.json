@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/oxygen_regenerator"
+    "model": "galactifun:machines/oxygen_regenerator"
   }
 }

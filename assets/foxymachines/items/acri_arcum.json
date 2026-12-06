@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/acri_arcum"
+    "model": "foxymachines:weapons/acri_arcum/acri_arcum"
   }
 }

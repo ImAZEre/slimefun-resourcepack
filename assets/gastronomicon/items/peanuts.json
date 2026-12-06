@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/peanuts"
+    "model": "gastronomicon:misc/peanuts"
   }
 }

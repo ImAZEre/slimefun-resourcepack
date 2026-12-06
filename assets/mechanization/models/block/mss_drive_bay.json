@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/mss_drive_bay"
+    "all": "mechanization:misc/mss_drive_bay"
   }
 }

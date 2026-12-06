@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/mss_terminal"
+    "model": "mechanization:misc/mss_terminal"
   }
 }

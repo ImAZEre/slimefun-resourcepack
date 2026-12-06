@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/check_inventory"
+    "model": "supreme:misc/check_inventory"
   }
 }

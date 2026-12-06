@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/distillation_chamber"
+    "model": "gastronomicon:machines/distillation_chamber"
   }
 }

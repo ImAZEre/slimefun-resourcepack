@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "ultimategenerators2:item/reaction_generator"
+    "model": "ultimategenerators2:machines/reaction_generator"
   }
 }

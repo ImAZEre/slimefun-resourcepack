@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/health_item_band"
+    "model": "dynatech:misc/health_item_band"
   }
 }

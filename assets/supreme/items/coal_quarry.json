@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/coal_quarry"
+    "model": "supreme:machines/coal_quarry"
   }
 }

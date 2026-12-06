@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "compressioncraft:item/compactor"
+    "model": "compressioncraft:misc/compactor"
   }
 }

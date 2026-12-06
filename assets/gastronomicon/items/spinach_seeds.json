@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/spinach_seeds"
+    "model": "gastronomicon:plants/spinach_seeds"
   }
 }

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "fluffymachines:item/generator_core"
+    "all": "fluffymachines:generators/generator_core"
   }
 }

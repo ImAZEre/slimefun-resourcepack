@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "extratools:item/concrete_factory"
+    "model": "extratools:machines/concrete_factory"
   }
 }

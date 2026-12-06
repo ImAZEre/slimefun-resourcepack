@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "simpleutils:item/auto_crafter"
+    "all": "simpleutils:machines/auto_crafter"
   }
 }

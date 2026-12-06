@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/titanium_sword"
+    "model": "supreme:tools/titanium_sword"
   }
 }

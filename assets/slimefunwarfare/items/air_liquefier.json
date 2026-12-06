@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "slimefunwarfare:item/air_liquefier"
+    "model": "slimefunwarfare:misc/air_liquefier"
   }
 }

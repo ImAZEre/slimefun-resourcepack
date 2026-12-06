@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/iridium_plate"
+    "model": "supreme:materials/iridium_plate"
   }
 }

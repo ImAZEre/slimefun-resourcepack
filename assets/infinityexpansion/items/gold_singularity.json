@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/gold_singularity"
+    "model": "infinityexpansion:singularities/gold_singularity"
   }
 }

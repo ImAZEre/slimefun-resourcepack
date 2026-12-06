@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "betternucleargenerator:item/borium_rod"
+    "model": "betternucleargenerator:materials/borium_rod"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fnamplifications:item/power_crystal"
+    "model": "fnamplifications:materials/power_crystal"
   }
 }

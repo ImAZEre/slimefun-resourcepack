@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/angel_gem"
+    "model": "dynatech:materials/angel_gem"
   }
 }

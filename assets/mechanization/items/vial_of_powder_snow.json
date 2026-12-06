@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/vial_of_powder_snow"
+    "model": "mechanization:materials/vial_of_powder_snow"
   }
 }

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "supreme:item/aurum_capacitor"
+    "all": "supreme:misc/aurum_capacitor"
   }
 }

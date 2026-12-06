@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/celestial_shard"
+    "model": "foxymachines:materials/celestial_shard"
   }
 }

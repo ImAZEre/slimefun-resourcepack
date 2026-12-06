@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "ultimategenerators2:item/generator_core"
+    "model": "ultimategenerators2:machines/generator_core"
   }
 }

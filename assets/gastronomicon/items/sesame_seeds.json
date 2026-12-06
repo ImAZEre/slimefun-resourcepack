@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/sesame_seeds"
+    "model": "gastronomicon:plants/sesame_seeds"
   }
 }

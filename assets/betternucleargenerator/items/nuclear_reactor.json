@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "betternucleargenerator:item/nuclear_reactor"
+    "model": "betternucleargenerator:machines/nuclear_reactor"
   }
 }

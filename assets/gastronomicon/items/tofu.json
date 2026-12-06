@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/tofu"
+    "model": "gastronomicon:foods/tofu"
   }
 }

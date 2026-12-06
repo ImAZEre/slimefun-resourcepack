@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "slimefunwarfare:item/ytterbium_ingot"
+    "model": "slimefunwarfare:resources/ytterbium_ingot"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/baking_tray"
+    "model": "gastronomicon:misc/baking_tray"
   }
 }

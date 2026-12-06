@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/dust_netherite"
+    "model": "supreme:materials/dust_netherite"
   }
 }

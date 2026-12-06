@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/adamantium_pickaxe"
+    "model": "supreme:tools/adamantium_pickaxe"
   }
 }

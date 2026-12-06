@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/antigravity_bubble"
+    "model": "dynatech:misc/antigravity_bubble"
   }
 }

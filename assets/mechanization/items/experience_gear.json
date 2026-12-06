@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/experience_gear"
+    "model": "mechanization:materials/experience_gear"
   }
 }

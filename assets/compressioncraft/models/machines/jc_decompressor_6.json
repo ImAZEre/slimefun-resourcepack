@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "compressioncraft:machines/jc_decompressor_6"
+  }
+}

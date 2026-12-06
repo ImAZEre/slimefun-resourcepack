@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/casting_basin"
+    "model": "mechanization:misc/casting_basin"
   }
 }

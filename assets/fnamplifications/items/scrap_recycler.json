@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fnamplifications:item/scrap_recycler"
+    "model": "fnamplifications:materials/scrap_recycler"
   }
 }

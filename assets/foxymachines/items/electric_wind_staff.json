@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/electric_wind_staff"
+    "model": "foxymachines:machines/electric_wind_staff"
   }
 }

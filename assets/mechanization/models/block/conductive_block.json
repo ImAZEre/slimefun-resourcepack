@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/conductive_block"
+    "all": "mechanization:misc/conductive_block"
   }
 }

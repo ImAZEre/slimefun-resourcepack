@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/charging_station"
+    "all": "mechanization:misc/charging_station"
   }
 }

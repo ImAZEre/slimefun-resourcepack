@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "fnamplifications:machines/fmg_generator_emerald_broken"
+  }
+}

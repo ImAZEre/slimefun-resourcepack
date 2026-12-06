@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/titanium_raw"
+    "model": "mechanization:materials/titanium_raw"
   }
 }

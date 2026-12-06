@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "betternucleargenerator:item/lead_block"
+    "model": "betternucleargenerator:misc/lead_block"
   }
 }

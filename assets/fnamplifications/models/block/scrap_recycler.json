@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "fnamplifications:item/scrap_recycler"
+    "all": "fnamplifications:materials/scrap_recycler"
   }
 }

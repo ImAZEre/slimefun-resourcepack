@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/heat_resistance_upgrade"
+    "model": "galactifun:misc/heat_resistance_upgrade"
   }
 }

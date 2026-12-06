@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/garlic_cheese_bread"
+    "model": "exotic_garden:foods/garlic_cheese_bread"
   }
 }

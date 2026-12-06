@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "simpleutils:item/trash_can_item"
+    "model": "simpleutils:misc/trash_can_item"
   }
 }

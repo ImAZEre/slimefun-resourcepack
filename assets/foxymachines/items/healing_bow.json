@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/healing_bow"
+    "model": "foxymachines:tools/healing_bow"
   }
 }

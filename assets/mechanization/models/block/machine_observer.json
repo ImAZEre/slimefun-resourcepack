@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/machine_observer"
+    "all": "mechanization:machines/machine_observer"
   }
 }

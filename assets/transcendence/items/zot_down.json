@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "transcendence:item/zot_down"
+    "model": "transcendence:misc/zot_down"
   }
 }

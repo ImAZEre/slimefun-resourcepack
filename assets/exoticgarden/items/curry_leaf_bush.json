@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/curry_leaf_bush"
+    "model": "exotic_garden:fruits/curry_leaf_bush"
   }
 }

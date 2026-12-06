@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/mushroom_barley_soup"
+    "model": "gastronomicon:foods/mushroom_barley_soup"
   }
 }

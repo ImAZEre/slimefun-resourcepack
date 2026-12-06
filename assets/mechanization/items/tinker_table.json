@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/tinker_table"
+    "model": "mechanization:misc/tinker_table"
   }
 }

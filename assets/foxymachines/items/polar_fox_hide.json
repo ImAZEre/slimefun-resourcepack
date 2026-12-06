@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/polar_fox_hide"
+    "model": "foxymachines:misc/polar_fox_hide"
   }
 }

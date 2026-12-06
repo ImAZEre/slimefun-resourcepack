@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/enchanted_machine_core"
+    "model": "dynatech:machines/enchanted_machine_core"
   }
 }

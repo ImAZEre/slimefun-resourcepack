@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/coal_coke"
+    "model": "dynatech:misc/coal_coke"
   }
 }

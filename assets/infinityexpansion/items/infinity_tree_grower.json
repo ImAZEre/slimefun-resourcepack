@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/infinity_tree_grower"
+    "model": "infinityexpansion:plants/infinity_tree_grower"
   }
 }

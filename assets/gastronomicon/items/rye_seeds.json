@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/rye_seeds"
+    "model": "gastronomicon:plants/rye_seeds"
   }
 }

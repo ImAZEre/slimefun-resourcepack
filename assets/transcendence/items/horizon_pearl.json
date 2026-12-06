@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "transcendence:item/horizon_pearl"
+    "model": "transcendence:materials/horizon_pearl"
   }
 }

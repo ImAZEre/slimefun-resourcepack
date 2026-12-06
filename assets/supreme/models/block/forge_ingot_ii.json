@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "supreme:item/forge_ingot_ii"
+    "all": "supreme:machines/forge_ingot_ii"
   }
 }

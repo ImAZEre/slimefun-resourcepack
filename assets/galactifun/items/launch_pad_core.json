@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/launch_pad_core"
+    "model": "galactifun:materials/launch_pad_core"
   }
 }

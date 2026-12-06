@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "soundmuffler:item/sound_muffler_machine"
+    "model": "soundmuffler:machines/sound_muffler_machine"
   }
 }

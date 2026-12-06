@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/tier1_battery"
+    "model": "mechanization:misc/tier1_battery"
   }
 }

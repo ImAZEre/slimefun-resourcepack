@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/purified_bone"
+    "model": "foxymachines:misc/purified_bone"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/pavlova"
+    "model": "exotic_garden:foods/pavlova"
   }
 }

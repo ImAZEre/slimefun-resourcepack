@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/zinc_singularity"
+    "model": "infinityexpansion:singularities/zinc_singularity"
   }
 }

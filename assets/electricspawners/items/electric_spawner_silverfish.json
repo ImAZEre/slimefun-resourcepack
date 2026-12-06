@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "electricspawners:item/electric_spawner_silverfish"
+    "model": "electricspawners:electric_spawner_silverfish"
   }
 }

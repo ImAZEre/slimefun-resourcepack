@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/enchanting_station"
+    "model": "mechanization:misc/enchanting_station"
   }
 }

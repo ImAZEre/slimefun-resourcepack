@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "supreme:item/lux_generator"
+    "all": "supreme:machines/lux_generator"
   }
 }

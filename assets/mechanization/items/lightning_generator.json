@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/lightning_generator"
+    "model": "mechanization:machines/lightning_generator"
   }
 }

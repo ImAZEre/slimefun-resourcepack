@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fnamplifications:item/fal_alloy"
+    "model": "fnamplifications:materials/fal_alloy"
   }
 }

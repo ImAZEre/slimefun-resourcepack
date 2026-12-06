@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/alloy_manganese"
+    "model": "supreme:materials/alloy_manganese"
   }
 }

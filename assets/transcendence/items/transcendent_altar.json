@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "transcendence:item/transcendent_altar"
+    "model": "transcendence:misc/transcendent_altar"
   }
 }

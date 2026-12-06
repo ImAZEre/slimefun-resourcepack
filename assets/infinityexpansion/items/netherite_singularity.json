@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/netherite_singularity"
+    "model": "infinityexpansion:singularities/netherite_singularity"
   }
 }

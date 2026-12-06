@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "slimefunwarfare:item/armory_bench"
+    "model": "slimefunwarfare:armor/armory_bench"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/culinary_workbench"
+    "model": "gastronomicon:misc/culinary_workbench"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/cranberry_bush"
+    "model": "exotic_garden:fruits/cranberry_bush"
   }
 }

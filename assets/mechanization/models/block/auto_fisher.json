@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/auto_fisher"
+    "all": "mechanization:machines/auto_fisher"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/boosted_ingot"
+    "model": "foxymachines:materials/boosted_ingot"
   }
 }

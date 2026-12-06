@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/rye_flour"
+    "model": "gastronomicon:foods/rye_flour"
   }
 }

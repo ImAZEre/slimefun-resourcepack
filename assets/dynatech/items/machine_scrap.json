@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/machine_scrap"
+    "model": "dynatech:machines/machine_scrap"
   }
 }

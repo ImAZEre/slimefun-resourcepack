@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fluffymachines:item/generator_core"
+    "model": "fluffymachines:generators/generator_core"
   }
 }

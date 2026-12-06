@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/hover_boots"
+    "model": "mechanization:armor/hover_boots"
   }
 }

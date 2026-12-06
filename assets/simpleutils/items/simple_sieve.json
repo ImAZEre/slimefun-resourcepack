@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "simpleutils:item/simple_sieve"
+    "model": "simpleutils:misc/simple_sieve"
   }
 }

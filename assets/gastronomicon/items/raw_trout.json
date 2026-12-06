@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/raw_trout"
+    "model": "gastronomicon:materials/raw_trout"
   }
 }

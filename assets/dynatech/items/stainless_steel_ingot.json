@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/stainless_steel_ingot"
+    "model": "dynatech:materials/stainless_steel_ingot"
   }
 }

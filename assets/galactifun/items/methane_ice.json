@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/methane_ice"
+    "model": "galactifun:misc/methane_ice"
   }
 }

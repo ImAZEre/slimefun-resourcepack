@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/netherite_rod"
+    "model": "mechanization:materials/netherite_rod"
   }
 }

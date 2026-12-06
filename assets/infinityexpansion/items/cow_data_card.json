@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/cow_data_card"
+    "model": "infinityexpansion:mob_simulation/cow_data_card"
   }
 }

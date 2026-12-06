@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/advanced_robotic_bee"
+    "model": "dynatech:misc/advanced_robotic_bee"
   }
 }

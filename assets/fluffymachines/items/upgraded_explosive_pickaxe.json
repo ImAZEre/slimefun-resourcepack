@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fluffymachines:item/upgraded_explosive_pickaxe"
+    "model": "fluffymachines:tools/upgraded_explosive_pickaxe"
   }
 }

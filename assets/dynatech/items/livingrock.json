@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/livingrock"
+    "model": "dynatech:misc/livingrock"
   }
 }

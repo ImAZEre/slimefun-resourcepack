@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/refined_core"
+    "model": "supreme:materials/refined_core"
   }
 }

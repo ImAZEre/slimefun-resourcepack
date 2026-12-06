@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fnamplifications:item/fn_machinery_machine_part"
+    "model": "fnamplifications:machines/fn_machinery_machine_part"
   }
 }

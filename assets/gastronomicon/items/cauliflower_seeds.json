@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/cauliflower_seeds"
+    "model": "gastronomicon:plants/cauliflower_seeds"
   }
 }

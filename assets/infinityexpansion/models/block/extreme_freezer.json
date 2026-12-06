@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "infinityexpansion:item/extreme_freezer"
+    "all": "infinityexpansion:misc/extreme_freezer"
   }
 }

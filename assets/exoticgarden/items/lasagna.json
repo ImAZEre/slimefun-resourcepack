@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/lasagna"
+    "model": "exotic_garden:foods/lasagna"
   }
 }

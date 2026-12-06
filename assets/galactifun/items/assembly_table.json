@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/assembly_table"
+    "model": "galactifun:misc/assembly_table"
   }
 }

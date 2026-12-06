@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/coal_gear"
+    "model": "mechanization:materials/coal_gear"
   }
 }

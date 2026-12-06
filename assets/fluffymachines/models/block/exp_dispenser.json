@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "fluffymachines:item/exp_dispenser"
+    "all": "fluffymachines:multiblocks/exp_dispenser"
   }
 }

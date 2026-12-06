@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/mars_rock"
+    "model": "galactifun:misc/mars_rock"
   }
 }

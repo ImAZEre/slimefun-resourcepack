@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/crystal_composite_plate"
+    "model": "mechanization:materials/crystal_composite_plate"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/chocolate_chip_muffin"
+    "model": "exotic_garden:foods/chocolate_chip_muffin"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/mob_collector_machine_i"
+    "model": "supreme:machines/mob_collector_machine_i"
   }
 }

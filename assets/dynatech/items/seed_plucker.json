@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/seed_plucker"
+    "model": "dynatech:plants/seed_plucker"
   }
 }

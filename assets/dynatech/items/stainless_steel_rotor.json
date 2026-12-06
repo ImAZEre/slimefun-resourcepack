@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/stainless_steel_rotor"
+    "model": "dynatech:misc/stainless_steel_rotor"
   }
 }

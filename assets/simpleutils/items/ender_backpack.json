@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "simpleutils:item/ender_backpack"
+    "model": "simpleutils:misc/ender_backpack"
   }
 }

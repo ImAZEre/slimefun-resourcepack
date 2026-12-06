@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/blueberry_cheesecake"
+    "model": "exotic_garden:foods/blueberry_cheesecake"
   }
 }

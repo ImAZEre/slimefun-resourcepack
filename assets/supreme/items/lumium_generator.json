@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/lumium_generator"
+    "model": "supreme:machines/lumium_generator"
   }
 }

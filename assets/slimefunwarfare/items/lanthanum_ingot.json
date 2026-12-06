@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "slimefunwarfare:item/lanthanum_ingot"
+    "model": "slimefunwarfare:resources/lanthanum_ingot"
   }
 }

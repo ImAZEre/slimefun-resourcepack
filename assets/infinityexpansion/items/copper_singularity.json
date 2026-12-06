@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/copper_singularity"
+    "model": "infinityexpansion:singularities/copper_singularity"
   }
 }

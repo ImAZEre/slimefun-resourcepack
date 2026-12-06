@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "dynatech:item/barbed_wire"
+    "all": "dynatech:misc/barbed_wire"
   }
 }

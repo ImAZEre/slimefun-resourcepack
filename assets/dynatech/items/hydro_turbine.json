@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/hydro_turbine"
+    "model": "dynatech:misc/hydro_turbine"
   }
 }

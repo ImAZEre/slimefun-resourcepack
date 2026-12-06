@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "ultimategenerators2:item/bio_generator"
+    "all": "ultimategenerators2:machines/bio_generator"
   }
 }

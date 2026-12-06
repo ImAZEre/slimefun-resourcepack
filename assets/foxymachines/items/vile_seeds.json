@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/vile_seeds"
+    "model": "foxymachines:plants/vile_seeds"
   }
 }

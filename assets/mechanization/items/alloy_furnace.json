@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/alloy_furnace"
+    "model": "mechanization:machines/alloy_furnace"
   }
 }

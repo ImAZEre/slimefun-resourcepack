@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "supreme:item/check_inventory"
+    "all": "supreme:misc/check_inventory"
   }
 }

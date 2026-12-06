@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/cursed_sword"
+    "model": "foxymachines:tools/cursed_sword"
   }
 }

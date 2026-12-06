@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/item_reformer"
+    "model": "mechanization:misc/item_reformer"
   }
 }

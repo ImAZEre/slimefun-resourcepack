@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/raw_carp"
+    "model": "gastronomicon:materials/raw_carp"
   }
 }

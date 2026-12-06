@@ -7,7 +7,11 @@ Sources:
   - Registered NeoForge item/block IDs from sibling slimefun4-neoforge +
     slimefun-addons-neoforge checkouts (procedural placeholders when no art)
 
-Does NOT vendor All-Rights-Reserved packs (To Infinity, EpicTech).
+Does NOT vendor All-Rights-Reserved packs (To Infinity, EpicTech, remake packs).
+
+Placeholder textures/models use remake-compatible relative paths (and remake
+namespace aliases such as exotic_garden) so a client-side remake pack can
+override art by path without this repo redistributing ARR PNGs.
 """
 
 from __future__ import annotations
@@ -25,6 +29,23 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 OFFICIAL_PACK = Path("/tmp/slimefun-official-pack")
 ADDONS_ROOT = Path("/agent/repos/slimefun-addons-neoforge")
 CORE_ROOT = Path("/agent/repos/slimefun4-neoforge")
+REMAKE_INDEX_PATH = Path(__file__).resolve().parent / "remake_path_index.json"
+
+# Category → remake-style folder when no exact remake path is known.
+CATEGORY_FOLDERS: dict[str, str] = {
+    "plant": "plants",
+    "food": "foods",
+    "machine": "machines",
+    "armor": "armor",
+    "tool": "tools",
+    "singularity": "singularities",
+    "ingot": "materials",
+    "dust": "materials",
+    "circuit": "components",
+    "fluid": "misc",
+    "gem": "materials",
+    "misc": "misc",
+}
 
 HANDHELD_HINTS = (
     "sword",
@@ -305,13 +326,53 @@ def item_model_json(namespace: str, texture_path: str, handheld: bool = False) -
     }
 
 
-def item_definition(namespace: str, model_path: str) -> dict:
+def item_definition(model_ns: str, model_path: str) -> dict:
     return {
         "model": {
             "type": "minecraft:model",
-            "model": f"{namespace}:{model_path}",
+            "model": f"{model_ns}:{model_path}",
         }
     }
+
+
+def load_remake_index() -> dict:
+    if not REMAKE_INDEX_PATH.is_file():
+        return {"neoforge_to_remake_ns": {}, "paths": {}}
+    return json.loads(REMAKE_INDEX_PATH.read_text(encoding="utf-8"))
+
+
+def remake_ns_for(neoforge_ns: str, index: dict) -> str:
+    return index.get("neoforge_to_remake_ns", {}).get(neoforge_ns, neoforge_ns)
+
+
+def resolve_remake_layout(
+    neoforge_ns: str, item_path: str, index: dict
+) -> tuple[str, str, str]:
+    """Return (asset_ns, texture_rel, model_rel) for remake-compatible placeholders.
+
+    NeoForge ``items/<id>.json`` stay under ``neoforge_ns``. Models/textures use
+    remake namespaces/folders when known so a client remake pack can override.
+    """
+    base = item_path.rsplit("/", 1)[-1]
+    asset_ns = remake_ns_for(neoforge_ns, index)
+    paths = index.get("paths", {})
+    entry = None
+    for ns_try in (asset_ns, neoforge_ns):
+        entry = paths.get(ns_try, {}).get(base)
+        if entry:
+            asset_ns = ns_try if ns_try in paths else asset_ns
+            break
+    if entry and entry.get("texture"):
+        tex_rel = entry["texture"]
+        model_rel = entry.get("model") or tex_rel
+        return asset_ns, tex_rel, model_rel
+
+    if "/" in item_path:
+        rel = item_path
+    else:
+        folder = CATEGORY_FOLDERS.get(classify(item_path), "misc")
+        rel = f"{folder}/{base}"
+    return asset_ns, rel, rel
 
 
 def is_handheld(path: str) -> bool:
@@ -720,32 +781,34 @@ def emit_item_assets(
     *,
     handheld: bool = False,
     also_block: bool = False,
+    model_ns: str | None = None,
+    model_rel: str | None = None,
+    texture_ns: str | None = None,
 ) -> None:
-    """Write items/, models/item/, optional blockstate + block model."""
-    model_rel = f"item/{item_path}"
+    """Write items/ under NeoForge ns; models/textures under remake-compatible paths."""
+    model_ns = model_ns or namespace
+    texture_ns = texture_ns or namespace
+    model_rel = model_rel or f"item/{item_path}"
     write_json(
-        assets / namespace / "models" / "item" / f"{item_path}.json",
-        item_model_json(namespace, texture_rel, handheld=handheld),
+        assets / model_ns / "models" / f"{model_rel}.json",
+        item_model_json(texture_ns, texture_rel, handheld=handheld),
     )
     write_json(
         assets / namespace / "items" / f"{item_path}.json",
-        item_definition(namespace, model_rel),
+        item_definition(model_ns, model_rel),
     )
     if also_block:
+        # World block uses cube_all; inventory keeps remake-style flat item model.
         write_json(
             assets / namespace / "models" / "block" / f"{item_path}.json",
             {
                 "parent": "minecraft:block/cube_all",
-                "textures": {"all": f"{namespace}:{texture_rel}"},
+                "textures": {"all": f"{texture_ns}:{texture_rel}"},
             },
         )
         write_json(
             assets / namespace / "blockstates" / f"{item_path}.json",
             {"variants": {"": {"model": f"{namespace}:block/{item_path}"}}},
-        )
-        write_json(
-            assets / namespace / "models" / "item" / f"{item_path}.json",
-            {"parent": f"{namespace}:block/{item_path}"},
         )
 
 
@@ -826,6 +889,9 @@ def main() -> None:
         )
         inventory["official_items"].append(item_id)
 
+    remake_index = load_remake_index()
+    remake_aligned = 0
+
     core = {
         "bridge_dust": "item",
         "bridge_marker": "block",
@@ -833,6 +899,7 @@ def main() -> None:
     }
     inventory["core_registered"] = core
     for path, kind in core.items():
+        # Bridge samples are NeoForge-only; keep slimefun:item/ paths.
         texture_rel = f"item/{path}"
         tex_path = assets / "slimefun" / "textures" / f"{texture_rel}.png"
         resolution = resolve_mit_source(path, official_src_index)
@@ -857,8 +924,12 @@ def main() -> None:
 
     for ns, paths in sorted(bound.items()):
         for path, kind in sorted(paths.items()):
-            texture_rel = f"item/{path}"
-            tex_path = assets / ns / "textures" / f"{texture_rel}.png"
+            asset_ns, texture_rel, model_rel = resolve_remake_layout(
+                ns, path, remake_index
+            )
+            if texture_rel != f"item/{path}" or asset_ns != ns:
+                remake_aligned += 1
+            tex_path = assets / asset_ns / "textures" / f"{texture_rel}.png"
             resolution = resolve_mit_source(path, official_src_index)
             kind_art = install_texture(tex_path, resolution, ns, path)
             full_id = f"{ns}:{path}"
@@ -875,6 +946,9 @@ def main() -> None:
                 texture_rel,
                 handheld=is_handheld(path),
                 also_block=kind in ("block", "machine"),
+                model_ns=asset_ns,
+                model_rel=model_rel,
+                texture_ns=asset_ns,
             )
 
     # IDs that still use placeholders where ARR/unlicensed packs would supply art.
@@ -953,6 +1027,7 @@ def main() -> None:
         "mit_derived": len(inventory["mit_derived"]),
         "mit_improved_addons": len(inventory["mit_reused"]) + len(inventory["mit_derived"]),
         "arr_blocked_ids": sum(len(v) for v in arr_id_lists.values()),
+        "remake_path_aligned": remake_aligned,
     }
 
     out = REPO_ROOT / "generated" / "inventory.json"
@@ -971,11 +1046,18 @@ def main() -> None:
         "arr_blocked_item_ids": inventory["arr_blocked_item_ids"],
         "placeholder_policy": (
             "Addon/mechanization/core sample items without redistributable art "
-            "use original procedural 16x16 category placeholders. Where an addon "
+            "use original procedural 16x16 category placeholders on remake-"
+            "compatible paths (tools/remake_path_index.json). Where an addon "
             "ID matches Official Slimefun Resourcepack (MIT) art, that texture is "
-            "reused or lightly derived (form badge). ARR packs (To Infinity, "
-            "EpicTech) and unclear-license packs are not vendored — see "
-            "arr_blocked_item_ids and generated/arr_blocked_ids.md."
+            "reused or lightly derived (form badge). ARR remake packs (To Infinity, "
+            "EpicTech, xMikux-style Slimefun 1.21.5+ remake) are client-side only "
+            "and are not vendored — see arr_blocked_item_ids and "
+            "generated/arr_blocked_ids.md."
+        ),
+        "remake_client_note": (
+            "Install your remake resource pack on the client above this pack for "
+            "real art. This repo ships placeholders only at remake-compatible "
+            "paths/namespaces (e.g. exotic_garden alias, machines/, foods/)."
         ),
     }
     out.write_text(json.dumps(slim, indent=2) + "\n", encoding="utf-8")

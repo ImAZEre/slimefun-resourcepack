@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/vile_pumpkin"
+    "model": "foxymachines:misc/vile_pumpkin"
   }
 }

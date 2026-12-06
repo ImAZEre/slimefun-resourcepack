@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "infinityexpansion:plants/advanced_tree_grower"
+  }
+}

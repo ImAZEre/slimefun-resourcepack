@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/synthetic_ruby"
+    "model": "supreme:misc/synthetic_ruby"
   }
 }

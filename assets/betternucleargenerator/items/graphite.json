@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "betternucleargenerator:item/graphite"
+    "model": "betternucleargenerator:misc/graphite"
   }
 }

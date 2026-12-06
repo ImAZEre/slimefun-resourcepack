@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/advanced_cobble_gen"
+    "model": "infinityexpansion:misc/advanced_cobble_gen"
   }
 }

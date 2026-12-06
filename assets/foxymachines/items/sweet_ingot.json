@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/sweet_ingot"
+    "model": "foxymachines:materials/sweet_ingot"
   }
 }

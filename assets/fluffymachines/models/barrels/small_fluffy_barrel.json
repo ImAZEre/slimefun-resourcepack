@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "fluffymachines:barrels/small_fluffy_barrel"
+  }
+}

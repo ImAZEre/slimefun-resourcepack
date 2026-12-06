@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/basic_virtual_farm"
+    "model": "infinityexpansion:misc/basic_virtual_farm"
   }
 }

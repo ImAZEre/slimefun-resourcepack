@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/attribute_magic"
+    "model": "supreme:misc/attribute_magic"
   }
 }

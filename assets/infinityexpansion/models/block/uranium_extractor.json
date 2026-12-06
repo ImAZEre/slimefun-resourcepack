@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "infinityexpansion:item/uranium_extractor"
+    "all": "infinityexpansion:machines/uranium_extractor"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fluffymachines:item/ender_chest_extraction_node"
+    "model": "fluffymachines:cargo/ender_chest_extraction_node"
   }
 }

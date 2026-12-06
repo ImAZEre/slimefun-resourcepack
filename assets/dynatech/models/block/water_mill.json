@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "dynatech:item/water_mill"
+    "all": "dynatech:machines/water_mill"
   }
 }

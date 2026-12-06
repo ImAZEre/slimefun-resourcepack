@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fluffymachines:item/small_portable_charger"
+    "model": "fluffymachines:portable_chargers/small_portable_charger"
   }
 }

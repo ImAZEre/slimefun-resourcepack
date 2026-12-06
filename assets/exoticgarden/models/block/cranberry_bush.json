@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "exoticgarden:item/cranberry_bush"
+    "all": "exotic_garden:fruits/cranberry_bush"
   }
 }

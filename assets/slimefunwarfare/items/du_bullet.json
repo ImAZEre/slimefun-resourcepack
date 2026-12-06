@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "slimefunwarfare:item/du_bullet"
+    "model": "slimefunwarfare:misc/du_bullet"
   }
 }

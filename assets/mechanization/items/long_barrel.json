@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/long_barrel"
+    "model": "mechanization:misc/long_barrel"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/magma_essence"
+    "model": "foxymachines:misc/magma_essence"
   }
 }

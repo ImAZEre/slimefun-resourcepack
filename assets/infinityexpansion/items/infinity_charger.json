@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/infinity_charger"
+    "model": "infinityexpansion:machines/infinity_charger"
   }
 }

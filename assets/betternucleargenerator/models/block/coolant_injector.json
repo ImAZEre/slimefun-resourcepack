@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "betternucleargenerator:item/coolant_injector"
+    "all": "betternucleargenerator:misc/coolant_injector"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fluffymachines:item/table_saw"
+    "model": "fluffymachines:misc/table_saw"
   }
 }

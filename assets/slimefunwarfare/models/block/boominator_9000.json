@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "slimefunwarfare:item/boominator_9000"
+    "all": "slimefunwarfare:misc/boominator_9000"
   }
 }

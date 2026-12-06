@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fluffymachines:item/crank_generator"
+    "model": "fluffymachines:generators/crank_generator"
   }
 }

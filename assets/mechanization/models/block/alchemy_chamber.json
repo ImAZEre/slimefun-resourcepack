@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/alchemy_chamber"
+    "all": "mechanization:machines/alchemy_chamber"
   }
 }

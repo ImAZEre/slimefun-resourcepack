@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "supreme:item/virtual_garden_i"
+    "all": "supreme:misc/virtual_garden_i"
   }
 }

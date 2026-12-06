@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "infinityexpansion:item/basic_obsidian_gen"
+    "all": "infinityexpansion:misc/basic_obsidian_gen"
   }
 }

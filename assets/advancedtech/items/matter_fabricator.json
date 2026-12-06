@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "advancedtech:item/matter_fabricator"
+    "model": "advancedtech:machines/matter_fabricator"
   }
 }

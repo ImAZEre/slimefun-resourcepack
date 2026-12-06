@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/pumpkin_bread"
+    "model": "exotic_garden:foods/pumpkin_bread"
   }
 }

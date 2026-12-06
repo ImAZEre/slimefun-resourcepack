@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "supreme:item/electric_crafter_ii"
+    "all": "supreme:machines/electric_crafter_ii"
   }
 }

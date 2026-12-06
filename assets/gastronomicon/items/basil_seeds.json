@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/basil_seeds"
+    "model": "gastronomicon:plants/basil_seeds"
   }
 }

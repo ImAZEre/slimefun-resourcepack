@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "gastronomicon:foods/chicken_and_quinoa_soup"
+  }
+}

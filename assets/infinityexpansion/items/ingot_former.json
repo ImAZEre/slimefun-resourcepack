@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/ingot_former"
+    "model": "infinityexpansion:materials/ingot_former"
   }
 }

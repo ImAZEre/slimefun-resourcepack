@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/spawner_mover"
+    "model": "mechanization:misc/spawner_mover"
   }
 }

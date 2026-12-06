@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/compressed_cobblestone_3"
+    "model": "infinityexpansion:materials/compressed_cobblestone_3"
   }
 }

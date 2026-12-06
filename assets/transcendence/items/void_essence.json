@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "transcendence:item/void_essence"
+    "model": "transcendence:misc/void_essence"
   }
 }

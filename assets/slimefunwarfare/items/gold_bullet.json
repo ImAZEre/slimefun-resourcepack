@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "slimefunwarfare:item/gold_bullet"
+    "model": "slimefunwarfare:misc/gold_bullet"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "advancedtech:item/advanced_circuit"
+    "model": "advancedtech:components/advanced_circuit"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/turnip_seeds"
+    "model": "gastronomicon:plants/turnip_seeds"
   }
 }

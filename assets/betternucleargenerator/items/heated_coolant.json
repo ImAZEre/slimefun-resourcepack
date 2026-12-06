@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "betternucleargenerator:item/heated_coolant"
+    "model": "betternucleargenerator:misc/heated_coolant"
   }
 }

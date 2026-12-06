@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/ender_block"
+    "model": "galactifun:misc/ender_block"
   }
 }

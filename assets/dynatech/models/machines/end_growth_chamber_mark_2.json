@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "dynatech:machines/end_growth_chamber_mark_2"
+  }
+}

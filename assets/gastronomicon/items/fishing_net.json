@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/fishing_net"
+    "model": "gastronomicon:misc/fishing_net"
   }
 }

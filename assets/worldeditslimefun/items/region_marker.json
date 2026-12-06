@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "worldeditslimefun:item/region_marker"
+    "model": "worldeditslimefun:misc/region_marker"
   }
 }

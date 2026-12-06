@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "fluffymachines:portable_chargers/medium_portable_charger"
+  }
+}

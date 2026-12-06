@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "slimefunwarfare:item/fiber_optic_glass"
+    "model": "slimefunwarfare:general/fiber_optic_glass"
   }
 }

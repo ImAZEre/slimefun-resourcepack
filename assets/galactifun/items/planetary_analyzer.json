@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/planetary_analyzer"
+    "model": "galactifun:misc/planetary_analyzer"
   }
 }

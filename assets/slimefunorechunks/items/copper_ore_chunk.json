@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "slimefunorechunks:item/copper_ore_chunk"
+    "model": "slimefunorechunks:materials/copper_ore_chunk"
   }
 }

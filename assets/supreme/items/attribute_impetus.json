@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/attribute_impetus"
+    "model": "supreme:misc/attribute_impetus"
   }
 }

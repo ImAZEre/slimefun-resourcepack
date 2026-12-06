@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "extratools:item/electric_composter_2"
+    "model": "extratools:machines/electric_composter_2"
   }
 }

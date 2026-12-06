@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/tesseracting_object"
+    "model": "dynatech:misc/tesseracting_object"
   }
 }

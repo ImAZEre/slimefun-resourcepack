@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "slimefunorechunks:item/chunk_sieve"
+    "model": "slimefunorechunks:materials/chunk_sieve"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/blistering_volcanic_ingot"
+    "model": "galactifun:materials/blistering_volcanic_ingot"
   }
 }

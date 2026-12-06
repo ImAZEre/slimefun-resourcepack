@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "gastronomicon:plants/cowberry_ice_cream"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "geneticchickengineering:item/growth_chamber"
+    "model": "geneticchickengineering:machines/growth_chamber"
   }
 }

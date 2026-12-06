@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/fuel_tank"
+    "model": "galactifun:misc/fuel_tank"
   }
 }

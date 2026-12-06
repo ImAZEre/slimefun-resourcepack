@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/generator_mob_advanced"
+    "model": "supreme:machines/generator_mob_advanced"
   }
 }

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "fnamplifications:plants/fn_hoe_5x5_auto_plant"
+  }
+}

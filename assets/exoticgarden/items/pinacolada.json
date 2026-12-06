@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/pinacolada"
+    "model": "exotic_garden:drinks/pinacolada"
   }
 }

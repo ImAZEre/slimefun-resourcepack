@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "infinityexpansion:item/magma_cube_data_card"
-  }
-}

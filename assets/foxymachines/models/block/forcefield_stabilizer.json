@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "foxymachines:item/forcefield_stabilizer"
+    "all": "foxymachines:misc/forcefield_stabilizer"
   }
 }

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "slimefunorechunks:item/chunk_grinder"
+    "all": "slimefunorechunks:machines/chunk_grinder"
   }
 }

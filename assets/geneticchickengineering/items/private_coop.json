@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "geneticchickengineering:item/private_coop"
+    "model": "geneticchickengineering:misc/private_coop"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/fish_sandwich"
+    "model": "exotic_garden:foods/fish_sandwich"
   }
 }

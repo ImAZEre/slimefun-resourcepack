@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/celestial_sword"
+    "model": "foxymachines:tools/celestial_sword"
   }
 }

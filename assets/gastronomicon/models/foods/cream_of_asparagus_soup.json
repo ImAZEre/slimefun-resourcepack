@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "gastronomicon:foods/cream_of_asparagus_soup"
+  }
+}

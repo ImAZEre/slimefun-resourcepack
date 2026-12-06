@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/supreme_nuggets_quarry"
+    "model": "supreme:machines/supreme_nuggets_quarry"
   }
 }

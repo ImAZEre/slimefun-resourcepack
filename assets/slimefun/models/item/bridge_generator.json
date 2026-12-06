@@ -1,3 +1,6 @@
 {
-  "parent": "slimefun:block/bridge_generator"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "slimefun:item/bridge_generator"
+  }
 }

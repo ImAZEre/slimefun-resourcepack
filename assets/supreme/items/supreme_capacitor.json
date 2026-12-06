@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/supreme_capacitor"
+    "model": "supreme:misc/supreme_capacitor"
   }
 }

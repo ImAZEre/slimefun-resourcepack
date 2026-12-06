@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "infinityexpansion:item/infinite_panel"
+    "all": "infinityexpansion:materials/infinite_panel"
   }
 }

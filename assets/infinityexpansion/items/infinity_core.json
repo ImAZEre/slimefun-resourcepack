@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/infinity_core"
+    "model": "infinityexpansion:materials/infinity_core"
   }
 }

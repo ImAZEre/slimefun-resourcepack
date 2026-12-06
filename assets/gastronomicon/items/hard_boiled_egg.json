@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/hard_boiled_egg"
+    "model": "gastronomicon:misc/hard_boiled_egg"
   }
 }

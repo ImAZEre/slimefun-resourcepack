@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/advanced_quarry"
+    "model": "infinityexpansion:machines/advanced_quarry"
   }
 }

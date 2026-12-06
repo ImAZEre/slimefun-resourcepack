@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/tesseract_binder"
+    "model": "dynatech:misc/tesseract_binder"
   }
 }

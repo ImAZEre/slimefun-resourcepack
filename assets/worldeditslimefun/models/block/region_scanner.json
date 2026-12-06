@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "worldeditslimefun:item/region_scanner"
+    "all": "worldeditslimefun:misc/region_scanner"
   }
 }

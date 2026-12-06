@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/enoki_mushrooms"
+    "model": "gastronomicon:misc/enoki_mushrooms"
   }
 }

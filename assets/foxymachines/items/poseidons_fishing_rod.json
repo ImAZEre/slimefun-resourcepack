@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/poseidons_fishing_rod"
+    "model": "foxymachines:materials/poseidons_fishing_rod"
   }
 }

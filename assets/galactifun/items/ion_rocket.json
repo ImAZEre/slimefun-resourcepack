@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/ion_rocket"
+    "model": "galactifun:misc/ion_rocket"
   }
 }

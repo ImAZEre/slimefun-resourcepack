@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/steam_condenser"
+    "model": "mechanization:misc/steam_condenser"
   }
 }

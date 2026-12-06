@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "fnamplifications:materials/fn_mat_gen_upgrades_fast_produce"
+  }
+}

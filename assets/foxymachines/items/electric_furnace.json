@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/electric_furnace"
+    "model": "foxymachines:machines/electric_furnace"
   }
 }

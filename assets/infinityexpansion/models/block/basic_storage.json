@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "infinityexpansion:item/basic_storage"
+    "all": "infinityexpansion:misc/basic_storage"
   }
 }

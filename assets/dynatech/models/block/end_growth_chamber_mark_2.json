@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "dynatech:item/end_growth_chamber_mark_2"
+    "all": "dynatech:machines/end_growth_chamber_mark_2"
   }
 }

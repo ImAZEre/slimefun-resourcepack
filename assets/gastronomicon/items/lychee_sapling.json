@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/lychee_sapling"
+    "model": "gastronomicon:plants/lychee_sapling"
   }
 }

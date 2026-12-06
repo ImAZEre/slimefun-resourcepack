@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/tuna_casserole"
+    "model": "gastronomicon:misc/tuna_casserole"
   }
 }

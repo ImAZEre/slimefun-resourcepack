@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/star_dust"
+    "model": "dynatech:materials/star_dust"
   }
 }

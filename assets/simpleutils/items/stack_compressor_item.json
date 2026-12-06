@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "simpleutils:item/stack_compressor_item"
+    "model": "simpleutils:machines/stack_compressor_item"
   }
 }

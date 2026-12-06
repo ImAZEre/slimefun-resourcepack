@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/tin_singularity"
+    "model": "infinityexpansion:singularities/tin_singularity"
   }
 }

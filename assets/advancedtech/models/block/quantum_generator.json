@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "advancedtech:item/quantum_generator"
+    "all": "advancedtech:machines/quantum_generator"
   }
 }

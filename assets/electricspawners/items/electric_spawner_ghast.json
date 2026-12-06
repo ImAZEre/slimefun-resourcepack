@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "electricspawners:item/electric_spawner_ghast"
+    "model": "electricspawners:electric_spawner_ghast"
   }
 }

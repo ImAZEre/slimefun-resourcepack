@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/petal_apothecary"
+    "model": "dynatech:misc/petal_apothecary"
   }
 }

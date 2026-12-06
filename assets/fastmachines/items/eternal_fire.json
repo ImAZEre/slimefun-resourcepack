@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fastmachines:item/eternal_fire"
+    "model": "fastmachines:misc/eternal_fire"
   }
 }

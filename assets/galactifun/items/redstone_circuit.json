@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/redstone_circuit"
+    "model": "galactifun:components/redstone_circuit"
   }
 }

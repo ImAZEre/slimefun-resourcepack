@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/bandaid_manager"
+    "model": "dynatech:misc/bandaid_manager"
   }
 }

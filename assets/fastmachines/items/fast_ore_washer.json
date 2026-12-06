@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fastmachines:item/fast_ore_washer"
+    "model": "fastmachines:materials/fast_ore_washer"
   }
 }

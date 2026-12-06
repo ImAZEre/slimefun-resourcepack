@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/coal_singularity"
+    "model": "infinityexpansion:singularities/coal_singularity"
   }
 }

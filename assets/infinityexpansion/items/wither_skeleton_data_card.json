@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/wither_skeleton_data_card"
+    "model": "infinityexpansion:mob_simulation/wither_skeleton_data_card"
   }
 }

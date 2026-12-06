@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/infinity_constructor"
+    "model": "infinityexpansion:machines/infinity_constructor"
   }
 }

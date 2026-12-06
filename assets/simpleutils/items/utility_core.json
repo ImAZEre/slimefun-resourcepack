@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "simpleutils:item/utility_core"
+    "model": "simpleutils:materials/utility_core"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/storage_forge"
+    "model": "infinityexpansion:machines/storage_forge"
   }
 }

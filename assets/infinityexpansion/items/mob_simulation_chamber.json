@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/mob_simulation_chamber"
+    "model": "infinityexpansion:machines/mob_simulation_chamber"
   }
 }

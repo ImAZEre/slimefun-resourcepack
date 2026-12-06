@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/sweetened_tea"
+    "model": "exotic_garden:drinks/sweetened_tea"
   }
 }

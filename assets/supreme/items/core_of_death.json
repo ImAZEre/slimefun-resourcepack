@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/core_of_death"
+    "model": "supreme:materials/core_of_death"
   }
 }

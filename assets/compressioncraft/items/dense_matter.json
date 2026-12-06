@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "compressioncraft:item/dense_matter"
+    "model": "compressioncraft:misc/dense_matter"
   }
 }

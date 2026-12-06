@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/tech_generator"
+    "model": "supreme:machines/tech_generator"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fastmachines:item/speed_circuit"
+    "model": "fastmachines:components/speed_circuit"
   }
 }

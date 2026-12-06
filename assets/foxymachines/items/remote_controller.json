@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/remote_controller"
+    "model": "foxymachines:misc/remote_controller"
   }
 }

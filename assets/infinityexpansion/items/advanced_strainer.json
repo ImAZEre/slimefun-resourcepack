@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/advanced_strainer"
+    "model": "infinityexpansion:misc/advanced_strainer"
   }
 }

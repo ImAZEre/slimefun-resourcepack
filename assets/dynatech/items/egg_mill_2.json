@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/egg_mill_2"
+    "model": "dynatech:machines/egg_mill_2"
   }
 }

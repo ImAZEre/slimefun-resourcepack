@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/moon_dust"
+    "model": "galactifun:materials/moon_dust"
   }
 }

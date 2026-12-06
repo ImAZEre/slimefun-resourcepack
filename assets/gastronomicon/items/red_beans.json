@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/red_beans"
+    "model": "gastronomicon:misc/red_beans"
   }
 }

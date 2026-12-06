@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fastmachines:item/fast_core"
+    "model": "fastmachines:materials/fast_core"
   }
 }

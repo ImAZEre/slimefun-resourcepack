@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/aquatic_netherite_ingot"
+    "model": "foxymachines:materials/aquatic_netherite_ingot"
   }
 }

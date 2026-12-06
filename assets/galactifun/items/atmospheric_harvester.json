@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/atmospheric_harvester"
+    "model": "galactifun:machines/atmospheric_harvester"
   }
 }

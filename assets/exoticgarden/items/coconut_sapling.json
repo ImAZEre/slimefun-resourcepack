@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/coconut_sapling"
+    "model": "exotic_garden:fruits/coconut_sapling"
   }
 }

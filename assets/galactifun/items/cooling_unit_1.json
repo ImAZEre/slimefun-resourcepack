@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/cooling_unit_1"
+    "model": "galactifun:misc/cooling_unit_1"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/orange_sapling"
+    "model": "exotic_garden:fruits/orange_sapling"
   }
 }

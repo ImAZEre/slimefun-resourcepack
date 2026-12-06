@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fastmachines:item/fast_pressure_chamber"
+    "model": "fastmachines:machines/fast_pressure_chamber"
   }
 }

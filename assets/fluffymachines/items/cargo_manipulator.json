@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fluffymachines:item/cargo_manipulator"
+    "model": "fluffymachines:cargo/cargo_manipulator"
   }
 }

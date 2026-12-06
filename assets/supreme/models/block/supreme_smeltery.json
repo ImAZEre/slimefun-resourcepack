@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "supreme:item/supreme_smeltery"
+    "all": "supreme:machines/supreme_smeltery"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/bee_data_card"
+    "model": "infinityexpansion:mob_simulation/bee_data_card"
   }
 }

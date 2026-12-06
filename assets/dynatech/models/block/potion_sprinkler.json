@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "dynatech:item/potion_sprinkler"
+    "all": "dynatech:misc/potion_sprinkler"
   }
 }

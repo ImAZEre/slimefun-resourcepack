@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/barley_seeds"
+    "model": "gastronomicon:plants/barley_seeds"
   }
 }

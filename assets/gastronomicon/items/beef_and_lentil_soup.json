@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/beef_and_lentil_soup"
+    "model": "gastronomicon:foods/beef_and_lentil_soup"
   }
 }

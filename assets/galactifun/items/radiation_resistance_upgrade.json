@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/radiation_resistance_upgrade"
+    "model": "galactifun:misc/radiation_resistance_upgrade"
   }
 }

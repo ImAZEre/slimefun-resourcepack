@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/advanced_nether_star_reactor"
+    "model": "infinityexpansion:machines/advanced_nether_star_reactor"
   }
 }

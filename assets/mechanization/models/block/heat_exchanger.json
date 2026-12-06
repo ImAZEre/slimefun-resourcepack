@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/heat_exchanger"
+    "all": "mechanization:misc/heat_exchanger"
   }
 }

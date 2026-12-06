@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "extratools:item/lumber_axe"
+    "model": "extratools:tools/lumber_axe"
   }
 }

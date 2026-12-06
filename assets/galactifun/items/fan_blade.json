@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/fan_blade"
+    "model": "galactifun:tools/fan_blade"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/skeleton_data_card"
+    "model": "infinityexpansion:mob_simulation/skeleton_data_card"
   }
 }

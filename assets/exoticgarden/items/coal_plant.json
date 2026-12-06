@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/coal_plant"
+    "model": "exotic_garden:plants/coal_plant"
   }
 }
