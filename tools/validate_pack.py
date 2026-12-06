@@ -28,6 +28,13 @@ def main() -> int:
             errors.append(f"official_items too low: {counts.get('official_items')}")
         if counts.get("addon_registered_items", 0) < 1000:
             errors.append(f"addon_registered_items too low: {counts.get('addon_registered_items')}")
+        # MIT reuse/derive should stay above zero once wired (regression guard).
+        if "mit_improved_addons" in counts and counts.get("mit_improved_addons", 0) < 50:
+            errors.append(
+                f"mit_improved_addons too low: {counts.get('mit_improved_addons')}"
+            )
+        if "arr_blocked" in data and not data.get("arr_blocked"):
+            errors.append("arr_blocked map missing entries")
 
     json_files = list(ASSETS.rglob("*.json"))
     if len(json_files) < 1000:

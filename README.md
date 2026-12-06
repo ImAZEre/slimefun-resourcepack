@@ -13,8 +13,9 @@ Combined Minecraft **Java Edition** resource pack for the Slimefun NeoForge mods
 ## What is included
 
 1. **Official Slimefun Resourcepack (MIT)** textures under `assets/slimefun/`, adapted to 26.3 `items/` + `models/item` definitions.
-2. **Coverage for every registered NeoForge item/block** in `slimefun-addons-neoforge` (Wave 1–3 + Mechanization) and core bridge samples — each gets `assets/<modid>/items/<path>.json`, `models/item`, and a texture.
-3. **Procedural placeholders** where redistributable art is unavailable (ARR packs are not vendored).
+2. **MIT reuse / derived forms** for addon IDs that match official materials or curated aliases (see `generated/inventory.json`).
+3. **Coverage for every registered NeoForge item/block** in `slimefun-addons-neoforge` (Wave 1–3 + Mechanization) and core bridge samples — each gets `assets/<modid>/items/<path>.json`, `models/item`, and a texture.
+4. **Category procedural placeholders** where redistributable art is unavailable (ARR packs are not vendored).
 
 See `THIRD_PARTY.md` and `generated/inventory.json` for license notes and counts.
 
@@ -54,9 +55,10 @@ python3 tools/validate_pack.py
 
 | Source | License | Status |
 | --- | --- | --- |
-| **To Infinity** | ARR | Gap — client optional; not in this repo |
-| **EpicTech: Slimefun Chronicles** | ARR | Gap — client optional; not in this repo |
-| **Official Slimefun Resourcepack** | MIT | Merged (textures + 26.3 models) |
+| **To Infinity** | ARR | Blocked — client optional; not in this repo |
+| **EpicTech: Slimefun Chronicles** | ARR | Blocked — client optional; not in this repo |
+| **xMikux / Infinity OptiFine packs** | Mixed / unclear | Blocked — see `THIRD_PARTY.md` |
+| **Official Slimefun Resourcepack** | MIT | Merged (+ addon reuse/derive where IDs match) |
 
 ## Sibling repos
 
@@ -65,4 +67,4 @@ python3 tools/validate_pack.py
 
 ## Status
 
-Playable coverage pack: official MIT core art + full registered-ID placeholders for addons/Mechanization.
+Playable coverage pack: official MIT core art, MIT reuse/derive for matching addon IDs, and category placeholders elsewhere. ARR packs stay blocked.

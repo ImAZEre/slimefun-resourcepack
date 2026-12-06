@@ -1,6 +1,3 @@
 {
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "slimefunwarfare:item/ndfeb_alloy_block"
-  }
+  "parent": "slimefunwarfare:block/ndfeb_alloy_block"
 }
