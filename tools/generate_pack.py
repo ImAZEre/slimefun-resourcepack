@@ -3,6 +3,7 @@
 
 Sources:
   - Official Slimefun Resourcepack (MIT): textures + model ids from models.json
+  - MIT texture reuse / derived forms for addon IDs that match official materials
   - Registered NeoForge item/block IDs from sibling slimefun4-neoforge +
     slimefun-addons-neoforge checkouts (procedural placeholders when no art)
 
@@ -25,13 +26,6 @@ OFFICIAL_PACK = Path("/tmp/slimefun-official-pack")
 ADDONS_ROOT = Path("/agent/repos/slimefun-addons-neoforge")
 CORE_ROOT = Path("/agent/repos/slimefun4-neoforge")
 
-ITEM_DEF = {
-    "model": {
-        "type": "minecraft:model",
-        "model": None,  # filled per item
-    }
-}
-
 HANDHELD_HINTS = (
     "sword",
     "pickaxe",
@@ -47,7 +41,173 @@ HANDHELD_HINTS = (
     "knife",
     "dagger",
     "scythe",
+    "paxel",
 )
+
+# Exact basename → official texture path (under textures/).
+# Only safe semantic matches — never ARR packs.
+CURATED_ALIASES: dict[str, str] = {
+    "advanced_circuit": "item/advanced_circuit_board",
+    "basic_circuit": "item/basic_circuit_board",
+    "auto_compressor": "item/multiblocks/compressor",
+    "decompressor": "item/multiblocks/compressor",
+    "fast_smeltery": "item/multiblocks/smeltery",
+    "supreme_smeltery": "item/multiblocks/smeltery",
+    "auto_enhanced_crafting_table": "item/multiblocks/enhanced_crafting_table",
+    "auto_magic_workbench": "item/multiblocks/magic_workbench",
+    "auto_armor_forge": "item/multiblocks/armor_forge",
+    "ore_washer": "item/multiblocks/ore_washer",
+    "compressor": "item/multiblocks/compressor",
+    "tier1_battery": "item/battery",
+    "tier2_battery": "item/battery",
+    "tier3_battery": "item/battery",
+    "quiet_cloth": "item/cloth",
+    "nuclear_salt": "item/salt",
+    "ultra_magnet": "item/magnet",
+    "magsteel_plate": "item/steel_plate",
+    "slimesteel_ingot": "item/steel_ingot",
+    "uranium_pellet": "item/uranium",
+    "enriched_uranium": "item/boosted_uranium",
+    "fuel_rod": "item/uranium",
+    "portable_crafter": "item/portable_crafter",
+    "ender_backpack": "item/backpacks/ender_backpack",
+    "night_vision_goggles": "item/night_vision_goggles",
+    "solar_panel": "item/solar_panel",
+    "power_crystal": "item/power_crystal",
+    "multimeter": "item/multimeter",
+    "reinforced_cloth": "item/reinforced_cloth",
+    "steel_ingot": "item/steel_ingot",
+    "steel_plate": "item/steel_plate",
+    "tin_ingot": "item/tin_ingot",
+    "lead_ingot": "item/lead_ingot",
+}
+
+# Material stem → preferred official MIT base texture for derived forms.
+MATERIAL_BASE: dict[str, str] = {
+    "uranium": "item/uranium",
+    "plutonium": "item/plutonium",
+    "neptunium": "item/neptunium",
+    "steel": "item/steel_ingot",
+    "tin": "item/tin_ingot",
+    "lead": "item/lead_ingot",
+    "aluminum": "item/aluminum_ingot",
+    "copper": "item/copper_ingot",
+    "iron": "item/iron_dust",
+    "gold": "item/gold_dust",
+    "silver": "item/silver_ingot",
+    "zinc": "item/zinc_ingot",
+    "magnesium": "item/magnesium_ingot",
+    "nickel": "item/nickel_ingot",
+    "cobalt": "item/cobalt_ingot",
+    "bronze": "item/bronze_ingot",
+    "brass": "item/brass_ingot",
+    "carbon": "item/carbon",
+    "silicon": "item/silicon",
+    "salt": "item/salt",
+    "sulfate": "item/sulfate",
+    "reinforced": "item/reinforced_plate",
+    "damascus_steel": "item/damascus_steel_ingot",
+    "hardened_metal": "item/hardened_metal",
+    "redstone_alloy": "item/redstone_alloy_ingot",
+    "aluminum_brass": "item/aluminum_brass_ingot",
+    "billon": "item/billon_ingot",
+    "duralumin": "item/duralumin_ingot",
+    "gilded_iron": "item/gilded_iron_ingot",
+    "reinforced_alloy": "item/reinforced_alloy_ingot",
+}
+
+MATERIAL_FORMS = (
+    "ingot",
+    "nugget",
+    "plate",
+    "gear",
+    "rod",
+    "raw",
+    "block",
+    "ore",
+    "dust",
+    "wire",
+    "cable",
+    "pellet",
+    "scrap",
+    "chunk",
+)
+
+CATEGORY_RULES: list[tuple[str, tuple[str, ...]]] = [
+    ("plant", ("plant", "seed", "sapling", "bush", "tree", "crop", "berry", "fruit", "leaves")),
+    (
+        "food",
+        (
+            "pie",
+            "juice",
+            "smoothie",
+            "jerky",
+            "stew",
+            "soup",
+            "bread",
+            "cake",
+            "dish",
+            "meal",
+            "burger",
+            "sandwich",
+            "cookie",
+            "candy",
+            "salad",
+        ),
+    ),
+    (
+        "machine",
+        (
+            "machine",
+            "generator",
+            "reactor",
+            "quarry",
+            "press",
+            "crusher",
+            "smelter",
+            "furnace",
+            "fabricator",
+            "assembler",
+            "extractor",
+            "refinery",
+            "centrifuge",
+            "grinder",
+            "mill",
+            "oven",
+            "chamber",
+            "factory",
+            "auto_",
+            "electric",
+            "synthesizer",
+            "constructor",
+        ),
+    ),
+    ("armor", ("helmet", "chestplate", "leggings", "boots", "armor", "suit", "goggles")),
+    (
+        "tool",
+        (
+            "sword",
+            "pickaxe",
+            "axe",
+            "shovel",
+            "hoe",
+            "blade",
+            "hammer",
+            "knife",
+            "staff",
+            "wand",
+            "bow",
+            "paxel",
+            "wrench",
+            "multimeter",
+        ),
+    ),
+    ("ingot", ("ingot", "alloy", "plate", "nugget", "gear", "rod")),
+    ("dust", ("dust", "powder", "chunk", "ore", "pellet", "scrap", "raw")),
+    ("circuit", ("circuit", "chip", "board", "cpu", "memory", "processor", "card")),
+    ("fluid", ("bucket", "cell", "tank", "coolant", "fuel", "oil", "vial", "fluid")),
+    ("gem", ("gem", "crystal", "diamond", "emerald", "shard", "pearl")),
+]
 
 
 def write_json(path: Path, data: object) -> None:
@@ -77,26 +237,84 @@ def is_handheld(path: str) -> bool:
     return any(h in base for h in HANDHELD_HINTS)
 
 
+def classify(path: str) -> str:
+    p = path.lower()
+    for cat, keys in CATEGORY_RULES:
+        if any(k in p for k in keys):
+            return cat
+    return "misc"
+
+
 def palette_for(namespace: str, path: str) -> tuple[tuple[int, int, int], tuple[int, int, int]]:
     digest = hashlib.sha1(f"{namespace}:{path}".encode()).digest()
-    # Distinct, readable placeholder colors (avoid pure black/white).
     bg = (40 + digest[0] % 180, 40 + digest[1] % 180, 40 + digest[2] % 180)
     fg = (255 - bg[0], 255 - bg[1], 255 - bg[2])
     return bg, fg
 
 
+def draw_category_silhouette(
+    img: Image.Image, category: str, fg: tuple[int, int, int], accent: tuple[int, int, int]
+) -> None:
+    """Original silhouettes so placeholders read as item types, not ARR art."""
+    draw = ImageDraw.Draw(img)
+    fga = (*fg, 255)
+    aca = (*accent, 255)
+
+    if category == "plant":
+        draw.rectangle([7, 10, 8, 14], fill=aca)
+        for pts in (
+            [(4, 9), (7, 6), (8, 6), (11, 9), (8, 9), (7, 9)],
+            [(5, 7), (7, 4), (8, 4), (10, 7)],
+        ):
+            draw.polygon(pts, fill=fga)
+    elif category == "food":
+        draw.ellipse([3, 5, 12, 13], outline=fga, fill=aca)
+        draw.arc([4, 3, 11, 8], 200, 340, fill=fga)
+    elif category == "machine":
+        draw.rectangle([3, 4, 12, 12], outline=fga, fill=aca)
+        draw.rectangle([5, 6, 7, 8], fill=fga)
+        draw.rectangle([9, 6, 10, 8], fill=fga)
+        draw.rectangle([4, 12, 5, 14], fill=fga)
+        draw.rectangle([10, 12, 11, 14], fill=fga)
+    elif category == "armor":
+        draw.polygon([(4, 5), (7, 3), (8, 3), (11, 5), (11, 8), (8, 10), (7, 10), (4, 8)], outline=fga)
+        draw.rectangle([5, 6, 10, 8], fill=aca)
+    elif category == "tool":
+        draw.line([(4, 12), (10, 4)], fill=fga, width=2)
+        draw.polygon([(9, 3), (12, 3), (12, 6)], fill=aca)
+    elif category == "ingot":
+        draw.polygon([(3, 7), (6, 4), (13, 4), (10, 7), (10, 11), (3, 11)], fill=aca, outline=fga)
+    elif category == "dust":
+        for cx, cy in ((5, 6), (9, 5), (7, 9), (11, 10), (4, 11)):
+            draw.ellipse([cx - 1, cy - 1, cx + 1, cy + 1], fill=fga)
+    elif category == "circuit":
+        draw.rectangle([3, 3, 12, 12], outline=fga, fill=aca)
+        draw.line([(3, 6), (12, 6)], fill=fga)
+        draw.line([(3, 9), (12, 9)], fill=fga)
+        draw.rectangle([6, 5, 9, 10], fill=fga)
+    elif category == "fluid":
+        draw.polygon([(5, 3), (10, 3), (12, 6), (12, 13), (3, 13), (3, 6)], outline=fga)
+        draw.rectangle([4, 8, 11, 12], fill=aca)
+    elif category == "gem":
+        draw.polygon([(8, 2), (13, 8), (8, 14), (2, 8)], fill=aca, outline=fga)
+    else:
+        draw.rectangle([3, 3, 12, 12], outline=fga)
+        draw.line([(4, 4), (11, 11)], fill=fga)
+        draw.line([(11, 4), (4, 11)], fill=fga)
+
+
 def make_placeholder_png(dest: Path, namespace: str, path: str, size: int = 16) -> None:
     dest.parent.mkdir(parents=True, exist_ok=True)
     bg, fg = palette_for(namespace, path)
-    img = Image.new("RGBA", (size, size), (*bg, 255))
+    # Soften bg slightly for readability
+    bg2 = tuple(max(20, min(220, c)) for c in bg)
+    accent = tuple((c + 80) % 200 + 40 for c in bg2)
+    img = Image.new("RGBA", (size, size), (*bg2, 255))
     draw = ImageDraw.Draw(img)
-    # Border + diagonal so missing art is obvious in-game.
-    draw.rectangle([0, 0, size - 1, size - 1], outline=(*fg, 255))
-    draw.line([(1, 1), (size - 2, size - 2)], fill=(*fg, 255))
-    draw.line([(size - 2, 1), (1, size - 2)], fill=(*fg, 255))
-    # Initial from path
-    initial = path.rsplit("/", 1)[-1][:1].upper() or "?"
-    # Tiny 3x5 bitmap font for one letter
+    draw.rectangle([0, 0, size - 1, size - 1], outline=(*fg, 200))
+    category = classify(path)
+    draw_category_silhouette(img, category, fg, accent)
+
     glyphs = {
         "A": ["010", "101", "111", "101", "101"],
         "B": ["110", "101", "110", "101", "110"],
@@ -137,15 +355,131 @@ def make_placeholder_png(dest: Path, namespace: str, path: str, size: int = 16) 
         "9": ["010", "101", "011", "001", "110"],
         "_": ["000", "000", "000", "000", "111"],
     }
+    initial = path.rsplit("/", 1)[-1][:1].upper() or "?"
     pattern = glyphs.get(initial, glyphs["?"])
-    ox, oy = 6, 5
+    ox, oy = 12, 11
     for y, row in enumerate(pattern):
         for x, bit in enumerate(row):
             if bit == "1":
-                px, py = ox + x, oy + y
+                px, py = ox + x - 1, oy + y - 1
                 if 0 <= px < size and 0 <= py < size:
                     img.putpixel((px, py), (*fg, 255))
     img.save(dest)
+
+
+def index_official_textures(tex_root: Path) -> dict[str, Path]:
+    """Map basename and full relative path (no .png) → file path."""
+    index: dict[str, Path] = {}
+    for png in tex_root.rglob("*.png"):
+        rel = str(png.relative_to(tex_root)).replace("\\", "/")[:-4]
+        index[rel] = png
+        base = rel.rsplit("/", 1)[-1]
+        # Prefer shorter/non-nested path when colliding
+        if base not in index or len(rel) < len(
+            str(index[base].relative_to(tex_root)).replace("\\", "/")[:-4]
+        ):
+            index[base] = png
+    return index
+
+
+def apply_form_overlay(img: Image.Image, form: str) -> Image.Image:
+    """Original corner badge on a copied MIT texture to mark material form."""
+    out = img.convert("RGBA").copy()
+    draw = ImageDraw.Draw(out)
+    badge = (20, 20, 20, 220)
+    ink = (240, 240, 240, 255)
+    # Clear 5x5 corner
+    draw.rectangle([11, 11, 15, 15], fill=badge)
+    if form in ("ingot",):
+        draw.rectangle([12, 12, 14, 14], fill=ink)
+    elif form in ("nugget", "pellet"):
+        draw.point([(13, 13)], fill=ink)
+    elif form in ("plate",):
+        draw.rectangle([12, 12, 14, 13], fill=ink)
+    elif form in ("gear",):
+        draw.rectangle([12, 12, 14, 14], outline=ink)
+        draw.point([(13, 13)], fill=ink)
+    elif form in ("rod", "wire", "cable"):
+        draw.line([(13, 11), (13, 15)], fill=ink)
+    elif form in ("block",):
+        draw.rectangle([12, 12, 14, 14], outline=ink)
+    elif form in ("ore", "raw", "chunk", "scrap", "dust"):
+        draw.point([(12, 12), (14, 12), (13, 14)], fill=ink)
+    else:
+        draw.point([(13, 13)], fill=ink)
+    return out
+
+
+def resolve_mit_source(
+    item_path: str, official_index: dict[str, Path]
+) -> tuple[str, Path, str] | None:
+    """Return (mode, source_png, form_or_empty) for MIT reuse/derive, else None.
+
+    mode: 'reuse' | 'derived'
+    """
+    base = item_path.rsplit("/", 1)[-1]
+
+    if base in CURATED_ALIASES:
+        rel = CURATED_ALIASES[base]
+        if rel in official_index:
+            return "reuse", official_index[rel], ""
+    if base in official_index:
+        return "reuse", official_index[base], ""
+
+    for prefix in ("washed_", "card_"):
+        if base.startswith(prefix):
+            stem = base[len(prefix) :]
+            if stem in official_index:
+                return "reuse", official_index[stem], ""
+            if stem in CURATED_ALIASES and CURATED_ALIASES[stem] in official_index:
+                return "reuse", official_index[CURATED_ALIASES[stem]], ""
+
+    # Material + form derivation (longest stem first)
+    for mat in sorted(MATERIAL_BASE.keys(), key=len, reverse=True):
+        tex_rel = MATERIAL_BASE[mat]
+        if tex_rel not in official_index and mat not in official_index:
+            continue
+        src = official_index.get(tex_rel) or official_index.get(mat)
+        if src is None:
+            continue
+        if base == mat:
+            return "reuse", src, ""
+        if base.startswith(mat + "_"):
+            form = base[len(mat) + 1 :]
+            # Allow compound forms like structural_plate → treat last token
+            form_token = form.rsplit("_", 1)[-1]
+            if form in MATERIAL_FORMS or form_token in MATERIAL_FORMS:
+                return "derived", src, form_token if form_token in MATERIAL_FORMS else form
+        if base.endswith("_" + mat):
+            # e.g. molten_steel — reuse base material art
+            return "derived", src, "fluid" if "molten" in base or "vial" in base else "dust"
+
+    return None
+
+
+def install_texture(
+    dest: Path,
+    resolution: tuple[str, Path, str] | None,
+    namespace: str,
+    path: str,
+) -> str:
+    """Write texture to dest; return art kind: mit_reuse|mit_derived|placeholder."""
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    if resolution is None:
+        make_placeholder_png(dest, namespace, path)
+        return "placeholder"
+    mode, src, form = resolution
+    img = Image.open(src)
+    if mode == "derived":
+        img = apply_form_overlay(img, form or "dust")
+        img.save(dest)
+        return "mit_derived"
+    # Direct reuse — copy bytes when possible to preserve originals
+    if form:
+        apply_form_overlay(img, form).save(dest)
+        return "mit_derived"
+    shutil.copy2(src, dest)
+    return "mit_reuse"
 
 
 def discover_mod_ids(root: Path) -> dict[str, str]:
@@ -161,8 +495,6 @@ def discover_mod_ids(root: Path) -> dict[str, str]:
         if "modules" in p.parts:
             module = p.parts[p.parts.index("modules") + 1]
             mapping[module] = m.group(1)
-        elif p.parts[0] == "mechanization" or (len(p.parts) > 1 and p.parts[0] == "."):
-            mapping["mechanization"] = m.group(1)
         if "mechanization" in p.parts:
             mapping["mechanization"] = m.group(1)
     return mapping
@@ -181,7 +513,6 @@ def extract_bound_ids(addons_root: Path) -> dict[str, dict[str, str]]:
     mod_ids = discover_mod_ids(addons_root)
     result: dict[str, dict[str, str]] = defaultdict(dict)
 
-    # id("x") or EgIds.id("x") / GastroIds.id("x") / ModIds.id("x")
     field_pat = re.compile(
         r"public\s+static\s+final\s+SlimefunItemId\s+([A-Z0-9_]+)\s*=\s*"
         r"(?:[A-Za-z0-9_]+\.)?id\(\s*\"([a-z0-9_./-]+)\"\s*\)"
@@ -190,7 +521,6 @@ def extract_bound_ids(addons_root: Path) -> dict[str, dict[str, str]]:
         r"registerBound(Item|Block|Machine)\(\s*\w+\s*,\s*"
         r"(?:(?:[A-Za-z0-9_]+\.)?item\(\s*)?([A-Z0-9_]+)"
     )
-    # registerItem(bridge, items, FIELD, "Name")
     reg_item_pat = re.compile(
         r"register(?:Item|Block|Machine)\(\s*\w+\s*,\s*\w+\s*,\s*([A-Z0-9_]+)\s*,"
     )
@@ -217,10 +547,8 @@ def extract_bound_ids(addons_root: Path) -> dict[str, dict[str, str]]:
             path = fields.get(field)
             if not path or path.startswith(("guide_", "research_", "group_")):
                 continue
-            # Prefer existing more specific kind
             result[ns].setdefault(path, "item")
 
-        # Catalog files: treat all non-guide fields as items if register methods present
         if p.parent.name == "items" or p.name in {
             "Materials.java",
             "Machines.java",
@@ -236,7 +564,11 @@ def extract_bound_ids(addons_root: Path) -> dict[str, dict[str, str]]:
             "Gear.java",
             "Blocks.java",
         }:
-            has_register = "registerBound" in text or "registerItem(" in text or "registerMachine(" in text
+            has_register = (
+                "registerBound" in text
+                or "registerItem(" in text
+                or "registerMachine(" in text
+            )
             if has_register or "public static void register" in text:
                 for field, path in fields.items():
                     if path.startswith(("guide_", "research_", "group_")):
@@ -274,7 +606,6 @@ def emit_item_assets(
     also_block: bool = False,
 ) -> None:
     """Write items/, models/item/, optional blockstate + block model."""
-    # Texture may already exist (official) or be created by caller.
     model_rel = f"item/{item_path}"
     write_json(
         assets / namespace / "models" / "item" / f"{item_path}.json",
@@ -285,7 +616,6 @@ def emit_item_assets(
         item_definition(namespace, model_rel),
     )
     if also_block:
-        # Simple cube using the item texture on all faces.
         write_json(
             assets / namespace / "models" / "block" / f"{item_path}.json",
             {
@@ -297,7 +627,6 @@ def emit_item_assets(
             assets / namespace / "blockstates" / f"{item_path}.json",
             {"variants": {"": {"model": f"{namespace}:block/{item_path}"}}},
         )
-        # Item model for blocks: point at block model
         write_json(
             assets / namespace / "models" / "item" / f"{item_path}.json",
             {"parent": f"{namespace}:block/{item_path}"},
@@ -305,49 +634,81 @@ def emit_item_assets(
 
 
 def main() -> None:
+    if not OFFICIAL_PACK.is_dir():
+        raise SystemExit(
+            f"Official MIT pack missing at {OFFICIAL_PACK}. "
+            "Clone https://github.com/Slimefun/Resourcepack there first."
+        )
+    if not ADDONS_ROOT.is_dir():
+        raise SystemExit(f"Addons checkout missing at {ADDONS_ROOT}")
+
     assets = REPO_ROOT / "assets"
-    # Clean previous generated trees but keep structure roots
     if assets.exists():
         shutil.rmtree(assets)
     assets.mkdir(parents=True)
 
-    inventory: dict[str, dict] = {
+    inventory: dict[str, object] = {
         "official_textures": [],
         "official_items": [],
         "core_registered": {},
         "addon_registered": {},
         "placeholder_items": [],
-        "official_covered_registered": [],
+        "mit_reused": [],
+        "mit_derived": [],
         "gaps": {},
+        "arr_blocked": {
+            "to_infinity": {
+                "license": "ARR (Racingsky)",
+                "link": "https://modrinth.com/resourcepack/to-infinity",
+                "impact": "InfinityExpansion / high-tier fantasy art not vendored",
+            },
+            "epictech": {
+                "license": "ARR (MechanicalOdyssey)",
+                "link": "https://www.curseforge.com/minecraft/texture-packs/epictech-slimefun-chronicles",
+                "impact": "Machine/CIT EpicTech art not vendored",
+            },
+            "xmikux_slimefun_resourcepack": {
+                "license": "Mixed / third-party ARR textures (author warning)",
+                "link": "https://github.com/xMikux/Slimefun-Resourcepack",
+                "impact": "Not vendored; remix pack warns most textures retain original authors' rights",
+            },
+            "infinity_textures_optifine": {
+                "license": "Unclear / no redistribution grant found",
+                "link": "https://github.com/Mooy1/InfinityExpansion/releases/tag/v1",
+                "impact": "InfinityExpansion OptiFine pack not vendored without explicit rights",
+            },
+        },
     }
 
-    # --- Official MIT pack ---
     textures = copy_official_textures(assets)
     inventory["official_textures"] = textures
     tex_set = set(textures)
+    official_src_index = index_official_textures(
+        OFFICIAL_PACK / "assets" / "slimefun" / "textures"
+    )
+
     official = load_official_models()
     for key, cfg in official.items():
         item_id = cfg.get("id") or key.lower()
         texture = cfg.get("texture") or item_id
-        # Official textures live under textures/item/...
         texture_rel = f"item/{texture}"
-        if texture_rel not in tex_set and f"item/{texture}" not in tex_set:
-            # Some textures nested (talismans/, etc.) — accept if any endswith
-            if not any(t == texture_rel or t.endswith("/" + texture) or t == f"item/{texture}" for t in tex_set):
-                inventory["gaps"].setdefault("official_missing_texture", []).append(item_id)
-                continue
+        if texture_rel not in tex_set and not any(
+            t == texture_rel or t.endswith("/" + texture) or t == f"item/{texture}"
+            for t in tex_set
+        ):
+            inventory["gaps"].setdefault("official_missing_texture", []).append(item_id)
+            continue
         handheld = cfg.get("template") == "HANDHELD" or is_handheld(item_id)
         emit_item_assets(
             assets,
             "slimefun",
             item_id,
-            texture_rel if texture_rel in tex_set or any(t == texture_rel for t in tex_set) else f"item/{texture}",
+            texture_rel if texture_rel in tex_set else f"item/{texture}",
             handheld=handheld,
             also_block=False,
         )
         inventory["official_items"].append(item_id)
 
-    # --- Core registered samples ---
     core = {
         "bridge_dust": "item",
         "bridge_marker": "block",
@@ -355,12 +716,16 @@ def main() -> None:
     }
     inventory["core_registered"] = core
     for path, kind in core.items():
-        # Prefer official texture if names match; else placeholder
         texture_rel = f"item/{path}"
         tex_path = assets / "slimefun" / "textures" / f"{texture_rel}.png"
-        if not tex_path.exists():
-            make_placeholder_png(tex_path, "slimefun", path)
+        resolution = resolve_mit_source(path, official_src_index)
+        kind_art = install_texture(tex_path, resolution, "slimefun", path)
+        if kind_art == "placeholder":
             inventory["placeholder_items"].append(f"slimefun:{path}")
+        elif kind_art == "mit_reuse":
+            inventory["mit_reused"].append(f"slimefun:{path}")
+        else:
+            inventory["mit_derived"].append(f"slimefun:{path}")
         emit_item_assets(
             assets,
             "slimefun",
@@ -370,18 +735,22 @@ def main() -> None:
             also_block=kind in ("block", "machine"),
         )
 
-    # --- Addon + mechanization registered ---
     bound = extract_bound_ids(ADDONS_ROOT)
     inventory["addon_registered"] = {ns: sorted(paths) for ns, paths in sorted(bound.items())}
 
     for ns, paths in sorted(bound.items()):
         for path, kind in sorted(paths.items()):
             texture_rel = f"item/{path}"
-            # Official slimefun textures don't apply to addon namespaces.
             tex_path = assets / ns / "textures" / f"{texture_rel}.png"
-            if not tex_path.exists():
-                make_placeholder_png(tex_path, ns, path)
-                inventory["placeholder_items"].append(f"{ns}:{path}")
+            resolution = resolve_mit_source(path, official_src_index)
+            kind_art = install_texture(tex_path, resolution, ns, path)
+            full_id = f"{ns}:{path}"
+            if kind_art == "placeholder":
+                inventory["placeholder_items"].append(full_id)
+            elif kind_art == "mit_reuse":
+                inventory["mit_reused"].append(full_id)
+            else:
+                inventory["mit_derived"].append(full_id)
             emit_item_assets(
                 assets,
                 ns,
@@ -391,7 +760,6 @@ def main() -> None:
                 also_block=kind in ("block", "machine"),
             )
 
-    # Stats
     inventory["counts"] = {
         "official_textures": len(inventory["official_textures"]),
         "official_items": len(inventory["official_items"]),
@@ -399,12 +767,13 @@ def main() -> None:
         "addon_namespaces": len(bound),
         "addon_registered_items": sum(len(v) for v in bound.values()),
         "placeholders": len(inventory["placeholder_items"]),
+        "mit_reused": len(inventory["mit_reused"]),
+        "mit_derived": len(inventory["mit_derived"]),
+        "mit_improved_addons": len(inventory["mit_reused"]) + len(inventory["mit_derived"]),
     }
 
-    # Write inventory for docs / CI
     out = REPO_ROOT / "generated" / "inventory.json"
     out.parent.mkdir(parents=True, exist_ok=True)
-    # Trim huge placeholder list in summary file — keep counts + per-ns
     slim = {
         "counts": inventory["counts"],
         "core_registered": inventory["core_registered"],
@@ -412,16 +781,20 @@ def main() -> None:
         "addon_registered": inventory["addon_registered"],
         "official_items": inventory["official_items"],
         "official_textures": inventory["official_textures"],
+        "mit_reused": inventory["mit_reused"],
+        "mit_derived": inventory["mit_derived"],
         "gaps": inventory["gaps"],
+        "arr_blocked": inventory["arr_blocked"],
         "placeholder_policy": (
             "Addon/mechanization/core sample items without redistributable art "
-            "use original procedural 16x16 placeholders. ARR packs (To Infinity, "
-            "EpicTech) are not vendored."
+            "use original procedural 16x16 category placeholders. Where an addon "
+            "ID matches Official Slimefun Resourcepack (MIT) art, that texture is "
+            "reused or lightly derived (form badge). ARR packs (To Infinity, "
+            "EpicTech) and unclear-license packs are not vendored."
         ),
     }
     out.write_text(json.dumps(slim, indent=2) + "\n", encoding="utf-8")
 
-    # Manifest of every generated namespaced id
     all_ids = [f"slimefun:{i}" for i in inventory["official_items"]]
     all_ids += [f"slimefun:{p}" for p in core]
     for ns, paths in inventory["addon_registered"].items():
@@ -432,6 +805,7 @@ def main() -> None:
 
     print(json.dumps(slim["counts"], indent=2))
     print("namespaces:", ", ".join(sorted(bound)))
+    print("ARR blocked:", ", ".join(sorted(inventory["arr_blocked"].keys())))
 
 
 if __name__ == "__main__":

@@ -1,6 +1,3 @@
 {
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "slimefunwarfare:item/monazite"
-  }
+  "parent": "slimefunwarfare:block/monazite"
 }
