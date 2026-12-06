@@ -17,7 +17,7 @@ Combined Minecraft **Java Edition** resource pack for the Slimefun NeoForge mods
 3. **Coverage for every registered NeoForge item/block** in `slimefun-addons-neoforge` (Wave 1–3 + Mechanization) and core bridge samples — each gets `assets/<modid>/items/<path>.json`, `models/item`, and a texture.
 4. **Category procedural placeholders** where redistributable art is unavailable (ARR packs are not vendored).
 
-See `THIRD_PARTY.md` and `generated/inventory.json` for license notes and counts.
+See `THIRD_PARTY.md`, `generated/inventory.json`, and `generated/arr_blocked_ids.md` for license notes, counts, and ARR-blocked ID TODOs.
 
 ## Layout
 
