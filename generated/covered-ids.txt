@@ -2703,9 +2703,19 @@ supreme:diamond_quarry
 supreme:dust_amethyst
 supreme:dust_glow_ink
 supreme:dust_netherite
+supreme:electric_core_i
+supreme:electric_core_ii
+supreme:electric_core_iii
 supreme:electric_crafter_i
 supreme:electric_crafter_ii
 supreme:electric_crafter_iii
+supreme:electric_gear_i
+supreme:electric_gear_ii
+supreme:electric_gear_iii
+supreme:electric_item
+supreme:electric_magical_i
+supreme:electric_magical_ii
+supreme:electric_magical_iii
 supreme:empty_mobtech
 supreme:forge_ingot_i
 supreme:forge_ingot_ii
@@ -2734,6 +2744,7 @@ supreme:lux_generator
 supreme:magic_altar_i
 supreme:magic_altar_ii
 supreme:magic_altar_iii
+supreme:main_item
 supreme:manganese_plate
 supreme:mob_collector_machine_i
 supreme:mob_collector_machine_ii
@@ -2744,6 +2755,9 @@ supreme:mob_collector_tool_iii
 supreme:mob_tech_collector_machine
 supreme:mob_tech_collector_machine_ii
 supreme:mob_tech_collector_machine_iii
+supreme:multiblock_core
+supreme:multiblock_gear
+supreme:multiblock_magical
 supreme:petrifier_machine
 supreme:platinum_plate
 supreme:refined_core
