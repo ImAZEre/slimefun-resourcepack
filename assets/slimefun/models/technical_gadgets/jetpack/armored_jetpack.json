@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "slimefun:technical_gadgets/jetpack/armored_jetpack"
+  }
+}

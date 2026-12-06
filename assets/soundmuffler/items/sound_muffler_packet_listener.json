@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "soundmuffler:misc/sound_muffler_packet_listener"
+  }
+}

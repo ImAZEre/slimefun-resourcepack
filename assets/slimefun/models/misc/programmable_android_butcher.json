@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "slimefun:misc/programmable_android_butcher"
+  }
+}

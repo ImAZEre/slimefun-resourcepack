@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "slimefun:magical_armor/slime_armor_steel/slime_steel_leggings"
+  }
+}

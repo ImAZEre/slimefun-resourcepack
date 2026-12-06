@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "slimefun:armor/hazmat_suit/hazmat_leggings"
+  }
+}

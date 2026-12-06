@@ -365,6 +365,13 @@ def resolve_remake_layout(
     if entry and entry.get("texture"):
         tex_rel = entry["texture"]
         model_rel = entry.get("model") or tex_rel
+        # Remake slimefun listings were scanned with a leading ``slimefun/`` folder;
+        # strip it so assets land at ``armor/...`` under the slimefun namespace.
+        for ns_prefix in (f"{asset_ns}/", f"{neoforge_ns}/"):
+            if tex_rel.startswith(ns_prefix):
+                tex_rel = tex_rel[len(ns_prefix) :]
+            if model_rel.startswith(ns_prefix):
+                model_rel = model_rel[len(ns_prefix) :]
         return asset_ns, tex_rel, model_rel
 
     if "/" in item_path:
@@ -685,6 +692,64 @@ def module_for(path: Path) -> str | None:
     return None
 
 
+def _list_of_strings(java_text: str, list_name: str) -> list[str]:
+    match = re.search(
+        rf"(?:private |public )?static final List<String> {list_name}\s*=\s*List\.of\((.*?)\);",
+        java_text,
+        re.S,
+    )
+    if not match:
+        return []
+    return re.findall(r'"([a-z0-9_]+)"', match.group(1))
+
+
+def extract_core_bound_ids(core_root: Path) -> dict[str, str]:
+    """Return {path: kind} for slimefun Bound* gameplay registrations (core #18+)."""
+    gameplay = core_root / "src/main/java/io/github/imazere/slimefun/api/catalog/gameplay"
+    bridge = (
+        core_root
+        / "src/main/java/io/github/imazere/slimefun/bridge/catalog/CoreGameplayBindings.java"
+    )
+    result: dict[str, str] = {}
+
+    materials = gameplay / "CoreMaterialBindings.java"
+    if materials.is_file():
+        for path in _list_of_strings(materials.read_text(errors="ignore"), "MATERIALS"):
+            result[path] = "item"
+
+    tools = gameplay / "CoreToolListeners.java"
+    if tools.is_file():
+        for path in _list_of_strings(tools.read_text(errors="ignore"), "TOOLS"):
+            result[path] = "item"
+
+    if bridge.is_file():
+        for path in _list_of_strings(bridge.read_text(errors="ignore"), "PLACEABLE_BLOCKS"):
+            result[path] = "block"
+
+    multiblocks = gameplay / "CoreMultiblockBindings.java"
+    if multiblocks.is_file():
+        text = multiblocks.read_text(errors="ignore")
+        for path in re.findall(r'\bid\(\s*"([a-z0-9_]+)"\s*\)', text):
+            result[path] = "block"
+
+    machines = gameplay / "CoreMachineBehaviors.java"
+    if machines.is_file():
+        text = machines.read_text(errors="ignore")
+        for path in re.findall(r'\bid\(\s*"([a-z0-9_]+)"\s*\)', text):
+            result[path] = "machine"
+        for match in re.finditer(r"List\.of\((.*?)\);", text, re.S):
+            for path in re.findall(r'"([a-z0-9_]+)"', match.group(1)):
+                # Cargo / idle machine string lists inside behaviors.
+                if path not in result:
+                    result[path] = "machine"
+
+    # Bridge samples always present for NeoForge smoke assets.
+    result.setdefault("bridge_dust", "item")
+    result.setdefault("bridge_marker", "block")
+    result.setdefault("bridge_generator", "machine")
+    return result
+
+
 def extract_bound_ids(addons_root: Path) -> dict[str, dict[str, str]]:
     """Return {namespace: {path: kind}} where kind in item|block|machine."""
     mod_ids = discover_mod_ids(addons_root)
@@ -892,16 +957,28 @@ def main() -> None:
     remake_index = load_remake_index()
     remake_aligned = 0
 
-    core = {
-        "bridge_dust": "item",
-        "bridge_marker": "block",
-        "bridge_generator": "machine",
-    }
+    if not CORE_ROOT.is_dir():
+        raise SystemExit(f"Core checkout missing at {CORE_ROOT}")
+
+    core = extract_core_bound_ids(CORE_ROOT)
     inventory["core_registered"] = core
-    for path, kind in core.items():
-        # Bridge samples are NeoForge-only; keep slimefun:item/ paths.
-        texture_rel = f"item/{path}"
-        tex_path = assets / "slimefun" / "textures" / f"{texture_rel}.png"
+    official_item_set = set(inventory["official_items"])
+    for path, kind in sorted(core.items()):
+        # Official MIT models already emitted flat ids under items/<id>.json — skip
+        # duplicate asset write, but keep the Bound* id in core_registered / covered.
+        if path in official_item_set and (
+            assets / "slimefun" / "items" / f"{path}.json"
+        ).is_file():
+            continue
+        asset_ns, texture_rel, model_rel = resolve_remake_layout(
+            "slimefun", path, remake_index
+        )
+        if texture_rel != f"item/{path}" or asset_ns != "slimefun" or model_rel != texture_rel:
+            remake_aligned += 1
+        # Bridge samples stay on slimefun:item/ paths for NeoForge smoke assets.
+        if path.startswith("bridge_"):
+            asset_ns, texture_rel, model_rel = "slimefun", f"item/{path}", f"item/{path}"
+        tex_path = assets / asset_ns / "textures" / f"{texture_rel}.png"
         resolution = resolve_mit_source(path, official_src_index)
         kind_art = install_texture(tex_path, resolution, "slimefun", path)
         if kind_art == "placeholder":
@@ -915,8 +992,11 @@ def main() -> None:
             "slimefun",
             path,
             texture_rel,
-            handheld=False,
+            handheld=is_handheld(path),
             also_block=kind in ("block", "machine"),
+            model_ns=asset_ns,
+            model_rel=model_rel,
+            texture_ns=asset_ns,
         )
 
     bound = extract_bound_ids(ADDONS_ROOT)
@@ -1045,11 +1125,11 @@ def main() -> None:
         "arr_blocked": inventory["arr_blocked"],
         "arr_blocked_item_ids": inventory["arr_blocked_item_ids"],
         "placeholder_policy": (
-            "Addon/mechanization/core sample items without redistributable art "
-            "use original procedural 16x16 category placeholders on remake-"
-            "compatible paths (tools/remake_path_index.json). Where an addon "
-            "ID matches Official Slimefun Resourcepack (MIT) art, that texture is "
-            "reused or lightly derived (form badge). ARR remake packs (To Infinity, "
+            "Addon/mechanization/core Bound* gameplay ids without redistributable "
+            "art use original procedural 16x16 category placeholders on remake-"
+            "compatible paths (tools/remake_path_index.json). Where an id matches "
+            "Official Slimefun Resourcepack (MIT) art, that texture is reused or "
+            "lightly derived (form badge). ARR remake packs (To Infinity, "
             "EpicTech, xMikux-style Slimefun 1.21.5+ remake) are client-side only "
             "and are not vendored — see arr_blocked_item_ids and "
             "generated/arr_blocked_ids.md."
@@ -1064,6 +1144,8 @@ def main() -> None:
 
     all_ids = [f"slimefun:{i}" for i in inventory["official_items"]]
     all_ids += [f"slimefun:{p}" for p in core]
+    # Covered set is the union; Bound* paths that reuse official flat ids are
+    # already present once via official_items / core.
     for ns, paths in inventory["addon_registered"].items():
         all_ids += [f"{ns}:{p}" for p in paths]
     (REPO_ROOT / "generated" / "covered-ids.txt").write_text(

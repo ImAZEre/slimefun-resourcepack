@@ -76,23 +76,28 @@ def main() -> int:
         except json.JSONDecodeError as exc:
             errors.append(f"invalid JSON {path.relative_to(ROOT)}: {exc}")
 
-    # Every items/*.json should point at an existing models/*.json
-    for item_def in ASSETS.rglob("items/**/*.json"):
-        # path assets/<ns>/items/<id>.json
-        try:
-            rel = item_def.relative_to(ASSETS)
-            ns = rel.parts[0]
-            data = json.loads(item_def.read_text(encoding="utf-8"))
-            model = data["model"]["model"]  # ns:item/...
-            if ":" not in model:
-                errors.append(f"{item_def}: model missing namespace")
-                continue
-            mns, mpath = model.split(":", 1)
-            model_file = ASSETS / mns / "models" / f"{mpath}.json"
-            if not model_file.is_file():
-                errors.append(f"missing model for {item_def.relative_to(ROOT)} -> {model}")
-        except Exception as exc:  # noqa: BLE001
-            errors.append(f"{item_def.relative_to(ROOT)}: {exc}")
+    # Every NeoForge items/<id>.json should point at an existing models/*.json.
+    # Do not use assets.rglob("items/**") — remake layouts place models under
+    # models/items/... which would be mistaken for item definitions.
+    for ns_dir in sorted(p for p in ASSETS.iterdir() if p.is_dir()):
+        items_dir = ns_dir / "items"
+        if not items_dir.is_dir():
+            continue
+        for item_def in items_dir.rglob("*.json"):
+            try:
+                data = json.loads(item_def.read_text(encoding="utf-8"))
+                model = data["model"]["model"]  # ns:path/...
+                if ":" not in model:
+                    errors.append(f"{item_def}: model missing namespace")
+                    continue
+                mns, mpath = model.split(":", 1)
+                model_file = ASSETS / mns / "models" / f"{mpath}.json"
+                if not model_file.is_file():
+                    errors.append(
+                        f"missing model for {item_def.relative_to(ROOT)} -> {model}"
+                    )
+            except Exception as exc:  # noqa: BLE001
+                errors.append(f"{item_def.relative_to(ROOT)}: {exc}")
 
     if errors:
         print("VALIDATION FAILED")
