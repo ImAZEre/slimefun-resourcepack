@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultimategenerators2:item/ender_crystal_generator_base"
+  }
+}

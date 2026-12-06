@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "coloredenderchests:item/colored_ender_chest_small_12_12_12"
+  }
+}

@@ -53,33 +53,97 @@ CURATED_ALIASES: dict[str, str] = {
     "decompressor": "item/multiblocks/compressor",
     "fast_smeltery": "item/multiblocks/smeltery",
     "supreme_smeltery": "item/multiblocks/smeltery",
+    "advanced_smeltery": "item/multiblocks/smeltery",
     "auto_enhanced_crafting_table": "item/multiblocks/enhanced_crafting_table",
     "auto_magic_workbench": "item/multiblocks/magic_workbench",
     "auto_armor_forge": "item/multiblocks/armor_forge",
     "ore_washer": "item/multiblocks/ore_washer",
     "compressor": "item/multiblocks/compressor",
+    "fast_crusher": "item/multiblocks/ore_crusher",
+    "ore_crusher": "item/multiblocks/ore_crusher",
     "tier1_battery": "item/battery",
     "tier2_battery": "item/battery",
     "tier3_battery": "item/battery",
+    "portable_battery": "item/battery",
+    "portable_battery_charged": "item/battery",
+    "creative_battery": "item/battery",
     "quiet_cloth": "item/cloth",
     "nuclear_salt": "item/salt",
     "ultra_magnet": "item/magnet",
+    "electro_magnet": "item/electro_magnet",
+    "infused_magnet": "item/infused_magnet",
     "magsteel_plate": "item/steel_plate",
     "slimesteel_ingot": "item/steel_ingot",
+    "stainless_steel_ingot": "item/steel_ingot",
+    "titanium_steel_ingot": "item/steel_ingot",
+    "titanium_steel_plate": "item/steel_plate",
     "uranium_pellet": "item/uranium",
     "enriched_uranium": "item/boosted_uranium",
     "fuel_rod": "item/uranium",
+    "coolant_cell": "item/nether_ice_coolant_cell",
+    "reactor_coolant_cell": "item/reactor_collant_cell",
+    "reactor_collant_cell": "item/reactor_collant_cell",
     "portable_crafter": "item/portable_crafter",
     "ender_backpack": "item/backpacks/ender_backpack",
     "night_vision_goggles": "item/night_vision_goggles",
     "solar_panel": "item/solar_panel",
+    "basic_panel": "item/solar_panel",
+    "advanced_panel": "item/solar_panel",
+    "celestial_panel": "item/solar_panel",
+    "void_panel": "item/solar_panel",
+    "infinite_panel": "item/solar_array",
+    "advanced_solar_generator": "item/solar_panel",
+    "solar_wafer": "item/solar_panel",
+    "solar_array": "item/solar_array",
     "power_crystal": "item/power_crystal",
+    "lava_crystal": "item/lava_crystal",
     "multimeter": "item/multimeter",
     "reinforced_cloth": "item/reinforced_cloth",
     "steel_ingot": "item/steel_ingot",
     "steel_plate": "item/steel_plate",
     "tin_ingot": "item/tin_ingot",
     "lead_ingot": "item/lead_ingot",
+    "carbonado": "item/carbonado",
+    "raw_carbonado": "item/raw_carbonado",
+    "thornium_carbonado": "item/carbonado",
+    "watering_can": "item/can",
+    "fireproof_rune": "item/runes/fire",
+    "unbreakable_rune": "item/runes/soulbound",
+    "vein_miner_rune": "item/runes/earth",
+    "plastic_sheet": "item/plastic_sheet",
+    "stone_chunk": "item/stone_chunk",
+    "sifted_ore": "item/sifted_ore",
+    "crushed_ore": "item/crushed_ore",
+    "pulverized_ore": "item/pulverized_ore",
+    "pure_ore_cluster": "item/pure_ore_cluster",
+    "compressed_carbon": "item/compressed_carbon",
+    "carbon_chunk": "item/carbon_chunk",
+    "small_uranium": "item/small_uranium",
+    "tiny_uranium": "item/tiny_uranium",
+    "bucket_of_oil": "item/bucket_of_oil",
+    "bucket_of_fuel": "item/bucket_of_fuel",
+    "chef_android_trainer": "item/android_memory_core",
+    "android_memory_core": "item/android_memory_core",
+    "portable_geo_scanner": "item/portable_geo_scanner",
+    "synthetic_emerald": "item/synthetic_emerald",
+    "synthetic_sapphire": "item/synthetic_sapphire",
+}
+
+# Singularity stem → official MIT dust/rune (derived with singularity badge).
+SINGULARITY_BASE: dict[str, str] = {
+    "aluminum": "item/aluminum_dust",
+    "copper": "item/copper_dust",
+    "gold": "item/gold_dust",
+    "iron": "item/iron_dust",
+    "lead": "item/lead_dust",
+    "magnesium": "item/magnesium_dust",
+    "silver": "item/silver_dust",
+    "tin": "item/tin_dust",
+    "zinc": "item/zinc_dust",
+    "coal": "item/carbon",
+    "carbon": "item/carbon",
+    "earth": "item/runes/earth",
+    "magic": "item/magical_lump3",
 }
 
 # Material stem → preferred official MIT base texture for derived forms.
@@ -107,13 +171,15 @@ MATERIAL_BASE: dict[str, str] = {
     "sulfate": "item/sulfate",
     "reinforced": "item/reinforced_plate",
     "damascus_steel": "item/damascus_steel_ingot",
-    "hardened_metal": "item/hardened_metal",
+    "hardened_metal": "item/hardened_metal_ingot",
     "redstone_alloy": "item/redstone_alloy_ingot",
     "aluminum_brass": "item/aluminum_brass_ingot",
     "billon": "item/billon_ingot",
     "duralumin": "item/duralumin_ingot",
     "gilded_iron": "item/gilded_iron_ingot",
     "reinforced_alloy": "item/reinforced_alloy_ingot",
+    "carbonado": "item/carbonado",
+    "ferrosilicon": "item/ferrosilicon",
 }
 
 MATERIAL_FORMS = (
@@ -131,10 +197,11 @@ MATERIAL_FORMS = (
     "pellet",
     "scrap",
     "chunk",
+    "singularity",
 )
 
 CATEGORY_RULES: list[tuple[str, tuple[str, ...]]] = [
-    ("plant", ("plant", "seed", "sapling", "bush", "tree", "crop", "berry", "fruit", "leaves")),
+    ("plant", ("plant", "seed", "sapling", "bush", "tree", "crop", "berry", "fruit", "leaves", "flower")),
     (
         "food",
         (
@@ -153,6 +220,13 @@ CATEGORY_RULES: list[tuple[str, tuple[str, ...]]] = [
             "cookie",
             "candy",
             "salad",
+            "flour",
+            "butter",
+            "cheese",
+            "sauce",
+            "pasta",
+            "rice",
+            "tofu",
         ),
     ),
     (
@@ -180,9 +254,14 @@ CATEGORY_RULES: list[tuple[str, tuple[str, ...]]] = [
             "electric",
             "synthesizer",
             "constructor",
+            "harvester",
+            "infuser",
+            "charger",
+            "enchanter",
+            "forge",
         ),
     ),
-    ("armor", ("helmet", "chestplate", "leggings", "boots", "armor", "suit", "goggles")),
+    ("armor", ("helmet", "chestplate", "leggings", "boots", "armor", "suit", "goggles", "crown")),
     (
         "tool",
         (
@@ -200,13 +279,16 @@ CATEGORY_RULES: list[tuple[str, tuple[str, ...]]] = [
             "paxel",
             "wrench",
             "multimeter",
+            "shield",
+            "scoop",
         ),
     ),
+    ("singularity", ("singularity",)),
     ("ingot", ("ingot", "alloy", "plate", "nugget", "gear", "rod")),
     ("dust", ("dust", "powder", "chunk", "ore", "pellet", "scrap", "raw")),
     ("circuit", ("circuit", "chip", "board", "cpu", "memory", "processor", "card")),
     ("fluid", ("bucket", "cell", "tank", "coolant", "fuel", "oil", "vial", "fluid")),
-    ("gem", ("gem", "crystal", "diamond", "emerald", "shard", "pearl")),
+    ("gem", ("gem", "crystal", "diamond", "emerald", "shard", "pearl", "panel")),
 ]
 
 
@@ -297,6 +379,9 @@ def draw_category_silhouette(
         draw.rectangle([4, 8, 11, 12], fill=aca)
     elif category == "gem":
         draw.polygon([(8, 2), (13, 8), (8, 14), (2, 8)], fill=aca, outline=fga)
+    elif category == "singularity":
+        draw.ellipse([3, 3, 12, 12], outline=fga, fill=aca)
+        draw.ellipse([6, 6, 9, 9], fill=fga)
     else:
         draw.rectangle([3, 3, 12, 12], outline=fga)
         draw.line([(4, 4), (11, 11)], fill=fga)
@@ -405,6 +490,9 @@ def apply_form_overlay(img: Image.Image, form: str) -> Image.Image:
         draw.rectangle([12, 12, 14, 14], outline=ink)
     elif form in ("ore", "raw", "chunk", "scrap", "dust"):
         draw.point([(12, 12), (14, 12), (13, 14)], fill=ink)
+    elif form in ("singularity",):
+        draw.ellipse([12, 12, 14, 14], outline=ink)
+        draw.point([(13, 13)], fill=ink)
     else:
         draw.point([(13, 13)], fill=ink)
     return out
@@ -433,6 +521,34 @@ def resolve_mit_source(
                 return "reuse", official_index[stem], ""
             if stem in CURATED_ALIASES and CURATED_ALIASES[stem] in official_index:
                 return "reuse", official_index[CURATED_ALIASES[stem]], ""
+
+    # Material singularities → MIT dust/rune + singularity badge
+    if base.endswith("_singularity"):
+        stem = base[: -len("_singularity")]
+        tex_rel = SINGULARITY_BASE.get(stem)
+        if tex_rel and tex_rel in official_index:
+            return "derived", official_index[tex_rel], "singularity"
+        if stem in official_index:
+            return "derived", official_index[stem], "singularity"
+        if stem + "_dust" in official_index:
+            return "derived", official_index[stem + "_dust"], "singularity"
+        if stem + "_ingot" in official_index:
+            return "derived", official_index[stem + "_ingot"], "singularity"
+
+    # Carbonado-prefixed tools / chargers
+    if "carbonado" in base and "carbonado" in official_index:
+        return "derived", official_index["carbonado"], "gear" if any(
+            h in base for h in HANDHELD_HINTS
+        ) else "dust"
+
+    # Solar / panel family without exact curated entry
+    if base.endswith("_panel") or base.endswith("_solar") or "solar_generator" in base:
+        if "item/solar_panel" in official_index:
+            return "derived", official_index["item/solar_panel"], "plate"
+
+    # Battery family
+    if "battery" in base and "battery" in official_index:
+        return "reuse", official_index["battery"], ""
 
     # Material + form derivation (longest stem first)
     for mat in sorted(MATERIAL_BASE.keys(), key=len, reverse=True):
@@ -678,6 +794,7 @@ def main() -> None:
                 "impact": "InfinityExpansion OptiFine pack not vendored without explicit rights",
             },
         },
+        "arr_blocked_item_ids": {},
     }
 
     textures = copy_official_textures(assets)
@@ -760,6 +877,71 @@ def main() -> None:
                 also_block=kind in ("block", "machine"),
             )
 
+    # IDs that still use placeholders where ARR/unlicensed packs would supply art.
+    # These stay as original placeholders — do NOT invent lookalike "official" SF art.
+    arr_id_lists: dict[str, list[str]] = {
+        "to_infinity": [],
+        "epictech": [],
+        "xmikux_or_unclear": [],
+    }
+    ie_fantasy_hints = (
+        "infinity_",
+        "void_",
+        "singularity",
+        "nether_star",
+        "mythril",
+        "adamantite",
+        "magnonium",
+        "magsteel",
+    )
+    machine_hints = (
+        "generator",
+        "reactor",
+        "quarry",
+        "press",
+        "crusher",
+        "smelter",
+        "furnace",
+        "fabricator",
+        "assembler",
+        "extractor",
+        "factory",
+        "chamber",
+        "harvester",
+        "constructor",
+        "synthesizer",
+        "charger",
+        "enchanter",
+        "disenchanter",
+        "freezer",
+        "forge",
+        "mill",
+        "oven",
+        "refinery",
+        "centrifuge",
+        "grinder",
+        "infuser",
+        "grower",
+        "farm",
+        "storage",
+        "panel",
+        "capacitor",
+    )
+    for full_id in inventory["placeholder_items"]:
+        ns, _, path = full_id.partition(":")
+        base = path.rsplit("/", 1)[-1]
+        if ns == "infinityexpansion" and any(h in base for h in ie_fantasy_hints):
+            arr_id_lists["to_infinity"].append(full_id)
+        elif any(h in base for h in machine_hints):
+            arr_id_lists["epictech"].append(full_id)
+        elif ns in ("infinityexpansion", "mechanization", "supreme", "foxymachines", "dynatech"):
+            # Remaining high-tier / machine-adjacent placeholders without MIT match
+            arr_id_lists["xmikux_or_unclear"].append(full_id)
+
+    for key in arr_id_lists:
+        arr_id_lists[key] = sorted(set(arr_id_lists[key]))
+    inventory["arr_blocked_item_ids"] = arr_id_lists
+
     inventory["counts"] = {
         "official_textures": len(inventory["official_textures"]),
         "official_items": len(inventory["official_items"]),
@@ -770,6 +952,7 @@ def main() -> None:
         "mit_reused": len(inventory["mit_reused"]),
         "mit_derived": len(inventory["mit_derived"]),
         "mit_improved_addons": len(inventory["mit_reused"]) + len(inventory["mit_derived"]),
+        "arr_blocked_ids": sum(len(v) for v in arr_id_lists.values()),
     }
 
     out = REPO_ROOT / "generated" / "inventory.json"
@@ -785,12 +968,14 @@ def main() -> None:
         "mit_derived": inventory["mit_derived"],
         "gaps": inventory["gaps"],
         "arr_blocked": inventory["arr_blocked"],
+        "arr_blocked_item_ids": inventory["arr_blocked_item_ids"],
         "placeholder_policy": (
             "Addon/mechanization/core sample items without redistributable art "
             "use original procedural 16x16 category placeholders. Where an addon "
             "ID matches Official Slimefun Resourcepack (MIT) art, that texture is "
             "reused or lightly derived (form badge). ARR packs (To Infinity, "
-            "EpicTech) and unclear-license packs are not vendored."
+            "EpicTech) and unclear-license packs are not vendored — see "
+            "arr_blocked_item_ids and generated/arr_blocked_ids.md."
         ),
     }
     out.write_text(json.dumps(slim, indent=2) + "\n", encoding="utf-8")
@@ -803,9 +988,41 @@ def main() -> None:
         "\n".join(sorted(set(all_ids))) + "\n", encoding="utf-8"
     )
 
+    # Human-readable ARR TODO / attribution notes (blocked IDs only).
+    arr_md_lines = [
+        "# ARR / unclear-license blocked item IDs",
+        "",
+        "These registered NeoForge IDs still use **original procedural placeholders**.",
+        "Do **not** vendor or invent lookalike textures from ARR Spigot resource packs.",
+        "",
+        "## Sources (not redistributed)",
+        "",
+    ]
+    for key, meta in inventory["arr_blocked"].items():
+        arr_md_lines.append(
+            f"- **{key}**: {meta['license']} — {meta['link']} — {meta['impact']}"
+        )
+    arr_md_lines += ["", "## Blocked ID lists", ""]
+    for key, ids in arr_id_lists.items():
+        arr_md_lines.append(f"### {key} ({len(ids)})")
+        arr_md_lines.append("")
+        if not ids:
+            arr_md_lines.append("_None in this generation._")
+        else:
+            for item_id in ids:
+                arr_md_lines.append(f"- `{item_id}`")
+        arr_md_lines.append("")
+    (REPO_ROOT / "generated" / "arr_blocked_ids.md").write_text(
+        "\n".join(arr_md_lines) + "\n", encoding="utf-8"
+    )
+
     print(json.dumps(slim["counts"], indent=2))
     print("namespaces:", ", ".join(sorted(bound)))
     print("ARR blocked:", ", ".join(sorted(inventory["arr_blocked"].keys())))
+    print(
+        "ARR blocked IDs:",
+        {k: len(v) for k, v in arr_id_lists.items()},
+    )
 
 
 if __name__ == "__main__":

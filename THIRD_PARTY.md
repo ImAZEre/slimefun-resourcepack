@@ -29,3 +29,5 @@ Players may install client-optional packs separately if those licenses allow per
 ## Original placeholders
 
 Remaining addon / Mechanization / core sample IDs use **original procedural 16×16** category placeholders from `tools/generate_pack.py` (hashed colors + silhouette + glyph). These are not derived from ARR packs.
+
+Per-ID TODO lists for placeholders that would need ARR/unlicensed art (InfinityExpansion fantasy, EpicTech-style machines, etc.) live in `generated/arr_blocked_ids.md` and `generated/inventory.json` → `arr_blocked_item_ids`. Do not invent lookalike “official” textures for those IDs.
