@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "slimefun:machines/electric_gold_pan_3"
+  }
+}

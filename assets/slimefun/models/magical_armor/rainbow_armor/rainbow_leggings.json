@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "slimefun:magical_armor/rainbow_armor/rainbow_leggings"
+  }
+}

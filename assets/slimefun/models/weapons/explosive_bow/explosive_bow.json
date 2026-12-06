@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "slimefun:weapons/explosive_bow/explosive_bow"
+  }
+}

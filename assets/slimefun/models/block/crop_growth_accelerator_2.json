@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "slimefun:energy/crop_growth_accelerator_2"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "slimefun:magical_gadgets/rainbow_glazed_terracotta"
+  }
+}

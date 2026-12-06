@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "gastronomicon:machines/electric_kitchen_i"
+  }
+}

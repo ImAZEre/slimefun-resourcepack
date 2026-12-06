@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "slimefun:weapons/icy_bow/icy_bow"
+  }
+}

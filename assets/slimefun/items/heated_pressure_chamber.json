@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "slimefun:energy/heated_pressure_chamber"
+  }
+}

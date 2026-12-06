@@ -65,7 +65,7 @@ Do **not** vendor or invent lookalike textures from ARR Spigot resource packs.
 - `infinityexpansion:void_quarry`
 - `infinityexpansion:void_storage`
 
-### epictech (266)
+### epictech (338)
 
 - `advancedtech:advanced_assembler`
 - `advancedtech:matter_fabricator`
@@ -82,6 +82,7 @@ Do **not** vendor or invent lookalike textures from ARR Spigot resource packs.
 - `compressioncraft:compressed_dirt`
 - `compressioncraft:compression_plate`
 - `compressioncraft:double_compressed_cobblestone`
+- `compressioncraft:itemcompression`
 - `compressioncraft:jc_compressor_1`
 - `compressioncraft:jc_compressor_2`
 - `compressioncraft:jc_compressor_3`
@@ -104,6 +105,8 @@ Do **not** vendor or invent lookalike textures from ARR Spigot resource packs.
 - `dynatech:durability_generator`
 - `dynatech:egg_mill`
 - `dynatech:egg_mill_2`
+- `dynatech:egg_mill_2_repair`
+- `dynatech:egg_mill_repair`
 - `dynatech:end_growth_chamber`
 - `dynatech:end_growth_chamber_mark_2`
 - `dynatech:energy_storage_component`
@@ -116,8 +119,12 @@ Do **not** vendor or invent lookalike textures from ARR Spigot resource packs.
 - `dynatech:ocean_growth_chamber_mark_2`
 - `dynatech:stardust_generator`
 - `dynatech:water_mill`
+- `dynatech:water_mill_2_repair`
+- `dynatech:water_mill_repair`
 - `dynatech:wind_mill`
 - `dynatech:wind_mill_2`
+- `dynatech:wind_mill_2_repair`
+- `dynatech:wind_mill_repair`
 - `dynatech:wireless_charger`
 - `electricspawners:essence_extractor`
 - `extratools:cobblestone_generator`
@@ -191,6 +198,7 @@ Do **not** vendor or invent lookalike textures from ARR Spigot resource packs.
 - `galactifun:oxygen_regenerator`
 - `gastronomicon:distillation_chamber`
 - `gastronomicon:grain_mill`
+- `gastronomicon:mill`
 - `geneticchickengineering:excitation_chamber`
 - `geneticchickengineering:excitation_chamber_2`
 - `geneticchickengineering:excitation_chamber_3`
@@ -261,8 +269,72 @@ Do **not** vendor or invent lookalike textures from ARR Spigot resource packs.
 - `mechanization:unlimited_storage_unit`
 - `mechanization:water_reactor_cell`
 - `simpleutils:stack_compressor_item`
+- `slimefun:auto_disenchanter`
+- `slimefun:auto_disenchanter_2`
+- `slimefun:auto_enchanter`
+- `slimefun:auto_enchanter_2`
+- `slimefun:big_capacitor`
+- `slimefun:bio_reactor`
 - `slimefun:bridge_generator`
+- `slimefun:carbon_press`
+- `slimefun:carbon_press_2`
+- `slimefun:carbon_press_3`
+- `slimefun:coal_generator`
+- `slimefun:coal_generator_2`
+- `slimefun:combustion_reactor`
+- `slimefun:electric_furnace`
+- `slimefun:electric_furnace_2`
+- `slimefun:electric_furnace_3`
+- `slimefun:electric_ingot_factory`
+- `slimefun:electric_ingot_factory_2`
+- `slimefun:electric_ingot_factory_3`
+- `slimefun:electric_ore_grinder`
+- `slimefun:electric_ore_grinder_2`
+- `slimefun:electric_ore_grinder_3`
+- `slimefun:electric_press`
+- `slimefun:electric_press_2`
+- `slimefun:electric_smeltery`
+- `slimefun:electric_smeltery_2`
+- `slimefun:energized_capacitor`
+- `slimefun:enhanced_furnace`
+- `slimefun:enhanced_furnace_10`
+- `slimefun:enhanced_furnace_11`
+- `slimefun:enhanced_furnace_2`
+- `slimefun:enhanced_furnace_3`
+- `slimefun:enhanced_furnace_4`
+- `slimefun:enhanced_furnace_5`
+- `slimefun:enhanced_furnace_6`
+- `slimefun:enhanced_furnace_7`
+- `slimefun:enhanced_furnace_8`
+- `slimefun:enhanced_furnace_9`
+- `slimefun:farmer_shoes`
+- `slimefun:farmer_talisman`
+- `slimefun:food_fabricator`
+- `slimefun:food_fabricator_2`
+- `slimefun:freezer`
+- `slimefun:freezer_2`
+- `slimefun:freezer_3`
+- `slimefun:heated_pressure_chamber`
+- `slimefun:heated_pressure_chamber_2`
+- `slimefun:ignition_chamber`
+- `slimefun:iron_golem_assembler`
+- `slimefun:large_capacitor`
+- `slimefun:lava_generator`
+- `slimefun:lava_generator_2`
+- `slimefun:magnesium_generator`
+- `slimefun:medium_capacitor`
+- `slimefun:netherstar_reactor`
+- `slimefun:nuclear_reactor`
+- `slimefun:pressure_chamber`
+- `slimefun:programmable_android_2_farmer`
+- `slimefun:programmable_android_farmer`
+- `slimefun:reactor_access_port`
+- `slimefun:refinery`
+- `slimefun:reinforced_furnace`
+- `slimefun:small_capacitor`
+- `slimefun:wither_assembler`
 - `slimefunorechunks:chunk_grinder`
+- `slimefunorechunks:ore_crusher_chunks`
 - `slimefunwarfare:bullet_press`
 - `slimefunwarfare:element_forge`
 - `slimefunwarfare:elemental_reactor`
@@ -334,7 +406,7 @@ Do **not** vendor or invent lookalike textures from ARR Spigot resource packs.
 - `ultimategenerators2:solid_storage_expansion`
 - `ultimategenerators2:thermal_neutron_reactor_coolant_cell`
 
-### xmikux_or_unclear (576)
+### xmikux_or_unclear (599)
 
 - `dynatech:advanced_machine_scrap`
 - `dynatech:advanced_robotic_bee`
@@ -347,7 +419,16 @@ Do **not** vendor or invent lookalike textures from ARR Spigot resource packs.
 - `dynatech:bandaid_manager`
 - `dynatech:barbed_wire`
 - `dynatech:bee`
+- `dynatech:charcoal_to_coal`
 - `dynatech:coal_coke`
+- `dynatech:deepslate_to_coal_ore`
+- `dynatech:deepslate_to_copper_ore`
+- `dynatech:deepslate_to_diamond_ore`
+- `dynatech:deepslate_to_emerald_core`
+- `dynatech:deepslate_to_gold_ore`
+- `dynatech:deepslate_to_iron_ore`
+- `dynatech:deepslate_to_lapis_ore`
+- `dynatech:deepslate_to_redstone_ore`
 - `dynatech:diamond_machine_core`
 - `dynatech:dimensional_home`
 - `dynatech:electrical_stimulator`
@@ -372,6 +453,11 @@ Do **not** vendor or invent lookalike textures from ARR Spigot resource packs.
 - `dynatech:machine_scrap`
 - `dynatech:material_hive`
 - `dynatech:milk_bottle`
+- `dynatech:netherrack_to_ancient_debris`
+- `dynatech:netherrack_to_basalt`
+- `dynatech:netherrack_to_blackstone`
+- `dynatech:netherrack_to_gold_ore`
+- `dynatech:netherrack_to_quartz_ore`
 - `dynatech:orechid`
 - `dynatech:petal_apothecary`
 - `dynatech:picnic_basket`
@@ -386,10 +472,19 @@ Do **not** vendor or invent lookalike textures from ARR Spigot resource packs.
 - `dynatech:star_dust`
 - `dynatech:stardust_meteor`
 - `dynatech:stone_machine_core`
+- `dynatech:stone_to_coal_ore`
+- `dynatech:stone_to_copper_ore`
+- `dynatech:stone_to_diamond_ore`
+- `dynatech:stone_to_emerald_core`
+- `dynatech:stone_to_gold_ore`
+- `dynatech:stone_to_iron_ore`
+- `dynatech:stone_to_lapis_ore`
+- `dynatech:stone_to_redstone_ore`
 - `dynatech:tesseract`
 - `dynatech:tesseract_binder`
 - `dynatech:tesseracting_object`
 - `dynatech:vex_gem`
+- `dynatech:vex_gem_alt`
 - `dynatech:weather_controller`
 - `dynatech:wireless_energy_bank`
 - `dynatech:wireless_energy_point`

@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "electricspawners:machines/electric_spawner"
+  }
+}

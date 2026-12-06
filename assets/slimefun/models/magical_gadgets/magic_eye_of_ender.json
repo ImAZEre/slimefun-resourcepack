@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "slimefun:magical_gadgets/magic_eye_of_ender"
+  }
+}

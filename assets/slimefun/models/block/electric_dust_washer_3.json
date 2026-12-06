@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "slimefun:energy/electric_dust_washer_3"
+  }
+}

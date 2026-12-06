@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "slimefun:miscellaneous/organic_food/organic_food_seeds"
+  }
+}

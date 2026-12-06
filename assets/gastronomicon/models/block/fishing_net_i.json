@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "gastronomicon:misc/fishing_net_i"
+  }
+}

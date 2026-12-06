@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "slimefun:christmas/rainbow_glass_pane_xmas"
+  }
+}

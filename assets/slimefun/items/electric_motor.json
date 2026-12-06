@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "slimefun:technical_components/electric_motor"
+  }
+}
