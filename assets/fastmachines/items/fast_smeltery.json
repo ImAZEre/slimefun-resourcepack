@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fastmachines:item/fast_smeltery"
+    "model": "fastmachines:machines/fast_smeltery"
   }
 }

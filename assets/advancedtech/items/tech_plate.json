@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "advancedtech:item/tech_plate"
+    "model": "advancedtech:materials/tech_plate"
   }
 }

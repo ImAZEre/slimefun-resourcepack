@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "ultimategenerators2:item/ender_generator"
+    "all": "ultimategenerators2:machines/ender_generator"
   }
 }

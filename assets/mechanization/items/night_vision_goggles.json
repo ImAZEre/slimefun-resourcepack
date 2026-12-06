@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/night_vision_goggles"
+    "model": "mechanization:armor/night_vision_goggles"
   }
 }

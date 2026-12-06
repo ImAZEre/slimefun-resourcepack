@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/electric_gold_refinery"
+    "model": "foxymachines:machines/electric_gold_refinery"
   }
 }

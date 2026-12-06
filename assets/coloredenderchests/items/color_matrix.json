@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "coloredenderchests:item/color_matrix"
+    "model": "coloredenderchests:misc/color_matrix"
   }
 }

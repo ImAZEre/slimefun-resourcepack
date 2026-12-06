@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/titanium_ore_deepslate"
+    "all": "mechanization:materials/titanium_ore_deepslate"
   }
 }

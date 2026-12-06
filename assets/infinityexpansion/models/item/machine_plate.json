@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "infinityexpansion:item/machine_plate"
-  }
-}

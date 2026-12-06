@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "supreme:item/tech_mutation_i"
+    "all": "supreme:misc/tech_mutation_i"
   }
 }

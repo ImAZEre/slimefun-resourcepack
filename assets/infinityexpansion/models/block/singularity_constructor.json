@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "infinityexpansion:item/singularity_constructor"
+    "all": "infinityexpansion:machines/singularity_constructor"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/bucket_of_blood"
+    "model": "foxymachines:misc/bucket_of_blood"
   }
 }

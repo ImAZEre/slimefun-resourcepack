@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "fluffymachines:item/auto_enhanced_crafting_table"
+    "all": "fluffymachines:machines/auto_enhanced_crafting_table"
   }
 }

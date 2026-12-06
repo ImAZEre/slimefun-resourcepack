@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/aurum_pickaxe"
+    "model": "supreme:tools/aurum_pickaxe"
   }
 }

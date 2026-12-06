@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "geneticchickengineering:item/chick_incubator"
+    "model": "geneticchickengineering:misc/chick_incubator"
   }
 }

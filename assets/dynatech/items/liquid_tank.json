@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/liquid_tank"
+    "model": "dynatech:misc/liquid_tank"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/wood_machine_core"
+    "model": "dynatech:machines/wood_machine_core"
   }
 }

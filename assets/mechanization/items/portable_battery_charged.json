@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/portable_battery_charged"
+    "model": "mechanization:misc/portable_battery_charged"
   }
 }

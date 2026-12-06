@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/grass_seeds"
+    "model": "exotic_garden:fruits/grass_seeds"
   }
 }

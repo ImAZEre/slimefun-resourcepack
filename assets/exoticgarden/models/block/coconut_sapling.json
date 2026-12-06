@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "exoticgarden:item/coconut_sapling"
+    "all": "exotic_garden:fruits/coconut_sapling"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/quarry_oscillator_redstone"
+    "model": "infinityexpansion:materials/quarry_oscillator_redstone"
   }
 }

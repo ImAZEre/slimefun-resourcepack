@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/cilantro_bush"
+    "model": "exotic_garden:fruits/cilantro_bush"
   }
 }

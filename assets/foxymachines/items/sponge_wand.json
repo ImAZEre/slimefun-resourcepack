@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/sponge_wand"
+    "model": "foxymachines:tools/sponge_wand"
   }
 }

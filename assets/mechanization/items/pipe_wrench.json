@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/pipe_wrench"
+    "model": "mechanization:tools/pipe_wrench"
   }
 }

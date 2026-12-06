@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "slimefunwarfare:melee_weapons/osmium_sword"
+  }
+}

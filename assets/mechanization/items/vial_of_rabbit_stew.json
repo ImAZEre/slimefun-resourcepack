@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/vial_of_rabbit_stew"
+    "model": "mechanization:foods/vial_of_rabbit_stew"
   }
 }

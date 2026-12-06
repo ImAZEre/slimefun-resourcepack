@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "ultimategenerators2:item/advanced_solar_generator"
+    "model": "ultimategenerators2:machines/advanced_solar_generator"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/fluid_accumulator"
+    "model": "mechanization:misc/fluid_accumulator"
   }
 }

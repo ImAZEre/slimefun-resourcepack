@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "geneticchickengineering:item/pocket_chicken"
+    "model": "geneticchickengineering:misc/pocket_chicken"
   }
 }

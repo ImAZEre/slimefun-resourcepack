@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/diamond_anvil_cell"
+    "model": "galactifun:misc/diamond_anvil_cell"
   }
 }

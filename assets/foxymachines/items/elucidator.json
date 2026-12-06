@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/elucidator"
+    "model": "foxymachines:weapons/elucidator"
   }
 }

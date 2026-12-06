@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/modular_helmet"
+    "model": "mechanization:armor/modular_helmet"
   }
 }

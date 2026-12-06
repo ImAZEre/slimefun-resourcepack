@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/cream_cookie"
+    "model": "exotic_garden:foods/cream_cookie"
   }
 }

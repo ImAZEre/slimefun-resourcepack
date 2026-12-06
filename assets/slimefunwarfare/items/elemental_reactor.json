@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "slimefunwarfare:item/elemental_reactor"
+    "model": "slimefunwarfare:machines/elemental_reactor"
   }
 }

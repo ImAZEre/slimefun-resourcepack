@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/hardened_fluid_tank"
+    "all": "mechanization:misc/hardened_fluid_tank"
   }
 }

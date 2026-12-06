@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "worldeditslimefun:item/bridge_core"
+    "model": "worldeditslimefun:materials/bridge_core"
   }
 }

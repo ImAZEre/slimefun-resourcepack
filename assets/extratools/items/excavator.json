@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "extratools:item/excavator"
+    "model": "extratools:misc/excavator"
   }
 }

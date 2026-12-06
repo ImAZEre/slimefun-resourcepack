@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/clam"
+    "model": "gastronomicon:misc/clam"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/reinforced_sickle"
+    "model": "gastronomicon:misc/reinforced_sickle"
   }
 }

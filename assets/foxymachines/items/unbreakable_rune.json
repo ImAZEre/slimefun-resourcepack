@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/unbreakable_rune"
+    "model": "foxymachines:misc/unbreakable_rune"
   }
 }

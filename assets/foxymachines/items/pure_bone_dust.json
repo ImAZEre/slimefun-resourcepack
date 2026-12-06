@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/pure_bone_dust"
+    "model": "foxymachines:materials/pure_bone_dust"
   }
 }

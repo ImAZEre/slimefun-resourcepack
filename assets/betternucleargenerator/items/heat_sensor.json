@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "betternucleargenerator:item/heat_sensor"
+    "model": "betternucleargenerator:misc/heat_sensor"
   }
 }

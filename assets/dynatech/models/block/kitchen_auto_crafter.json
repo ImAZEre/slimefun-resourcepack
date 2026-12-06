@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "dynatech:item/kitchen_auto_crafter"
+    "all": "dynatech:machines/kitchen_auto_crafter"
   }
 }

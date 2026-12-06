@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/vanilla_plant"
+    "model": "gastronomicon:plants/vanilla_plant"
   }
 }

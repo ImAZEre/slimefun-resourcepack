@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/chef_android_trainer"
+    "model": "gastronomicon:misc/chef_android_trainer"
   }
 }

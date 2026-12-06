@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/laserite_ore"
+    "model": "galactifun:materials/laserite_ore"
   }
 }

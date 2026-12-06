@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "fnamplifications:machines/fn_machinery_thread_part_scrap"
+  }
+}

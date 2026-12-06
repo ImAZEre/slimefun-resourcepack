@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/stardust_generator"
+    "model": "dynatech:machines/stardust_generator"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/growth_accelerator"
+    "model": "mechanization:misc/growth_accelerator"
   }
 }

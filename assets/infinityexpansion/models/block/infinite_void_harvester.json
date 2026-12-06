@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "infinityexpansion:item/infinite_void_harvester"
+    "all": "infinityexpansion:machines/infinite_void_harvester"
   }
 }

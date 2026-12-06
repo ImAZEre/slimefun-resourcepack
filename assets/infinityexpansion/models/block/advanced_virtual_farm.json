@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "infinityexpansion:item/advanced_virtual_farm"
+    "all": "infinityexpansion:misc/advanced_virtual_farm"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "transcendence:item/quirpcondensate"
+    "model": "transcendence:misc/quirpcondensate"
   }
 }

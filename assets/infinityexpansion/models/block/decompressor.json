@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "infinityexpansion:item/decompressor"
+    "all": "infinityexpansion:machines/decompressor"
   }
 }

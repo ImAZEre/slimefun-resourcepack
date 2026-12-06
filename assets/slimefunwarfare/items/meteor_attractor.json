@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "slimefunwarfare:item/meteor_attractor"
+    "model": "slimefunwarfare:misc/meteor_attractor"
   }
 }

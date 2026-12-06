@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fastmachines:item/machine_frame_fast"
+    "model": "fastmachines:machines/machine_frame_fast"
   }
 }

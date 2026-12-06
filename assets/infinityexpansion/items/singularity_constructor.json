@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/singularity_constructor"
+    "model": "infinityexpansion:machines/singularity_constructor"
   }
 }

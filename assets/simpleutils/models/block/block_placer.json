@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "simpleutils:item/block_placer"
+    "all": "simpleutils:misc/block_placer"
   }
 }

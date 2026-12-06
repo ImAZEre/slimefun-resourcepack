@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/tapioca_starch"
+    "model": "gastronomicon:misc/tapioca_starch"
   }
 }

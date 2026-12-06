@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/improvement_chamber"
+    "model": "foxymachines:machines/improvement_chamber"
   }
 }

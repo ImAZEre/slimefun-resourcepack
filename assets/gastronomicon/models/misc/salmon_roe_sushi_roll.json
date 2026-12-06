@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "gastronomicon:misc/salmon_roe_sushi_roll"
+  }
+}

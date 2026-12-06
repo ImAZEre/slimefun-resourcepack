@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/electric_kitchen"
+    "model": "gastronomicon:machines/electric_kitchen"
   }
 }

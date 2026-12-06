@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "advancedtech:item/advanced_assembler"
+    "model": "advancedtech:machines/advanced_assembler"
   }
 }

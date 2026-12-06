@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/electric_lamp"
+    "model": "mechanization:machines/electric_lamp"
   }
 }

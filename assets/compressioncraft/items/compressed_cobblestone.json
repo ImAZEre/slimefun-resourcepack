@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "compressioncraft:item/compressed_cobblestone"
+    "model": "compressioncraft:machines/compressed_cobblestone"
   }
 }

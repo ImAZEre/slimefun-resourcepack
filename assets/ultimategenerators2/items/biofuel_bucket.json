@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "ultimategenerators2:item/biofuel_bucket"
+    "model": "ultimategenerators2:misc/biofuel_bucket"
   }
 }

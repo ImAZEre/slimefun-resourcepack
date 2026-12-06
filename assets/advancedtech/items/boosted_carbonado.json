@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "advancedtech:item/boosted_carbonado"
+    "model": "advancedtech:misc/boosted_carbonado"
   }
 }

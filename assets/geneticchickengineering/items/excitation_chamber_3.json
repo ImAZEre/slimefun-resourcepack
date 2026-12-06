@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "geneticchickengineering:item/excitation_chamber_3"
+    "model": "geneticchickengineering:machines/excitation_chamber_3"
   }
 }

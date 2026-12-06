@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/zombie_data_card"
+    "model": "infinityexpansion:mob_simulation/zombie_data_card"
   }
 }

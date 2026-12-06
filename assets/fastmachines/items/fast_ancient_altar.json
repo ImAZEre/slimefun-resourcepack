@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fastmachines:item/fast_ancient_altar"
+    "model": "fastmachines:misc/fast_ancient_altar"
   }
 }

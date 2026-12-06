@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/mss_storage_drive"
+    "model": "mechanization:misc/mss_storage_drive"
   }
 }

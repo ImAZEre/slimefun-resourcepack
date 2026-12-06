@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/creeper_data_card"
+    "model": "infinityexpansion:mob_simulation/creeper_data_card"
   }
 }

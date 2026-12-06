@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/reinforced_structural_rod"
+    "model": "mechanization:materials/reinforced_structural_rod"
   }
 }

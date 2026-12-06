@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "exoticgarden:item/glowstone_plant"
+    "all": "exotic_garden:plants/glowstone_plant"
   }
 }

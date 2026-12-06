@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fastmachines:item/fast_furnace"
+    "model": "fastmachines:machines/fast_furnace"
   }
 }

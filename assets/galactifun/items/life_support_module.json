@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/life_support_module"
+    "model": "galactifun:misc/life_support_module"
   }
 }

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/overclocked_pump"
+    "all": "mechanization:misc/overclocked_pump"
   }
 }

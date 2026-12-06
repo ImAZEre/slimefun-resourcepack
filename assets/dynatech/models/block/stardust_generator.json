@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "dynatech:item/stardust_generator"
+    "all": "dynatech:machines/stardust_generator"
   }
 }

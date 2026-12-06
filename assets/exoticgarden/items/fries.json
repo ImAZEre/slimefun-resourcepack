@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/fries"
+    "model": "exotic_garden:foods/fries"
   }
 }

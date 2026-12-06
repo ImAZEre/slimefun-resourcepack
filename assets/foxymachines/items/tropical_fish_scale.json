@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/tropical_fish_scale"
+    "model": "foxymachines:misc/tropical_fish_scale"
   }
 }

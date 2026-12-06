@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "transcendence:item/horizon_generator"
+    "model": "transcendence:machines/horizon_generator"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/magma_cube_data_card"
+    "model": "infinityexpansion:mob_simulation/magma_cube_data_card"
   }
 }

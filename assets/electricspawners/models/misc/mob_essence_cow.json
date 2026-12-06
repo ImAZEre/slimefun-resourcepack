@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "electricspawners:misc/mob_essence_cow"
+  }
+}

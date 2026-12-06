@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "slimefunwarfare:item/bullet_press"
+    "all": "slimefunwarfare:machines/bullet_press"
   }
 }

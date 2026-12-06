@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/solar_panel"
+    "all": "mechanization:materials/solar_panel"
   }
 }

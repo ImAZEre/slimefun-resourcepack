@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/lettuce_bush"
+    "model": "exotic_garden:fruits/lettuce_bush"
   }
 }

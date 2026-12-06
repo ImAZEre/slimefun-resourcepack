@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/alloy_furnace"
+    "all": "mechanization:machines/alloy_furnace"
   }
 }

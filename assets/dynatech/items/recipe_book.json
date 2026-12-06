@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/recipe_book"
+    "model": "dynatech:misc/recipe_book"
   }
 }

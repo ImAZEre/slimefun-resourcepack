@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/crystal_composite_block"
+    "all": "mechanization:materials/crystal_composite_block"
   }
 }

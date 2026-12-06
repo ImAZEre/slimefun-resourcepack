@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/bbq_double_bacon_wrapped_hot_dog_in_a_tortilla_with_cheese"
+    "model": "exotic_garden:foods/bbq_double_bacon_wrapped_hot_dog_in_a_tortilla_with_cheese"
   }
 }

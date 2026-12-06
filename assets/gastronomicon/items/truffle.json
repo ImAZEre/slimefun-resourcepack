@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/truffle"
+    "model": "gastronomicon:misc/truffle"
   }
 }

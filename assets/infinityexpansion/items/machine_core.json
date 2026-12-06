@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/machine_core"
+    "model": "infinityexpansion:materials/machine_core"
   }
 }

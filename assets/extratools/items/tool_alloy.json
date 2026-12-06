@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "extratools:item/tool_alloy"
+    "model": "extratools:materials/tool_alloy"
   }
 }

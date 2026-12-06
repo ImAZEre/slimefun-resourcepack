@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/ocean_growth_chamber"
+    "model": "dynatech:machines/ocean_growth_chamber"
   }
 }

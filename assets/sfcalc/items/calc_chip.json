@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "sfcalc:item/calc_chip"
+    "model": "sfcalc:components/calc_chip"
   }
 }

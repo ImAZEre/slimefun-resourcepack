@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "exoticgarden:item/bacon_wrapped_cheese_filled_hot_dog"
-  }
-}

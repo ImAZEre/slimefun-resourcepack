@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/forcefield_engine"
+    "model": "foxymachines:misc/forcefield_engine"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/fusion_pellet"
+    "model": "galactifun:materials/fusion_pellet"
   }
 }

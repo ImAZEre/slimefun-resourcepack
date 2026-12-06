@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fastmachines:item/fast_compressor"
+    "model": "fastmachines:machines/fast_compressor"
   }
 }

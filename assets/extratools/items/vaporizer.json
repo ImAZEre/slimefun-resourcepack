@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "extratools:item/vaporizer"
+    "model": "extratools:misc/vaporizer"
   }
 }

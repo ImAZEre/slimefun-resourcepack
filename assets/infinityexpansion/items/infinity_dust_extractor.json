@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/infinity_dust_extractor"
+    "model": "infinityexpansion:machines/infinity_dust_extractor"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/greek_salad"
+    "model": "gastronomicon:foods/greek_salad"
   }
 }

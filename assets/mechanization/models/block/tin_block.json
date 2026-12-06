@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/tin_block"
+    "all": "mechanization:misc/tin_block"
   }
 }

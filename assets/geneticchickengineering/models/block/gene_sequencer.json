@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "geneticchickengineering:item/gene_sequencer"
+    "all": "geneticchickengineering:misc/gene_sequencer"
   }
 }

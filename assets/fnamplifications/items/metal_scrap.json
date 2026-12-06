@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fnamplifications:item/metal_scrap"
+    "model": "fnamplifications:materials/metal_scrap"
   }
 }

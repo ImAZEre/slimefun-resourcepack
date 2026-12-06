@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "advancedtech:item/advanced_assembler"
+    "all": "advancedtech:machines/advanced_assembler"
   }
 }

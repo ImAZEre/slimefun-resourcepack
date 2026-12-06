@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "ultimategenerators2:item/basic_electricity_storage"
+    "model": "ultimategenerators2:machines/basic_electricity_storage"
   }
 }

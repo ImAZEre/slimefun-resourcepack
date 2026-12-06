@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "transcendence:item/horizon_generator"
+    "all": "transcendence:machines/horizon_generator"
   }
 }

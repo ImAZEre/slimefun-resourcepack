@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/titanium_steel_block"
+    "all": "mechanization:misc/titanium_steel_block"
   }
 }

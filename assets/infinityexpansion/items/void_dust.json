@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/void_dust"
+    "model": "infinityexpansion:materials/void_dust"
   }
 }

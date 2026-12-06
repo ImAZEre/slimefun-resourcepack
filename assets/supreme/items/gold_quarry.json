@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/gold_quarry"
+    "model": "supreme:machines/gold_quarry"
   }
 }

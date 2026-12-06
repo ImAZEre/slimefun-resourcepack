@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/powered_bedrock"
+    "model": "infinityexpansion:misc/powered_bedrock"
   }
 }

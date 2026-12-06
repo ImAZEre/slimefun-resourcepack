@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "ultimategenerators2:item/advanced_battery"
+    "model": "ultimategenerators2:misc/advanced_battery"
   }
 }

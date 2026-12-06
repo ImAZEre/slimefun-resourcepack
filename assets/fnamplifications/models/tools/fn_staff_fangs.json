@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "fnamplifications:tools/fn_staff_fangs"
+  }
+}

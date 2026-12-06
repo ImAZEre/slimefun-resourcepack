@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/raspberry_jelly_sandwich"
+    "model": "exotic_garden:foods/raspberry_jelly_sandwich"
   }
 }

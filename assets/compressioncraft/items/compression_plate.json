@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "compressioncraft:item/compression_plate"
+    "model": "compressioncraft:machines/compression_plate"
   }
 }

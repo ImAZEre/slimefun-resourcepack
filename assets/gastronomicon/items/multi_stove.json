@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/multi_stove"
+    "model": "gastronomicon:misc/multi_stove"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/potion_bucket"
+    "model": "dynatech:misc/potion_bucket"
   }
 }

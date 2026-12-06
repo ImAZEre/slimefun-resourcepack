@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "slimefunwarfare:item/element_forge"
+    "all": "slimefunwarfare:machines/element_forge"
   }
 }

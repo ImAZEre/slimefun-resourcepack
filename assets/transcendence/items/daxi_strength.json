@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "transcendence:item/daxi_strength"
+    "model": "transcendence:misc/daxi_strength"
   }
 }

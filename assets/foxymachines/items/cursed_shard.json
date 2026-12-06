@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/cursed_shard"
+    "model": "foxymachines:materials/cursed_shard"
   }
 }

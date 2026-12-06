@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/creative_battery"
+    "all": "mechanization:misc/creative_battery"
   }
 }

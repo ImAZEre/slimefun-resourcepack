@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/elderberry"
+    "model": "exotic_garden:fruits/elderberry"
   }
 }

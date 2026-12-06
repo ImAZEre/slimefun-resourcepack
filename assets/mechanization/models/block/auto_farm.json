@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/auto_farm"
+    "all": "mechanization:machines/auto_farm"
   }
 }

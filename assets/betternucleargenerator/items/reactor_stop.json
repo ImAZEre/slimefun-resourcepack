@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "betternucleargenerator:item/reactor_stop"
+    "model": "betternucleargenerator:machines/reactor_stop"
   }
 }

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "infinityexpansion:item/data_infuser"
+    "all": "infinityexpansion:machines/data_infuser"
   }
 }

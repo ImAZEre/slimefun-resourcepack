@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/tier3_battery"
+    "all": "mechanization:misc/tier3_battery"
   }
 }

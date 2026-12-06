@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/spark_plug"
+    "model": "galactifun:misc/spark_plug"
   }
 }

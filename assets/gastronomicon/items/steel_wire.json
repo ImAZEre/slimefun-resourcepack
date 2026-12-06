@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/steel_wire"
+    "model": "gastronomicon:misc/steel_wire"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "transcendence:item/quirp_scatterer"
+    "model": "transcendence:misc/quirp_scatterer"
   }
 }

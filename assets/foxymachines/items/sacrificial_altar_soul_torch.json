@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/sacrificial_altar_soul_torch"
+    "model": "foxymachines:misc/sacrificial_altar_soul_torch"
   }
 }

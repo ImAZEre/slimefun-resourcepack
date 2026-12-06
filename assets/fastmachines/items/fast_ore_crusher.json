@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fastmachines:item/fast_ore_crusher"
+    "model": "fastmachines:machines/fast_ore_crusher"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/sorghum_flour"
+    "model": "gastronomicon:foods/sorghum_flour"
   }
 }

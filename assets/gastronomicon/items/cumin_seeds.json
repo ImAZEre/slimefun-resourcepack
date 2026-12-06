@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/cumin_seeds"
+    "model": "gastronomicon:plants/cumin_seeds"
   }
 }

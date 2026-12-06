@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "slimefunwarfare:item/air_liquefier"
+    "all": "slimefunwarfare:misc/air_liquefier"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/copper_essence"
+    "model": "exotic_garden:plants/copper_essence"
   }
 }

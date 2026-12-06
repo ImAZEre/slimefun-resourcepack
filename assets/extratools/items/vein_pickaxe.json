@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "extratools:item/vein_pickaxe"
+    "model": "extratools:tools/vein_pickaxe"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/water_reactor_cell"
+    "model": "mechanization:machines/water_reactor_cell"
   }
 }

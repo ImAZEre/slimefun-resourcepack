@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/parrot_feather"
+    "model": "foxymachines:misc/parrot_feather"
   }
 }

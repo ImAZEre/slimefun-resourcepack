@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fastmachines:item/fast_grind_stone"
+    "model": "fastmachines:misc/fast_grind_stone"
   }
 }

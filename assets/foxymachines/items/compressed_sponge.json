@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/compressed_sponge"
+    "model": "foxymachines:machines/compressed_sponge"
   }
 }

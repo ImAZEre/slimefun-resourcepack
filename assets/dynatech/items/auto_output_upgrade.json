@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/auto_output_upgrade"
+    "model": "dynatech:machines/auto_output_upgrade"
   }
 }

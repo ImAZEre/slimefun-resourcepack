@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "slimefunorechunks:item/zinc_ore_chunk"
-  }
-}

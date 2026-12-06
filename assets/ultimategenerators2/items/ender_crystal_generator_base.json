@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "ultimategenerators2:item/ender_crystal_generator_base"
+    "model": "ultimategenerators2:machines/ender_crystal_generator_base"
   }
 }

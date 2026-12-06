@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/infinity_circuit"
+    "model": "infinityexpansion:components/infinity_circuit"
   }
 }

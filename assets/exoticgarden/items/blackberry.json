@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/blackberry"
+    "model": "exotic_garden:fruits/blackberry"
   }
 }

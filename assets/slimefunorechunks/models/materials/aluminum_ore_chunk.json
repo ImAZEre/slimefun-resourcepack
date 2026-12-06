@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "slimefunorechunks:materials/aluminum_ore_chunk"
+  }
+}

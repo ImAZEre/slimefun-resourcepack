@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/reinforced_structural_block"
+    "model": "mechanization:misc/reinforced_structural_block"
   }
 }

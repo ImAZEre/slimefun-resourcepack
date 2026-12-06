@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "electricspawners:item/electric_spawner_cow"
+    "all": "electricspawners:electric_spawner_cow"
   }
 }

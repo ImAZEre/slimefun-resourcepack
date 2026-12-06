@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/dimensional_home"
+    "model": "dynatech:misc/dimensional_home"
   }
 }

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "exotic_garden:foods/bacon_wrapped_cheese_filled_hot_dog"
+  }
+}

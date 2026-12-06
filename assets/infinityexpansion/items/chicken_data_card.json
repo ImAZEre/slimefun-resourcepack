@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/chicken_data_card"
+    "model": "infinityexpansion:mob_simulation/chicken_data_card"
   }
 }

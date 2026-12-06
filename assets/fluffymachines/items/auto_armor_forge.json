@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fluffymachines:item/auto_armor_forge"
+    "model": "fluffymachines:machines/auto_armor_forge"
   }
 }

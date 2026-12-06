@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/barley_porridge"
+    "model": "gastronomicon:misc/barley_porridge"
   }
 }

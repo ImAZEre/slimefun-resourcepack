@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "dynatech:item/wireless_item_output"
+    "all": "dynatech:misc/wireless_item_output"
   }
 }

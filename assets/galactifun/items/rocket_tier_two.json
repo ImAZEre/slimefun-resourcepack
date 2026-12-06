@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/rocket_tier_two"
+    "model": "galactifun:misc/rocket_tier_two"
   }
 }

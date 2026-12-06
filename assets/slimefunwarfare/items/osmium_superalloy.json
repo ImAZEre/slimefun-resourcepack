@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "slimefunwarfare:item/osmium_superalloy"
+    "model": "slimefunwarfare:general/osmium_superalloy"
   }
 }

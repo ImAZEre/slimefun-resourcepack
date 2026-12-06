@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/reactor_core"
+    "all": "mechanization:machines/reactor_core"
   }
 }

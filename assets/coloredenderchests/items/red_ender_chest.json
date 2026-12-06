@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "coloredenderchests:item/red_ender_chest"
+    "model": "coloredenderchests:misc/red_ender_chest"
   }
 }

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "foxymachines:item/potion_mixer"
+    "all": "foxymachines:misc/potion_mixer"
   }
 }

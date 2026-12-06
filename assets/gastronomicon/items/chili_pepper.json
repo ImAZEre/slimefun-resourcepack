@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/chili_pepper"
+    "model": "gastronomicon:misc/chili_pepper"
   }
 }

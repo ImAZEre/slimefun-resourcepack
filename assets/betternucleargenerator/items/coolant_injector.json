@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "betternucleargenerator:item/coolant_injector"
+    "model": "betternucleargenerator:misc/coolant_injector"
   }
 }

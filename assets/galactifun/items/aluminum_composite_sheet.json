@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/aluminum_composite_sheet"
+    "model": "galactifun:misc/aluminum_composite_sheet"
   }
 }

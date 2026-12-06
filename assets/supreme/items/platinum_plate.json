@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/platinum_plate"
+    "model": "supreme:materials/platinum_plate"
   }
 }

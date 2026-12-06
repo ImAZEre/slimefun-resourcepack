@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "sfcalc:item/recipe_analyzer"
+    "all": "sfcalc:misc/recipe_analyzer"
   }
 }

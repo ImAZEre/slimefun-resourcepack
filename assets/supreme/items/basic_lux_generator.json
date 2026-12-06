@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/basic_lux_generator"
+    "model": "supreme:machines/basic_lux_generator"
   }
 }

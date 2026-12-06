@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/grinder"
+    "model": "mechanization:machines/grinder"
   }
 }

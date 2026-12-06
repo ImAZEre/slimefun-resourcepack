@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/end_growth_chamber_mark_2"
+    "model": "dynatech:machines/end_growth_chamber_mark_2"
   }
 }

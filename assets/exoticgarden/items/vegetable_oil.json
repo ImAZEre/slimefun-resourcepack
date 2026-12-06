@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/vegetable_oil"
+    "model": "exotic_garden:misc/vegetable_oil"
   }
 }

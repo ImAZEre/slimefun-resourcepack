@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/magic_singularity"
+    "model": "infinityexpansion:singularities/magic_singularity"
   }
 }

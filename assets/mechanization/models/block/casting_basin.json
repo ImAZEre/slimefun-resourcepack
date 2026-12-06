@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/casting_basin"
+    "all": "mechanization:misc/casting_basin"
   }
 }

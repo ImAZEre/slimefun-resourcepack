@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/basic_panel"
+    "model": "infinityexpansion:materials/basic_panel"
   }
 }

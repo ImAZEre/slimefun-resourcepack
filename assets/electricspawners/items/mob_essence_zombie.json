@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "electricspawners:item/mob_essence_zombie"
+    "model": "electricspawners:misc/mob_essence_zombie"
   }
 }

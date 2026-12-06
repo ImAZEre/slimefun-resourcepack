@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/salty_popcorn"
+    "model": "exotic_garden:foods/salty_popcorn"
   }
 }

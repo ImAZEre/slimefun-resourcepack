@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/split_pea_soup"
+    "model": "gastronomicon:foods/split_pea_soup"
   }
 }

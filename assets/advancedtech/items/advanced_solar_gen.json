@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "advancedtech:item/advanced_solar_gen"
+    "model": "advancedtech:misc/advanced_solar_gen"
   }
 }

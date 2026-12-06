@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "coloredenderchests:item/white_ender_chest"
+    "all": "coloredenderchests:misc/white_ender_chest"
   }
 }

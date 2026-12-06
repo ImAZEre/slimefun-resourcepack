@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/thornium_generator"
+    "model": "supreme:machines/thornium_generator"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/uranium_extractor"
+    "model": "infinityexpansion:machines/uranium_extractor"
   }
 }

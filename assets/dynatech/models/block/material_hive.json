@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "dynatech:item/material_hive"
+    "all": "dynatech:misc/material_hive"
   }
 }

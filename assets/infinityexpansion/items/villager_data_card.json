@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/villager_data_card"
+    "model": "infinityexpansion:mob_simulation/villager_data_card"
   }
 }

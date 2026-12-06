@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/diamond_essence"
+    "model": "exotic_garden:plants/diamond_essence"
   }
 }

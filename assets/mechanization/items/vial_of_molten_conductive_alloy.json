@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/vial_of_molten_conductive_alloy"
+    "model": "mechanization:materials/vial_of_molten_conductive_alloy"
   }
 }

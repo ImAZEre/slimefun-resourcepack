@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/advanced_enchanter"
+    "model": "infinityexpansion:machines/advanced_enchanter"
   }
 }

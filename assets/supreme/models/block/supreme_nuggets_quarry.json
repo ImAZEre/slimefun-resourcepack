@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "supreme:item/supreme_nuggets_quarry"
+    "all": "supreme:machines/supreme_nuggets_quarry"
   }
 }

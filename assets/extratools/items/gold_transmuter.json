@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "extratools:item/gold_transmuter"
+    "model": "extratools:misc/gold_transmuter"
   }
 }

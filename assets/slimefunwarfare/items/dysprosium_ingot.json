@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "slimefunwarfare:item/dysprosium_ingot"
+    "model": "slimefunwarfare:resources/dysprosium_ingot"
   }
 }

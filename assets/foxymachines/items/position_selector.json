@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/position_selector"
+    "model": "foxymachines:misc/position_selector"
   }
 }

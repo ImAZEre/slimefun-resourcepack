@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/advanced_panel"
+    "model": "infinityexpansion:materials/advanced_panel"
   }
 }

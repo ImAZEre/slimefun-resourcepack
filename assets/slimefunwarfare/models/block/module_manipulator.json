@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "slimefunwarfare:item/module_manipulator"
+    "all": "slimefunwarfare:misc/module_manipulator"
   }
 }

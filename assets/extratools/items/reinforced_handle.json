@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "extratools:item/reinforced_handle"
+    "model": "extratools:misc/reinforced_handle"
   }
 }

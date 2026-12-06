@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/fluid_pipe_x2"
+    "all": "mechanization:misc/fluid_pipe_x2"
   }
 }

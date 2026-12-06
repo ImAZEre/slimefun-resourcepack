@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/diamond_circuit"
+    "model": "galactifun:components/diamond_circuit"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "ultimategenerators2:item/endless_generator"
+    "model": "ultimategenerators2:machines/endless_generator"
   }
 }

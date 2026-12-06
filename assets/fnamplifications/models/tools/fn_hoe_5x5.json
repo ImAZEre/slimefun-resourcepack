@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "fnamplifications:tools/fn_hoe_5x5"
+  }
+}

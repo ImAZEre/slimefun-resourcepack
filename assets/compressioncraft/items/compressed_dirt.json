@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "compressioncraft:item/compressed_dirt"
+    "model": "compressioncraft:machines/compressed_dirt"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "slimefunorechunks:item/zinc_ore_chunk"
+    "model": "slimefunorechunks:materials/zinc_ore_chunk"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/potion_mixer"
+    "model": "foxymachines:misc/potion_mixer"
   }
 }

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "infinityexpansion:item/infinity_constructor"
+    "all": "infinityexpansion:machines/infinity_constructor"
   }
 }

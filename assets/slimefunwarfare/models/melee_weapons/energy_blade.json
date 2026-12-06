@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "slimefunwarfare:melee_weapons/energy_blade"
+  }
+}

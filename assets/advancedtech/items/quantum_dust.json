@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "advancedtech:item/quantum_dust"
+    "model": "advancedtech:materials/quantum_dust"
   }
 }

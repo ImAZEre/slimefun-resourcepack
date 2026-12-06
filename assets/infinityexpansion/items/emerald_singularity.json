@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/emerald_singularity"
+    "model": "infinityexpansion:singularities/emerald_singularity"
   }
 }

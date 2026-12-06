@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/kitchen_knife"
+    "model": "gastronomicon:tools/kitchen_knife"
   }
 }

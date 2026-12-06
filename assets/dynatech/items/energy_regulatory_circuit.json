@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/energy_regulatory_circuit"
+    "model": "dynatech:components/energy_regulatory_circuit"
   }
 }

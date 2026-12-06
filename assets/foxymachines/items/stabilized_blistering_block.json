@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/stabilized_blistering_block"
+    "model": "foxymachines:misc/stabilized_blistering_block"
   }
 }

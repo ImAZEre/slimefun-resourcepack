@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/ham_sandwich"
+    "model": "gastronomicon:foods/ham_sandwich"
   }
 }

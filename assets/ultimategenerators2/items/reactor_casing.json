@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "ultimategenerators2:item/reactor_casing"
+    "model": "ultimategenerators2:machines/reactor_casing"
   }
 }

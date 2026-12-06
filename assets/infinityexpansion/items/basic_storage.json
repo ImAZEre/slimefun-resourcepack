@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/basic_storage"
+    "model": "infinityexpansion:misc/basic_storage"
   }
 }

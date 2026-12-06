@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/forge_magical_iii"
+    "model": "supreme:machines/forge_magical_iii"
   }
 }

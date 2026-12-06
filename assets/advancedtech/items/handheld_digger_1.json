@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "advancedtech:item/handheld_digger_1"
+    "model": "advancedtech:misc/handheld_digger_1"
   }
 }

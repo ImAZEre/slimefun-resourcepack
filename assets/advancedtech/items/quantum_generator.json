@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "advancedtech:item/quantum_generator"
+    "model": "advancedtech:machines/quantum_generator"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/guardian_fin"
+    "model": "gastronomicon:misc/guardian_fin"
   }
 }

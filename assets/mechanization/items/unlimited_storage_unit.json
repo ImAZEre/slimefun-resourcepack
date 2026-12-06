@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/unlimited_storage_unit"
+    "model": "mechanization:misc/unlimited_storage_unit"
   }
 }

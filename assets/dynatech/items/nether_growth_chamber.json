@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/nether_growth_chamber"
+    "model": "dynatech:machines/nether_growth_chamber"
   }
 }

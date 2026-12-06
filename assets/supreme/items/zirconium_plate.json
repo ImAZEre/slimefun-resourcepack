@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/zirconium_plate"
+    "model": "supreme:materials/zirconium_plate"
   }
 }

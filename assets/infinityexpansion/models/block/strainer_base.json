@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "infinityexpansion:item/strainer_base"
+    "all": "infinityexpansion:misc/strainer_base"
   }
 }

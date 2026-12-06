@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "foxymachines:misc/sacrificial_altar_blackstone_brick_stairs"
+  }
+}

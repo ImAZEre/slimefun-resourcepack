@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/tier3_machine_frame"
+    "model": "mechanization:machines/tier3_machine_frame"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/fortune_singularity"
+    "model": "infinityexpansion:singularities/fortune_singularity"
   }
 }

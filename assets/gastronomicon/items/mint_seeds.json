@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/mint_seeds"
+    "model": "gastronomicon:plants/mint_seeds"
   }
 }

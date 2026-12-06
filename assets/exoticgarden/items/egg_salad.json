@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/egg_salad"
+    "model": "exotic_garden:foods/egg_salad"
   }
 }

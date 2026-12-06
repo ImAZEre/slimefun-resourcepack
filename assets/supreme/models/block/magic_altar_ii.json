@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "supreme:item/magic_altar_ii"
+    "all": "supreme:misc/magic_altar_ii"
   }
 }

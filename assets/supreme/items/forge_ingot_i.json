@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/forge_ingot_i"
+    "model": "supreme:machines/forge_ingot_i"
   }
 }

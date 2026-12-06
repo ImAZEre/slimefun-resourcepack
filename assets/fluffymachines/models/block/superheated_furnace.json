@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "fluffymachines:item/superheated_furnace"
+    "all": "fluffymachines:multiblocks/superheated_furnace"
   }
 }

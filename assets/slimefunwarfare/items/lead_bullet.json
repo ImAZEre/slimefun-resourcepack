@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "slimefunwarfare:item/lead_bullet"
+    "model": "slimefunwarfare:misc/lead_bullet"
   }
 }

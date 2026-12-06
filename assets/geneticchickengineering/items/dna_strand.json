@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "geneticchickengineering:item/dna_strand"
+    "model": "geneticchickengineering:misc/dna_strand"
   }
 }

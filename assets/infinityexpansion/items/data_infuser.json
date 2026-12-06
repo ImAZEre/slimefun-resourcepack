@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/data_infuser"
+    "model": "infinityexpansion:machines/data_infuser"
   }
 }

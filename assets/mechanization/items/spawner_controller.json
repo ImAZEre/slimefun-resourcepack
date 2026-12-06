@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/spawner_controller"
+    "model": "mechanization:misc/spawner_controller"
   }
 }

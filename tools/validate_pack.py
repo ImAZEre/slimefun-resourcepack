@@ -40,6 +40,31 @@ def main() -> int:
         arr_md = ROOT / "generated" / "arr_blocked_ids.md"
         if not arr_md.is_file():
             errors.append("missing generated/arr_blocked_ids.md — run tools/generate_pack.py")
+        remake_idx = ROOT / "tools" / "remake_path_index.json"
+        if not remake_idx.is_file():
+            errors.append("missing tools/remake_path_index.json (remake path metadata)")
+        covered = {
+            ln.strip()
+            for ln in (ROOT / "generated" / "covered-ids.txt")
+            .read_text(encoding="utf-8")
+            .splitlines()
+            if ln.strip()
+        }
+        for ns, paths in data.get("addon_registered", {}).items():
+            for path in paths:
+                iid = f"{ns}:{path}"
+                if iid not in covered:
+                    errors.append(f"registered id missing from covered-ids: {iid}")
+                item_file = ASSETS / ns / "items" / f"{path}.json"
+                if not item_file.is_file():
+                    errors.append(f"missing items def for registered id: {iid}")
+        for path in data.get("core_registered", {}):
+            iid = f"slimefun:{path}"
+            if iid not in covered:
+                errors.append(f"core id missing from covered-ids: {iid}")
+            if not (ASSETS / "slimefun" / "items" / f"{path}.json").is_file():
+                errors.append(f"missing items def for core id: {iid}")
+
 
     json_files = list(ASSETS.rglob("*.json"))
     if len(json_files) < 1000:

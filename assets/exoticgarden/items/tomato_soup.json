@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/tomato_soup"
+    "model": "exotic_garden:foods/tomato_soup"
   }
 }

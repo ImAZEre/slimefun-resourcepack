@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/equanimous_gem"
+    "model": "foxymachines:materials/equanimous_gem"
   }
 }

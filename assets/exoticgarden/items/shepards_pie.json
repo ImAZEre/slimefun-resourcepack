@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/shepards_pie"
+    "model": "exotic_garden:foods/shepards_pie"
   }
 }

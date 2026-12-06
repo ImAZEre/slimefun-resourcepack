@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "infinityexpansion:item/basic_quarry"
+    "all": "infinityexpansion:machines/basic_quarry"
   }
 }

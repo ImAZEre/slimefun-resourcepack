@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "supreme:item/thornium_capacitor"
+    "all": "supreme:misc/thornium_capacitor"
   }
 }

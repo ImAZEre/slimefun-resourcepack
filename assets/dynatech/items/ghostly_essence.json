@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/ghostly_essence"
+    "model": "dynatech:misc/ghostly_essence"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/guardian_data_card"
+    "model": "infinityexpansion:mob_simulation/guardian_data_card"
   }
 }

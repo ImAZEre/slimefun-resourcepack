@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/country_gravy"
+    "model": "exotic_garden:misc/country_gravy"
   }
 }

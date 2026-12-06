@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/sulfur_block"
+    "model": "galactifun:misc/sulfur_block"
   }
 }

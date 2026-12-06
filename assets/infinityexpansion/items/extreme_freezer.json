@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/extreme_freezer"
+    "model": "infinityexpansion:misc/extreme_freezer"
   }
 }

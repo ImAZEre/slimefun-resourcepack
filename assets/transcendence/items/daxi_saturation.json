@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "transcendence:item/daxi_saturation"
+    "model": "transcendence:misc/daxi_saturation"
   }
 }

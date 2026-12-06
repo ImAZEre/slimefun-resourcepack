@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/vial_of_molten_lapis_lazuli"
+    "model": "mechanization:misc/vial_of_molten_lapis_lazuli"
   }
 }

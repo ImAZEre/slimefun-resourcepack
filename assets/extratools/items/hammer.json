@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "extratools:item/hammer"
+    "model": "extratools:tools/hammer"
   }
 }

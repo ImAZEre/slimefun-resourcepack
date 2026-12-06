@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/grilled_sandwich"
+    "model": "exotic_garden:foods/grilled_sandwich"
   }
 }

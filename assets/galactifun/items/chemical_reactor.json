@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/chemical_reactor"
+    "model": "galactifun:machines/chemical_reactor"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "slimefunwarfare:item/gun_rifle"
+    "model": "slimefunwarfare:misc/gun_rifle"
   }
 }

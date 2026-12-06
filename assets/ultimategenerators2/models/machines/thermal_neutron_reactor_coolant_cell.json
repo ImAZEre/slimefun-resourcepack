@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultimategenerators2:machines/thermal_neutron_reactor_coolant_cell"
+  }
+}

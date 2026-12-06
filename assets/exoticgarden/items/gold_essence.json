@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/gold_essence"
+    "model": "exotic_garden:plants/gold_essence"
   }
 }

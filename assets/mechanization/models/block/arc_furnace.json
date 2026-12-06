@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/arc_furnace"
+    "all": "mechanization:machines/arc_furnace"
   }
 }

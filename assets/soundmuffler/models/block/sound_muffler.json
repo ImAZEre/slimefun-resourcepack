@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "soundmuffler:item/sound_muffler"
+    "all": "soundmuffler:misc/sound_muffler"
   }
 }

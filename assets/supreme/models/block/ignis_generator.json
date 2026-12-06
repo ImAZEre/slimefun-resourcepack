@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "supreme:item/ignis_generator"
+    "all": "supreme:machines/ignis_generator"
   }
 }

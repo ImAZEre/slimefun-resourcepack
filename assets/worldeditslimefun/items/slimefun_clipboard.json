@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "worldeditslimefun:item/slimefun_clipboard"
+    "model": "worldeditslimefun:components/slimefun_clipboard"
   }
 }

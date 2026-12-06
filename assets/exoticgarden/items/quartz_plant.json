@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/quartz_plant"
+    "model": "exotic_garden:plants/quartz_plant"
   }
 }

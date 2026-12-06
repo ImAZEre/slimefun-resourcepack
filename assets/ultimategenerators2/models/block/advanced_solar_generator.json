@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "ultimategenerators2:item/advanced_solar_generator"
+    "all": "ultimategenerators2:machines/advanced_solar_generator"
   }
 }

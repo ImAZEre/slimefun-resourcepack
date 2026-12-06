@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/energy_storage_component"
+    "model": "dynatech:misc/energy_storage_component"
   }
 }

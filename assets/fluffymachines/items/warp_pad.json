@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fluffymachines:item/warp_pad"
+    "model": "fluffymachines:misc/warp_pad"
   }
 }

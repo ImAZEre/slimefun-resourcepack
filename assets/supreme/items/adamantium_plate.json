@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/adamantium_plate"
+    "model": "supreme:materials/adamantium_plate"
   }
 }

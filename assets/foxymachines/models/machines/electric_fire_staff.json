@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "foxymachines:machines/electric_fire_staff"
+  }
+}

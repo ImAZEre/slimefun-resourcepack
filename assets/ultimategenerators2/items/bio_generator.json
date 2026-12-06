@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "ultimategenerators2:item/bio_generator"
+    "model": "ultimategenerators2:machines/bio_generator"
   }
 }

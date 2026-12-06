@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/ion_engine"
+    "model": "galactifun:misc/ion_engine"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/earth_singularity"
+    "model": "infinityexpansion:singularities/earth_singularity"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/biscuits_gravy"
+    "model": "exotic_garden:foods/biscuits_gravy"
   }
 }

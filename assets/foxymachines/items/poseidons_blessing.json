@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/poseidons_blessing"
+    "model": "foxymachines:misc/poseidons_blessing"
   }
 }

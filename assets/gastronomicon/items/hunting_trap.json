@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/hunting_trap"
+    "model": "gastronomicon:misc/hunting_trap"
   }
 }

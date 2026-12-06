@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fluffymachines:item/auto_ancient_altar"
+    "model": "fluffymachines:machines/auto_ancient_altar"
   }
 }

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "foxymachines:armor/resistant_chestplate_frame"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/tempura_broccoli"
+    "model": "gastronomicon:misc/tempura_broccoli"
   }
 }

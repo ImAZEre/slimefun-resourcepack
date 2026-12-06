@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/amethyst_plate"
+    "model": "mechanization:materials/amethyst_plate"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/bok_choy_seeds"
+    "model": "gastronomicon:plants/bok_choy_seeds"
   }
 }

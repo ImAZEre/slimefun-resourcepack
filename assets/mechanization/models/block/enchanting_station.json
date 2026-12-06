@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/enchanting_station"
+    "all": "mechanization:misc/enchanting_station"
   }
 }

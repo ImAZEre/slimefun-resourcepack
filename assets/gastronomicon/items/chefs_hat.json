@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/chefs_hat"
+    "model": "gastronomicon:misc/chefs_hat"
   }
 }

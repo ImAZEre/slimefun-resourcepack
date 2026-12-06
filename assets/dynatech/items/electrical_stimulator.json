@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/electrical_stimulator"
+    "model": "dynatech:machines/electrical_stimulator"
   }
 }

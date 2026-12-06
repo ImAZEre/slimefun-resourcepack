@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/banana_sapling"
+    "model": "gastronomicon:plants/banana_sapling"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/magsteel_plate"
+    "model": "infinityexpansion:materials/magsteel_plate"
   }
 }

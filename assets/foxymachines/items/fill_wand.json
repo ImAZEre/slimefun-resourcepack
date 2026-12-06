@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/fill_wand"
+    "model": "foxymachines:tools/fill_wand"
   }
 }

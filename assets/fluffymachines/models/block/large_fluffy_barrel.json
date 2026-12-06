@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "fluffymachines:item/large_fluffy_barrel"
+    "all": "fluffymachines:barrels/large_fluffy_barrel"
   }
 }

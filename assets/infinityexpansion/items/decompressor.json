@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/decompressor"
+    "model": "infinityexpansion:machines/decompressor"
   }
 }

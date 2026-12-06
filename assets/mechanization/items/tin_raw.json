@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/tin_raw"
+    "model": "mechanization:materials/tin_raw"
   }
 }

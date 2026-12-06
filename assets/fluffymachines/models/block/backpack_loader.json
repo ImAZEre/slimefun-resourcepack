@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "fluffymachines:item/backpack_loader"
+    "all": "fluffymachines:misc/backpack_loader"
   }
 }

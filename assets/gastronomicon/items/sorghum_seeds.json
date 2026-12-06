@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/sorghum_seeds"
+    "model": "gastronomicon:plants/sorghum_seeds"
   }
 }

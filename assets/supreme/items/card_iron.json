@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/card_iron"
+    "model": "supreme:machine_cards/card_iron"
   }
 }

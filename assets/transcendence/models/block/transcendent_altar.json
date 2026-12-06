@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "transcendence:item/transcendent_altar"
+    "all": "transcendence:misc/transcendent_altar"
   }
 }

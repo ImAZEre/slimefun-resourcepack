@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/creative_battery"
+    "model": "mechanization:misc/creative_battery"
   }
 }

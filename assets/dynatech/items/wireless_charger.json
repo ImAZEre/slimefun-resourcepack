@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/wireless_charger"
+    "model": "dynatech:machines/wireless_charger"
   }
 }

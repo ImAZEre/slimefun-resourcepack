@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fluffymachines:item/large_fluffy_barrel"
+    "model": "fluffymachines:barrels/large_fluffy_barrel"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "ultimategenerators2:item/biomass_extraction_machine"
+    "model": "ultimategenerators2:machines/biomass_extraction_machine"
   }
 }

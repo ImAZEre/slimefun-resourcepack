@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "fluffymachines:item/advanced_auto_disenchanter"
+    "all": "fluffymachines:machines/advanced_auto_disenchanter"
   }
 }

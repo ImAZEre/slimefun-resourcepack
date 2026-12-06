@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/quarry_oscillator_lapis"
+    "model": "infinityexpansion:machines/quarry_oscillator_lapis"
   }
 }

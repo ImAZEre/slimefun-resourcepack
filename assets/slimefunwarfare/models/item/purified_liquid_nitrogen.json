@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "slimefunwarfare:item/purified_liquid_nitrogen"
-  }
-}

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/infinity_chestplate"
+    "model": "infinityexpansion:armor/infinity_chestplate"
   }
 }

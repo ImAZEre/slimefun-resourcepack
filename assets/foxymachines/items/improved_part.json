@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/improved_part"
+    "model": "foxymachines:misc/improved_part"
   }
 }

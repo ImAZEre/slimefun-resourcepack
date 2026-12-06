@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "exoticgarden:item/aluminum_plant"
+    "all": "exotic_garden:plants/aluminum_plant"
   }
 }

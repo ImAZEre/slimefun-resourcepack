@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "slimefunwarfare:item/terfenol_d_block"
+    "model": "slimefunwarfare:general/terfenol_d_block"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/iron_golem_data_card"
+    "model": "infinityexpansion:mob_simulation/iron_golem_data_card"
   }
 }

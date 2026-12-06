@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/haste_item_band"
+    "model": "dynatech:misc/haste_item_band"
   }
 }

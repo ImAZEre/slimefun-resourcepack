@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "dynatech:item/degraded_wind_mill"
+    "model": "dynatech:machines/degraded_wind_mill"
   }
 }

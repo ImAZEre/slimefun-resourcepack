@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/aurum_sword"
+    "model": "supreme:tools/aurum_sword"
   }
 }

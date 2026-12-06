@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fnamplifications:item/fn_machinery_gold_plating"
+    "model": "fnamplifications:machines/fn_machinery_gold_plating"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/asparagus"
+    "model": "gastronomicon:misc/asparagus"
   }
 }

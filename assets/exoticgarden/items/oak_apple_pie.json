@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/oak_apple_pie"
+    "model": "exotic_garden:foods/oak_apple_pie"
   }
 }

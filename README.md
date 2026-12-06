@@ -14,8 +14,10 @@ Combined Minecraft **Java Edition** resource pack for the Slimefun NeoForge mods
 
 1. **Official Slimefun Resourcepack (MIT)** textures under `assets/slimefun/`, adapted to 26.3 `items/` + `models/item` definitions.
 2. **MIT reuse / derived forms** for addon IDs that match official materials or curated aliases (see `generated/inventory.json`).
-3. **Coverage for every registered NeoForge item/block** in `slimefun-addons-neoforge` (Wave 1–3 + Mechanization) and core bridge samples — each gets `assets/<modid>/items/<path>.json`, `models/item`, and a texture.
-4. **Category procedural placeholders** where redistributable art is unavailable (ARR packs are not vendored).
+3. **Coverage for every registered NeoForge item/block** in `slimefun-addons-neoforge` (Wave 1–3 + Mechanization) and core bridge samples — each gets `assets/<modid>/items/<path>.json` plus a model and texture.
+4. **Original procedural placeholders** (MIT/CC0-style generator output) where redistributable art is unavailable. Paths follow typical remake layouts (`machines/`, `foods/`, `exotic_garden`, …) so a **client-side remake pack** can override art by path.
+
+**Credits / art policy:** this repo ships **placeholders only** for addon coverage. Install your remake pack (e.g. Slimefun 1.21.5+ v2 / xMikux-style) **on the client** above this pack for real textures. ARR remake art is **not** vendored, copied, or committed here.
 
 See `THIRD_PARTY.md`, `generated/inventory.json`, and `generated/arr_blocked_ids.md` for license notes, counts, and ARR-blocked ID TODOs.
 
@@ -57,8 +59,12 @@ python3 tools/validate_pack.py
 | --- | --- | --- |
 | **To Infinity** | ARR | Blocked — client optional; not in this repo |
 | **EpicTech: Slimefun Chronicles** | ARR | Blocked — client optional; not in this repo |
-| **xMikux / Infinity OptiFine packs** | Mixed / unclear | Blocked — see `THIRD_PARTY.md` |
+| **xMikux / Infinity OptiFine / 1.21.5+ remake** | Mixed / ARR | Blocked — install client-side for art; see `THIRD_PARTY.md` |
 | **Official Slimefun Resourcepack** | MIT | Merged (+ addon reuse/derive where IDs match) |
+
+### Remake path alignment
+
+Addon placeholders use remake-compatible folders/namespaces (`tools/remake_path_index.json` — path metadata only). NeoForge `items/<id>.json` stay under the registered mod id (e.g. `exoticgarden:…`) while models/textures may live under the remake alias (`exotic_garden:…`) so dropping a remake pack client-side overrides art without changing item IDs.
 
 ## Sibling repos
 
@@ -67,4 +73,4 @@ python3 tools/validate_pack.py
 
 ## Status
 
-Playable coverage pack: official MIT core art, MIT reuse/derive for matching addon IDs, and category placeholders elsewhere. ARR packs stay blocked.
+Playable coverage pack: official MIT core art, MIT reuse/derive for matching addon IDs, and remake-aligned category placeholders elsewhere. Players should load their remake pack client-side for full art; ARR packs stay blocked from this repo.

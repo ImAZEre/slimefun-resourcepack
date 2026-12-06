@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/reinforced_geothermal_generator"
+    "model": "infinityexpansion:machines/reinforced_geothermal_generator"
   }
 }

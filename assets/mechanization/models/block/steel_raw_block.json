@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/steel_raw_block"
+    "all": "mechanization:materials/steel_raw_block"
   }
 }

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "infinityexpansion:item/resource_synthesizer"
+    "all": "infinityexpansion:machines/resource_synthesizer"
   }
 }

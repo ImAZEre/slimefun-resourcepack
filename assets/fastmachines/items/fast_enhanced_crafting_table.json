@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fastmachines:item/fast_enhanced_crafting_table"
+    "model": "fastmachines:misc/fast_enhanced_crafting_table"
   }
 }

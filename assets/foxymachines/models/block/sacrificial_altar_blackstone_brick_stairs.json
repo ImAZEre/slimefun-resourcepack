@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "foxymachines:item/sacrificial_altar_blackstone_brick_stairs"
+    "all": "foxymachines:misc/sacrificial_altar_blackstone_brick_stairs"
   }
 }

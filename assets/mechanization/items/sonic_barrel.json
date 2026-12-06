@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/sonic_barrel"
+    "model": "mechanization:misc/sonic_barrel"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/berry_bush_trimmer"
+    "model": "foxymachines:plants/berry_bush_trimmer"
   }
 }

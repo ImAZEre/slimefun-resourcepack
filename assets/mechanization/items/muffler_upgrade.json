@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/muffler_upgrade"
+    "model": "mechanization:misc/muffler_upgrade"
   }
 }

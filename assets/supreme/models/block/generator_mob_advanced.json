@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "supreme:item/generator_mob_advanced"
+    "all": "supreme:machines/generator_mob_advanced"
   }
 }

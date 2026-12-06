@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/carrot_soup"
+    "model": "gastronomicon:foods/carrot_soup"
   }
 }

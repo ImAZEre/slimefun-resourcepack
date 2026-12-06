@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/king_oyster_mushroom"
+    "model": "gastronomicon:misc/king_oyster_mushroom"
   }
 }

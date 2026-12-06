@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "geneticchickengineering:item/mutation_vial"
+    "model": "geneticchickengineering:misc/mutation_vial"
   }
 }

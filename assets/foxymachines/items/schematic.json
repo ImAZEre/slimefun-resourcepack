@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/schematic"
+    "model": "foxymachines:misc/schematic"
   }
 }

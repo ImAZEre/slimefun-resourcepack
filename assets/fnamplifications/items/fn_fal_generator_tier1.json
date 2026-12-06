@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fnamplifications:item/fn_fal_generator_tier1"
+    "model": "fnamplifications:machines/fn_fal_generator_tier1"
   }
 }

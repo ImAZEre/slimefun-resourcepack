@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:item/super_conductive_gear"
+    "model": "mechanization:materials/super_conductive_gear"
   }
 }

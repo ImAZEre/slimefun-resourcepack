@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/moon_cheese"
+    "model": "galactifun:foods/moon_cheese"
   }
 }

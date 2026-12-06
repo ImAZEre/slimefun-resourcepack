@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/redstone_singularity"
+    "model": "infinityexpansion:singularities/redstone_singularity"
   }
 }

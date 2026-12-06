@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/bread_loaf"
+    "model": "gastronomicon:foods/bread_loaf"
   }
 }

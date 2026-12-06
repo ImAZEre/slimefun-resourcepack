@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/bbq_sauce"
+    "model": "exotic_garden:misc/bbq_sauce"
   }
 }

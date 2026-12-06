@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "infinityexpansion:item/storage_forge"
+    "all": "infinityexpansion:machines/storage_forge"
   }
 }

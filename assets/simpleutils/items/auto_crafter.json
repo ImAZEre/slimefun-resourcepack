@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "simpleutils:item/auto_crafter"
+    "model": "simpleutils:machines/auto_crafter"
   }
 }

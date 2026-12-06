@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/lapis_singularity"
+    "model": "infinityexpansion:singularities/lapis_singularity"
   }
 }

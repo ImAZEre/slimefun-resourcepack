@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/dust_glow_ink"
+    "model": "supreme:materials/dust_glow_ink"
   }
 }

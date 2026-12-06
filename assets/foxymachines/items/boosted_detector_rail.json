@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:item/boosted_detector_rail"
+    "model": "foxymachines:misc/boosted_detector_rail"
   }
 }

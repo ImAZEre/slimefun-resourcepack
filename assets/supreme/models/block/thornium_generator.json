@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "supreme:item/thornium_generator"
+    "all": "supreme:machines/thornium_generator"
   }
 }

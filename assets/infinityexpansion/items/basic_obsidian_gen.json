@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/basic_obsidian_gen"
+    "model": "infinityexpansion:misc/basic_obsidian_gen"
   }
 }

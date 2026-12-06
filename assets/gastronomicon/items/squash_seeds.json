@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:item/squash_seeds"
+    "model": "gastronomicon:plants/squash_seeds"
   }
 }

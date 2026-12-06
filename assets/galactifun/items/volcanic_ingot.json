@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/volcanic_ingot"
+    "model": "galactifun:materials/volcanic_ingot"
   }
 }

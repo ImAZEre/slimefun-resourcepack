@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "supreme:item/manganese_plate"
+    "model": "supreme:materials/manganese_plate"
   }
 }

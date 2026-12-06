@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:item/fusion_reactor"
+    "model": "galactifun:machines/fusion_reactor"
   }
 }

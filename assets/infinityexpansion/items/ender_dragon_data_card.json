@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "infinityexpansion:item/ender_dragon_data_card"
+    "model": "infinityexpansion:mob_simulation/ender_dragon_data_card"
   }
 }

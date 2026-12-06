@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/cranberry_smoothie"
+    "model": "exotic_garden:drinks/cranberry_smoothie"
   }
 }

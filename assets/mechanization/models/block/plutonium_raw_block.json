@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "mechanization:item/plutonium_raw_block"
+    "all": "mechanization:materials/plutonium_raw_block"
   }
 }

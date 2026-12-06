@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "exoticgarden:item/glowstone_essence"
+    "model": "exotic_garden:plants/glowstone_essence"
   }
 }
