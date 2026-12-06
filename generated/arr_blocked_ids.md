@@ -406,7 +406,7 @@ Do **not** vendor or invent lookalike textures from ARR Spigot resource packs.
 - `ultimategenerators2:solid_storage_expansion`
 - `ultimategenerators2:thermal_neutron_reactor_coolant_cell`
 
-### xmikux_or_unclear (599)
+### xmikux_or_unclear (613)
 
 - `dynatech:advanced_machine_scrap`
 - `dynatech:advanced_robotic_bee`
@@ -931,9 +931,19 @@ Do **not** vendor or invent lookalike textures from ARR Spigot resource packs.
 - `supreme:dust_amethyst`
 - `supreme:dust_glow_ink`
 - `supreme:dust_netherite`
+- `supreme:electric_core_i`
+- `supreme:electric_core_ii`
+- `supreme:electric_core_iii`
 - `supreme:electric_crafter_i`
 - `supreme:electric_crafter_ii`
 - `supreme:electric_crafter_iii`
+- `supreme:electric_gear_i`
+- `supreme:electric_gear_ii`
+- `supreme:electric_gear_iii`
+- `supreme:electric_item`
+- `supreme:electric_magical_i`
+- `supreme:electric_magical_ii`
+- `supreme:electric_magical_iii`
 - `supreme:empty_mobtech`
 - `supreme:foundry_i`
 - `supreme:foundry_ii`
@@ -947,6 +957,7 @@ Do **not** vendor or invent lookalike textures from ARR Spigot resource packs.
 - `supreme:magic_altar_i`
 - `supreme:magic_altar_ii`
 - `supreme:magic_altar_iii`
+- `supreme:main_item`
 - `supreme:manganese_plate`
 - `supreme:mob_collector_machine_i`
 - `supreme:mob_collector_machine_ii`
@@ -957,6 +968,9 @@ Do **not** vendor or invent lookalike textures from ARR Spigot resource packs.
 - `supreme:mob_tech_collector_machine`
 - `supreme:mob_tech_collector_machine_ii`
 - `supreme:mob_tech_collector_machine_iii`
+- `supreme:multiblock_core`
+- `supreme:multiblock_gear`
+- `supreme:multiblock_magical`
 - `supreme:petrifier_machine`
 - `supreme:platinum_plate`
 - `supreme:refined_core`
