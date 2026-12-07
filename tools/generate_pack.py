@@ -1188,6 +1188,19 @@ def main() -> None:
         {k: len(v) for k, v in arr_id_lists.items()},
     )
 
+    # Re-apply vendored SF4 CC-BY-SA base textures after placeholders/MIT copy.
+    vendor_mapped = REPO_ROOT / "vendor" / "sf4" / "mapped"
+    if vendor_mapped.is_dir() and any(vendor_mapped.rglob("*.png")):
+        import importlib.util
+
+        sf4_path = Path(__file__).resolve().parent / "apply_sf4_base.py"
+        spec = importlib.util.spec_from_file_location("apply_sf4_base", sf4_path)
+        if spec and spec.loader:
+            mod = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(mod)
+            print("Re-applying vendored SF4 base textures…")
+            mod.reapply_from_vendor()
+
 
 if __name__ == "__main__":
     main()

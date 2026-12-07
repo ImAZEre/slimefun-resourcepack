@@ -1,0 +1,3440 @@
+{
+  "source": "/cursor/stores/bc-d14b9da9-525d-4b50-86a3-3d7dca282224/uploads/Sft4.zip",
+  "license": "CC-BY-SA-4.0",
+  "modrinth": "https://modrinth.com/resourcepack/sf4",
+  "sf4_cit_entries": 393,
+  "mapped_bound_ids": 352,
+  "replaced_texture_files": 352,
+  "unmatched_sf4": 41,
+  "missing_png": 0,
+  "still_placeholder_bound_ids": 2569,
+  "mapped": [
+    {
+      "sf_id": "INFINITY_BOOTS",
+      "bound": "infinityexpansion:infinity_boots",
+      "prop": "addons/infinity_expansion/infinity_armor/infinity_boots.properties",
+      "source_png": "infinity_boots.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/armor/infinity_boots.png"
+      ]
+    },
+    {
+      "sf_id": "INFINITY_CHESTPLATE",
+      "bound": "infinityexpansion:infinity_chestplate",
+      "prop": "addons/infinity_expansion/infinity_armor/infinity_chestplate.properties",
+      "source_png": "infinity_chestplate.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/armor/infinity_chestplate.png"
+      ]
+    },
+    {
+      "sf_id": "INFINITY_LEGGINGS",
+      "bound": "infinityexpansion:infinity_leggings",
+      "prop": "addons/infinity_expansion/infinity_armor/infinity_leggings.properties",
+      "source_png": "infinity_leggings.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/armor/infinity_leggings.png"
+      ]
+    },
+    {
+      "sf_id": "INFINITY_SWORD",
+      "bound": "infinityexpansion:infinity_blade",
+      "prop": "addons/infinity_expansion/infinity_items/blade_of_the_cosmos.properties",
+      "source_png": "blade_of_the_cosmos.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/tools/infinity_blade.png"
+      ]
+    },
+    {
+      "sf_id": "INFINITY_SHOVEL",
+      "bound": "infinityexpansion:infinity_shovel",
+      "prop": "addons/infinity_expansion/infinity_items/mountain_eater.properties",
+      "source_png": "mountain_eater.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/tools/infinity_shovel.png"
+      ]
+    },
+    {
+      "sf_id": "INFINITY_AXE",
+      "bound": "infinityexpansion:infinity_axe",
+      "prop": "addons/infinity_expansion/infinity_items/nature_ruin.properties",
+      "source_png": "nature_ruin.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/tools/infinity_axe.png"
+      ]
+    },
+    {
+      "sf_id": "INFINITY_PICKAXE",
+      "bound": "infinityexpansion:infinity_pickaxe",
+      "prop": "addons/infinity_expansion/infinity_items/world_breaker.properties",
+      "source_png": "world_breaker.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/tools/infinity_pickaxe.png"
+      ]
+    },
+    {
+      "sf_id": "INFINITY_CAPACITOR",
+      "bound": "infinityexpansion:infinity_capacitor",
+      "prop": "addons/infinity_expansion/machines/infinity_capacitor.properties",
+      "source_png": "infinity_capacitor.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/machines/infinity_capacitor.png"
+      ]
+    },
+    {
+      "sf_id": "ADAMANTITE",
+      "bound": "infinityexpansion:adamantite",
+      "prop": "addons/infinity_expansion/material/adamantite.properties",
+      "source_png": "adamantite.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/materials/adamantite.png"
+      ]
+    },
+    {
+      "sf_id": "EARTH_SINGULARITY",
+      "bound": "infinityexpansion:earth_singularity",
+      "prop": "addons/infinity_expansion/material/earth_singularity.properties",
+      "source_png": "earth_singularity.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/singularities/earth_singularity.png"
+      ]
+    },
+    {
+      "sf_id": "END_ESSENCE",
+      "bound": "infinityexpansion:end_essence",
+      "prop": "addons/infinity_expansion/material/ender_essence.properties",
+      "source_png": "ender_essence.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/materials/end_essence.png"
+      ]
+    },
+    {
+      "sf_id": "ENDER_FLAME",
+      "bound": "infinityexpansion:ender_flame",
+      "prop": "addons/infinity_expansion/material/ender_flame.properties",
+      "source_png": "ender_flame.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/materials/ender_flame.png"
+      ]
+    },
+    {
+      "sf_id": "FORTUNE_SINGULARITY",
+      "bound": "infinityexpansion:fortune_singularity",
+      "prop": "addons/infinity_expansion/material/fortune_singularity.properties",
+      "source_png": "fortune_singularity.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/singularities/fortune_singularity.png"
+      ]
+    },
+    {
+      "sf_id": "INFINITE_INGOT",
+      "bound": "infinityexpansion:infinite_ingot",
+      "prop": "addons/infinity_expansion/material/infinity_ingot.properties",
+      "source_png": "infinity_ingot.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/materials/infinite_ingot.png"
+      ]
+    },
+    {
+      "sf_id": "MACHINE_CIRCUIT",
+      "bound": "infinityexpansion:machine_circuit",
+      "prop": "addons/infinity_expansion/material/machine_circuit.properties",
+      "source_png": "machine_circuit.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/materials/machine_circuit.png"
+      ]
+    },
+    {
+      "sf_id": "MACHINE_PLATE",
+      "bound": "infinityexpansion:machine_plate",
+      "prop": "addons/infinity_expansion/material/machine_plate.properties",
+      "source_png": "machine_plate.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/materials/machine_plate.png"
+      ]
+    },
+    {
+      "sf_id": "MAGIC_SINGULARITY",
+      "bound": "infinityexpansion:magic_singularity",
+      "prop": "addons/infinity_expansion/material/magic_singularity.properties",
+      "source_png": "magic_singularity.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/singularities/magic_singularity.png"
+      ]
+    },
+    {
+      "sf_id": "MAGNONIUM",
+      "bound": "infinityexpansion:magnonium",
+      "prop": "addons/infinity_expansion/material/magnonium.properties",
+      "source_png": "magnonium.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/materials/magnonium.png"
+      ]
+    },
+    {
+      "sf_id": "MAGSTEEL",
+      "bound": "infinityexpansion:magsteel",
+      "prop": "addons/infinity_expansion/material/magsteel.properties",
+      "source_png": "magsteel.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/materials/magsteel.png"
+      ]
+    },
+    {
+      "sf_id": "MAGSTEEL_PLATE",
+      "bound": "infinityexpansion:magsteel_plate",
+      "prop": "addons/infinity_expansion/material/magsteel_plate.properties",
+      "source_png": "magsteel_plate.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/materials/magsteel_plate.png"
+      ]
+    },
+    {
+      "sf_id": "METAL_SINGULARITY",
+      "bound": "infinityexpansion:metal_singularity",
+      "prop": "addons/infinity_expansion/material/metal_singularity.properties",
+      "source_png": "metal_singularity.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/singularities/metal_singularity.png"
+      ]
+    },
+    {
+      "sf_id": "MYTHRIL",
+      "bound": "infinityexpansion:mythril",
+      "prop": "addons/infinity_expansion/material/mythril.properties",
+      "source_png": "mythril.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/materials/mythril.png"
+      ]
+    },
+    {
+      "sf_id": "TITANIUM",
+      "bound": "infinityexpansion:titanium",
+      "prop": "addons/infinity_expansion/material/titanium.properties",
+      "source_png": "titanium.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/materials/titanium.png"
+      ]
+    },
+    {
+      "sf_id": "VOID_BIT",
+      "bound": "infinityexpansion:void_bit",
+      "prop": "addons/infinity_expansion/material/void_bit.properties",
+      "source_png": "void_bit.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/materials/void_bit.png"
+      ]
+    },
+    {
+      "sf_id": "VOID_DUST",
+      "bound": "infinityexpansion:void_dust",
+      "prop": "addons/infinity_expansion/material/void_dust.properties",
+      "source_png": "void_dust.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/materials/void_dust.png"
+      ]
+    },
+    {
+      "sf_id": "VOID_INGOT",
+      "bound": "infinityexpansion:void_ingot",
+      "prop": "addons/infinity_expansion/material/void_ingot.properties",
+      "source_png": "void_ingot.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/materials/void_ingot.png"
+      ]
+    },
+    {
+      "sf_id": "MACHINE_CORE",
+      "bound": "infinityexpansion:machine_core",
+      "prop": "addons/infinity_expansion/singularity/machine_core.properties",
+      "source_png": "machine_core.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/materials/machine_core.png"
+      ]
+    },
+    {
+      "sf_id": "ALUMINUM_SINGULARITY",
+      "bound": "infinityexpansion:aluminum_singularity",
+      "prop": "addons/infinity_expansion/singularity/metals/aluminum_singularity.properties",
+      "source_png": "aluminum_singularity.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/singularities/aluminum_singularity.png"
+      ]
+    },
+    {
+      "sf_id": "COAL_SINGULARITY",
+      "bound": "infinityexpansion:coal_singularity",
+      "prop": "addons/infinity_expansion/singularity/metals/coal_singularity.properties",
+      "source_png": "coal_singularity.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/singularities/coal_singularity.png"
+      ]
+    },
+    {
+      "sf_id": "COPPER_SINGULARITY",
+      "bound": "infinityexpansion:copper_singularity",
+      "prop": "addons/infinity_expansion/singularity/metals/copper_singularity.properties",
+      "source_png": "copper_singularity.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/singularities/copper_singularity.png"
+      ]
+    },
+    {
+      "sf_id": "DIAMOND_SINGULARITY",
+      "bound": "infinityexpansion:diamond_singularity",
+      "prop": "addons/infinity_expansion/singularity/metals/diamond_singularity.properties",
+      "source_png": "diamond_singularity.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/singularities/diamond_singularity.png"
+      ]
+    },
+    {
+      "sf_id": "EMERALD_SINGULARITY",
+      "bound": "infinityexpansion:emerald_singularity",
+      "prop": "addons/infinity_expansion/singularity/metals/emerald_singularity.properties",
+      "source_png": "emerald_singularity.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/singularities/emerald_singularity.png"
+      ]
+    },
+    {
+      "sf_id": "GOLD_SINGULARITY",
+      "bound": "infinityexpansion:gold_singularity",
+      "prop": "addons/infinity_expansion/singularity/metals/gold_singularity.properties",
+      "source_png": "gold_singularity.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/singularities/gold_singularity.png"
+      ]
+    },
+    {
+      "sf_id": "INFINITY_SINGULARITY",
+      "bound": "infinityexpansion:infinity_singularity",
+      "prop": "addons/infinity_expansion/singularity/metals/infinity_singularity.properties",
+      "source_png": "infinity_singularity.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/singularities/infinity_singularity.png"
+      ]
+    },
+    {
+      "sf_id": "IRON_SINGULARITY",
+      "bound": "infinityexpansion:iron_singularity",
+      "prop": "addons/infinity_expansion/singularity/metals/iron_singularity.properties",
+      "source_png": "iron_singularity.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/singularities/iron_singularity.png"
+      ]
+    },
+    {
+      "sf_id": "LAPIS_SINGULARITY",
+      "bound": "infinityexpansion:lapis_singularity",
+      "prop": "addons/infinity_expansion/singularity/metals/lapis_singularity.properties",
+      "source_png": "lapis_singularity.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/singularities/lapis_singularity.png"
+      ]
+    },
+    {
+      "sf_id": "LEAD_SINGULARITY",
+      "bound": "infinityexpansion:lead_singularity",
+      "prop": "addons/infinity_expansion/singularity/metals/lead_singularity.properties",
+      "source_png": "lead_singularity.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/singularities/lead_singularity.png"
+      ]
+    },
+    {
+      "sf_id": "MAGNESIUM_SINGULARITY",
+      "bound": "infinityexpansion:magnesium_singularity",
+      "prop": "addons/infinity_expansion/singularity/metals/magnesium_singularity.properties",
+      "source_png": "magnesium_singularity.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/singularities/magnesium_singularity.png"
+      ]
+    },
+    {
+      "sf_id": "NETHERITE_SINGULARITY",
+      "bound": "infinityexpansion:netherite_singularity",
+      "prop": "addons/infinity_expansion/singularity/metals/netherite_singularity.properties",
+      "source_png": "netherite_singularity.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/singularities/netherite_singularity.png"
+      ]
+    },
+    {
+      "sf_id": "QUARTZ_SINGULARITY",
+      "bound": "infinityexpansion:quartz_singularity",
+      "prop": "addons/infinity_expansion/singularity/metals/quartz_singularity.properties",
+      "source_png": "quartz_singularity.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/singularities/quartz_singularity.png"
+      ]
+    },
+    {
+      "sf_id": "REDSTONE_SINGULARITY",
+      "bound": "infinityexpansion:redstone_singularity",
+      "prop": "addons/infinity_expansion/singularity/metals/redstone_singularity.properties",
+      "source_png": "redstone_singularity.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/singularities/redstone_singularity.png"
+      ]
+    },
+    {
+      "sf_id": "SILVER_SINGULARITY",
+      "bound": "infinityexpansion:silver_singularity",
+      "prop": "addons/infinity_expansion/singularity/metals/silver_singularity.properties",
+      "source_png": "silver_singularity.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/singularities/silver_singularity.png"
+      ]
+    },
+    {
+      "sf_id": "TIN_SINGULARITY",
+      "bound": "infinityexpansion:tin_singularity",
+      "prop": "addons/infinity_expansion/singularity/metals/tin_singularity.properties",
+      "source_png": "tin_singularity.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/singularities/tin_singularity.png"
+      ]
+    },
+    {
+      "sf_id": "ZINC_SINGULARITY",
+      "bound": "infinityexpansion:zinc_singularity",
+      "prop": "addons/infinity_expansion/singularity/metals/zinc_singularity.properties",
+      "source_png": "zinc_singularity.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/singularities/zinc_singularity.png"
+      ]
+    },
+    {
+      "sf_id": "COMPRESSED_COBBLESTONE_2",
+      "bound": "infinityexpansion:compressed_cobblestone_2",
+      "prop": "addons/infinity_expansion/singularity/stones/double_compressed_stone.properties",
+      "source_png": "double_compressed_cobblestone.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/materials/compressed_cobblestone_2.png"
+      ]
+    },
+    {
+      "sf_id": "COMPRESSED_COBBLESTONE_4",
+      "bound": "infinityexpansion:compressed_cobblestone_4",
+      "prop": "addons/infinity_expansion/singularity/stones/quadruple_compressed_stone.properties",
+      "source_png": "quadruple_compressed_cobblestone.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/materials/compressed_cobblestone_4.png"
+      ]
+    },
+    {
+      "sf_id": "COMPRESSED_COBBLESTONE_1",
+      "bound": "infinityexpansion:compressed_cobblestone_1",
+      "prop": "addons/infinity_expansion/singularity/stones/single_compressed_stone.properties",
+      "source_png": "single_compressed_cobblestone.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/materials/compressed_cobblestone_1.png"
+      ]
+    },
+    {
+      "sf_id": "COMPRESSED_COBBLESTONE_3",
+      "bound": "infinityexpansion:compressed_cobblestone_3",
+      "prop": "addons/infinity_expansion/singularity/stones/triple_compressed_stone.properties",
+      "source_png": "triple_compressed_cobblestone.png",
+      "replaced": [
+        "assets/infinityexpansion/textures/materials/compressed_cobblestone_3.png"
+      ]
+    },
+    {
+      "sf_id": "ENRICHED_URANIUM",
+      "bound": "betternucleargenerator:enriched_uranium",
+      "prop": "addons/sf_battle/material/enriched_uranium.properties",
+      "source_png": "enriched_uranium.png",
+      "replaced": [
+        "assets/betternucleargenerator/textures/misc/enriched_uranium.png"
+      ]
+    },
+    {
+      "sf_id": "ARMOR_FORGE",
+      "bound": "slimefun:armor_forge",
+      "prop": "basic_machine/armor_forge.properties",
+      "source_png": "armor_forge.png",
+      "replaced": [
+        "assets/slimefun/textures/basic_machines/armor_forge.png"
+      ]
+    },
+    {
+      "sf_id": "IGNITION_CHAMBER",
+      "bound": "slimefun:ignition_chamber",
+      "prop": "basic_machine/automated_ignition_chamber.properties",
+      "source_png": "automatic_ignition_chamber.png",
+      "replaced": [
+        "assets/slimefun/textures/basic_machines/ignition_chamber.png"
+      ]
+    },
+    {
+      "sf_id": "AUTOMATED_PANNING_MACHINE",
+      "bound": "slimefun:automated_panning_machine",
+      "prop": "basic_machine/automated_panning_machine.properties",
+      "source_png": "automated_panning_machine.png",
+      "replaced": [
+        "assets/slimefun/textures/basic_machines/automated_panning_machine.png"
+      ]
+    },
+    {
+      "sf_id": "CARBONADO_EDGED_FURNACE",
+      "bound": "slimefun:carbonado_edged_furnace",
+      "prop": "basic_machine/carbonado_edged_furnace.properties",
+      "source_png": "carbonado_edged_furnace.png",
+      "replaced": [
+        "assets/slimefun/textures/basic_machines/carbonado_edged_furnace.png"
+      ]
+    },
+    {
+      "sf_id": "COMPRESSOR",
+      "bound": "slimefun:compressor",
+      "prop": "basic_machine/compressor.properties",
+      "source_png": "compressor.png",
+      "replaced": [
+        "assets/slimefun/textures/basic_machines/compressor.png"
+      ]
+    },
+    {
+      "sf_id": "ENHANCED_CRAFTING_TABLE",
+      "bound": "slimefun:enhanced_crafting_table",
+      "prop": "basic_machine/enchanted_crafting_table.properties",
+      "source_png": "enchanced_crafting_table.png",
+      "replaced": [
+        "assets/slimefun/textures/basic_machines/enhanced_crafting_table.png"
+      ]
+    },
+    {
+      "sf_id": "ENHANCED_FURNACE",
+      "bound": "slimefun:enhanced_furnace",
+      "prop": "basic_machine/enhanced_furnace_1.properties",
+      "source_png": "enhanced_furnace_1.png",
+      "replaced": [
+        "assets/slimefun/textures/basic_machines/enhanced_furnace.png"
+      ]
+    },
+    {
+      "sf_id": "ENHANCED_FURNACE_10",
+      "bound": "slimefun:enhanced_furnace_10",
+      "prop": "basic_machine/enhanced_furnace_10.properties",
+      "source_png": "enhanced_furnace_10.png",
+      "replaced": [
+        "assets/slimefun/textures/basic_machines/enhanced_furnace_10.png"
+      ]
+    },
+    {
+      "sf_id": "ENHANCED_FURNACE_11",
+      "bound": "slimefun:enhanced_furnace_11",
+      "prop": "basic_machine/enhanced_furnace_11.properties",
+      "source_png": "enhanced_furnace_11.png",
+      "replaced": [
+        "assets/slimefun/textures/basic_machines/enhanced_furnace_11.png"
+      ]
+    },
+    {
+      "sf_id": "ENHANCED_FURNACE_2",
+      "bound": "slimefun:enhanced_furnace_2",
+      "prop": "basic_machine/enhanced_furnace_2.properties",
+      "source_png": "enhanced_furnace_2.png",
+      "replaced": [
+        "assets/slimefun/textures/basic_machines/enhanced_furnace_2.png"
+      ]
+    },
+    {
+      "sf_id": "ENHANCED_FURNACE_3",
+      "bound": "slimefun:enhanced_furnace_3",
+      "prop": "basic_machine/enhanced_furnace_3.properties",
+      "source_png": "enhanced_furnace_3.png",
+      "replaced": [
+        "assets/slimefun/textures/basic_machines/enhanced_furnace_3.png"
+      ]
+    },
+    {
+      "sf_id": "ENHANCED_FURNACE_4",
+      "bound": "slimefun:enhanced_furnace_4",
+      "prop": "basic_machine/enhanced_furnace_4.properties",
+      "source_png": "enhanced_furnace_4.png",
+      "replaced": [
+        "assets/slimefun/textures/basic_machines/enhanced_furnace_4.png"
+      ]
+    },
+    {
+      "sf_id": "ENHANCED_FURNACE_5",
+      "bound": "slimefun:enhanced_furnace_5",
+      "prop": "basic_machine/enhanced_furnace_5.properties",
+      "source_png": "enhanced_furnace_5.png",
+      "replaced": [
+        "assets/slimefun/textures/basic_machines/enhanced_furnace_5.png"
+      ]
+    },
+    {
+      "sf_id": "ENHANCED_FURNACE_6",
+      "bound": "slimefun:enhanced_furnace_6",
+      "prop": "basic_machine/enhanced_furnace_6.properties",
+      "source_png": "enhanced_furnace_6.png",
+      "replaced": [
+        "assets/slimefun/textures/basic_machines/enhanced_furnace_6.png"
+      ]
+    },
+    {
+      "sf_id": "ENHANCED_FURNACE_7",
+      "bound": "slimefun:enhanced_furnace_7",
+      "prop": "basic_machine/enhanced_furnace_7.properties",
+      "source_png": "enhanced_furnace_7.png",
+      "replaced": [
+        "assets/slimefun/textures/basic_machines/enhanced_furnace_7.png"
+      ]
+    },
+    {
+      "sf_id": "ENHANCED_FURNACE_8",
+      "bound": "slimefun:enhanced_furnace_8",
+      "prop": "basic_machine/enhanced_furnace_8.properties",
+      "source_png": "enhanced_furnace_8.png",
+      "replaced": [
+        "assets/slimefun/textures/basic_machines/enhanced_furnace_8.png"
+      ]
+    },
+    {
+      "sf_id": "ENHANCED_FURNACE_9",
+      "bound": "slimefun:enhanced_furnace_9",
+      "prop": "basic_machine/enhanced_furnace_9.properties",
+      "source_png": "enhanced_furnace_9.png",
+      "replaced": [
+        "assets/slimefun/textures/basic_machines/enhanced_furnace_9.png"
+      ]
+    },
+    {
+      "sf_id": "GRIND_STONE",
+      "bound": "slimefun:grind_stone",
+      "prop": "basic_machine/grind_stone.properties",
+      "source_png": "grind_stone.png",
+      "replaced": [
+        "assets/slimefun/textures/basic_machines/grind_stone.png"
+      ]
+    },
+    {
+      "sf_id": "MAGIC_WORKBENCH",
+      "bound": "slimefun:magic_workbench",
+      "prop": "basic_machine/magic_workbench.properties",
+      "source_png": "magic_workbench.png",
+      "replaced": [
+        "assets/slimefun/textures/basic_machines/magic_workbench.png"
+      ]
+    },
+    {
+      "sf_id": "ORE_CRUSHER",
+      "bound": "slimefun:ore_crusher",
+      "prop": "basic_machine/ore_crusher.properties",
+      "source_png": "ore_crusher.png",
+      "replaced": [
+        "assets/slimefun/textures/basic_machines/ore_crusher.png"
+      ]
+    },
+    {
+      "sf_id": "ORE_WASHER",
+      "bound": "slimefun:ore_washer",
+      "prop": "basic_machine/ore_washer.properties",
+      "source_png": "ore_washer.png",
+      "replaced": [
+        "assets/slimefun/textures/basic_machines/ore_washer.png"
+      ]
+    },
+    {
+      "sf_id": "OUTPUT_CHEST",
+      "bound": "slimefun:output_chest",
+      "prop": "basic_machine/output_chest.properties",
+      "source_png": "output_chest.png",
+      "replaced": [
+        "assets/slimefun/textures/basic_machines/output_chest.png"
+      ]
+    },
+    {
+      "sf_id": "PRESSURE_CHAMBER",
+      "bound": "slimefun:pressure_chamber",
+      "prop": "basic_machine/pressure_chamber.properties",
+      "source_png": "pressure_chamber.png",
+      "replaced": [
+        "assets/slimefun/textures/basic_machines/pressure_chamber.png"
+      ]
+    },
+    {
+      "sf_id": "REINFORCED_FURNACE",
+      "bound": "slimefun:reinforced_furnace",
+      "prop": "basic_machine/reinforced_furnace.properties",
+      "source_png": "reinforced_furnace.png",
+      "replaced": [
+        "assets/slimefun/textures/basic_machines/reinforced_furnace.png"
+      ]
+    },
+    {
+      "sf_id": "SMELTERY",
+      "bound": "slimefun:smeltery",
+      "prop": "basic_machine/smeltery.properties",
+      "source_png": "smeltery.png",
+      "replaced": [
+        "assets/slimefun/textures/basic_machines/smeltery.png"
+      ]
+    },
+    {
+      "sf_id": "ARMOR_AUTO_CRAFTER",
+      "bound": "slimefun:armor_auto_crafter",
+      "prop": "cargo/armor_auto_crafter.properties",
+      "source_png": "armor_auto_crafter.png",
+      "replaced": [
+        "assets/slimefun/textures/cargo/armor_auto_crafter.png"
+      ]
+    },
+    {
+      "sf_id": "CARGO_NODE",
+      "bound": "slimefun:cargo_node",
+      "prop": "cargo/connector.properties",
+      "source_png": "connector.png",
+      "replaced": [
+        "assets/slimefun/textures/cargo/cargo_node.png"
+      ]
+    },
+    {
+      "sf_id": "CRAFTING_MOTOR",
+      "bound": "slimefun:crafting_motor",
+      "prop": "cargo/crafting_motor.properties",
+      "source_png": "crafting_motor.png",
+      "replaced": [
+        "assets/slimefun/textures/cargo/crafting_motor.png"
+      ]
+    },
+    {
+      "sf_id": "ENHANCED_AUTO_CRAFTER",
+      "bound": "slimefun:enhanced_auto_crafter",
+      "prop": "cargo/enhanced_auto_crafter.properties",
+      "source_png": "enhanced_auto_crafter.png",
+      "replaced": [
+        "assets/slimefun/textures/cargo/enhanced_auto_crafter.png"
+      ]
+    },
+    {
+      "sf_id": "CARGO_NODE_INPUT",
+      "bound": "slimefun:cargo_node_input",
+      "prop": "cargo/input.properties",
+      "source_png": "input.png",
+      "replaced": [
+        "assets/slimefun/textures/cargo/cargo_node_input.png"
+      ]
+    },
+    {
+      "sf_id": "CARGO_MANAGER",
+      "bound": "slimefun:cargo_manager",
+      "prop": "cargo/manager.properties",
+      "source_png": "manager.png",
+      "replaced": [
+        "assets/slimefun/textures/cargo/cargo_manager.png"
+      ]
+    },
+    {
+      "sf_id": "CARGO_MOTOR",
+      "bound": "slimefun:cargo_motor",
+      "prop": "cargo/motor.properties",
+      "source_png": "motor.png",
+      "replaced": [
+        "assets/slimefun/textures/cargo/cargo_motor.png"
+      ]
+    },
+    {
+      "sf_id": "CARGO_NODE_OUTPUT",
+      "bound": "slimefun:cargo_node_output",
+      "prop": "cargo/output.properties",
+      "source_png": "output.png",
+      "replaced": [
+        "assets/slimefun/textures/cargo/cargo_node_output.png"
+      ]
+    },
+    {
+      "sf_id": "CARGO_NODE_OUTPUT_ADVANCED",
+      "bound": "slimefun:cargo_node_output_advanced",
+      "prop": "cargo/output2.properties",
+      "source_png": "output2.png",
+      "replaced": [
+        "assets/slimefun/textures/cargo/cargo_node_output_advanced.png"
+      ]
+    },
+    {
+      "sf_id": "REACTOR_ACCESS_PORT",
+      "bound": "slimefun:reactor_access_port",
+      "prop": "cargo/reactor_access_port.properties",
+      "source_png": "reactor_access_port.png",
+      "replaced": [
+        "assets/slimefun/textures/cargo/reactor_access_port.png"
+      ]
+    },
+    {
+      "sf_id": "TRASH_CAN_BLOCK",
+      "bound": "slimefun:trash_can_block",
+      "prop": "cargo/trash.properties",
+      "source_png": "trash.png",
+      "replaced": [
+        "assets/slimefun/textures/cargo/trash_can_block.png"
+      ]
+    },
+    {
+      "sf_id": "VANILLA_AUTO_CRAFTER",
+      "bound": "slimefun:vanilla_auto_crafter",
+      "prop": "cargo/vanilla_auto_crafter.properties",
+      "source_png": "vanilla_auto_crafter.png",
+      "replaced": [
+        "assets/slimefun/textures/cargo/vanilla_auto_crafter.png"
+      ]
+    },
+    {
+      "sf_id": "BLADE_OF_VAMPIRES",
+      "bound": "slimefun:blade_of_vampires",
+      "prop": "combat_items/blade_of_vampires.properties",
+      "source_png": "blade_of_vampires.png",
+      "replaced": [
+        "assets/slimefun/textures/item/blade_of_vampires.png"
+      ]
+    },
+    {
+      "sf_id": "SEISMIC_AXE",
+      "bound": "slimefun:seismic_axe",
+      "prop": "combat_items/seismic_axe.properties",
+      "source_png": "seismic_axe.png",
+      "replaced": [
+        "assets/slimefun/textures/weapons/seismic_axe.png"
+      ]
+    },
+    {
+      "sf_id": "SWORD_OF_BEHEADING",
+      "bound": "slimefun:sword_of_beheading",
+      "prop": "combat_items/sword_of_beheading.properties",
+      "source_png": "sword_of_beheading.png",
+      "replaced": [
+        "assets/slimefun/textures/item/sword_of_beheading.png"
+      ]
+    },
+    {
+      "sf_id": "BIG_CAPACITOR",
+      "bound": "slimefun:big_capacitor",
+      "prop": "electric/big_energy_capacitor.properties",
+      "source_png": "big_energy_capacitor.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/big_capacitor.png"
+      ]
+    },
+    {
+      "sf_id": "CARBONADO_EDGED_CAPACITOR",
+      "bound": "slimefun:carbonado_edged_capacitor",
+      "prop": "electric/carbonado_edged_energy_capacitor.properties",
+      "source_png": "carbonado_edged_energy_capacitor.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/carbonado_edged_capacitor.png"
+      ]
+    },
+    {
+      "sf_id": "ENERGIZED_CAPACITOR",
+      "bound": "slimefun:energized_capacitor",
+      "prop": "electric/energized_energy_capacitor.properties",
+      "source_png": "energized_energy_capacitor.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/energized_capacitor.png"
+      ]
+    },
+    {
+      "sf_id": "ENERGY_CONNECTOR",
+      "bound": "slimefun:energy_connector",
+      "prop": "electric/energy_connector.properties",
+      "source_png": "energy_connector.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/energy_connector.png"
+      ]
+    },
+    {
+      "sf_id": "ENERGY_REGULATOR",
+      "bound": "slimefun:energy_regulator",
+      "prop": "electric/energy_regulator.properties",
+      "source_png": "energy_regulator.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/energy_regulator.png"
+      ]
+    },
+    {
+      "sf_id": "COAL_GENERATOR",
+      "bound": "slimefun:coal_generator",
+      "prop": "electric/generator/coal_generator.properties",
+      "source_png": "coal_generator.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/coal_generator.png"
+      ]
+    },
+    {
+      "sf_id": "COAL_GENERATOR_2",
+      "bound": "slimefun:coal_generator_2",
+      "prop": "electric/generator/coal_generator2.properties",
+      "source_png": "coal_generator2.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/coal_generator_2.png"
+      ]
+    },
+    {
+      "sf_id": "COMBUSTION_REACTOR",
+      "bound": "slimefun:combustion_reactor",
+      "prop": "electric/generator/combustion_reactor.properties",
+      "source_png": "combustion_reactor.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/combustion_reactor.png"
+      ]
+    },
+    {
+      "sf_id": "LAVA_GENERATOR",
+      "bound": "slimefun:lava_generator",
+      "prop": "electric/generator/lava_generator.properties",
+      "source_png": "lava_generator.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/lava_generator.png"
+      ]
+    },
+    {
+      "sf_id": "LAVA_GENERATOR_2",
+      "bound": "slimefun:lava_generator_2",
+      "prop": "electric/generator/lava_generator2.properties",
+      "source_png": "lava_generator2.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/lava_generator_2.png"
+      ]
+    },
+    {
+      "sf_id": "MAGNESIUM_GENERATOR",
+      "bound": "slimefun:magnesium_generator",
+      "prop": "electric/generator/magnesium_generator.properties",
+      "source_png": "magnesium_generator.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/magnesium_generator.png"
+      ]
+    },
+    {
+      "sf_id": "NETHERSTAR_REACTOR",
+      "bound": "slimefun:netherstar_reactor",
+      "prop": "electric/generator/nether_star_reactor.properties",
+      "source_png": "nether_star_reactor.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/netherstar_reactor.png"
+      ]
+    },
+    {
+      "sf_id": "NUCLEAR_REACTOR",
+      "bound": "slimefun:nuclear_reactor",
+      "prop": "electric/generator/nuclear_reactor.properties",
+      "source_png": "nuclear_reactor.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/nuclear_reactor.png"
+      ]
+    },
+    {
+      "sf_id": "LARGE_CAPACITOR",
+      "bound": "slimefun:large_capacitor",
+      "prop": "electric/large_energy_capacitor.properties",
+      "source_png": "large_energy_capacitor.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/large_capacitor.png"
+      ]
+    },
+    {
+      "sf_id": "AUTO_DISENCHANTER",
+      "bound": "slimefun:auto_disenchanter",
+      "prop": "electric/machine/auto_disenchanter.properties",
+      "source_png": "auto_disenchanter.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/auto_disenchanter.png"
+      ]
+    },
+    {
+      "sf_id": "AUTO_DISENCHANTER_2",
+      "bound": "slimefun:auto_disenchanter_2",
+      "prop": "electric/machine/auto_disenchanter_2.properties",
+      "source_png": "auto_disenchanter_2.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/auto_disenchanter_2.png"
+      ]
+    },
+    {
+      "sf_id": "AUTO_ENCHANTER",
+      "bound": "slimefun:auto_enchanter",
+      "prop": "electric/machine/auto_enchanter.properties",
+      "source_png": "auto_enchanter.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/auto_enchanter.png"
+      ]
+    },
+    {
+      "sf_id": "AUTO_ENCHANTER_2",
+      "bound": "slimefun:auto_enchanter_2",
+      "prop": "electric/machine/auto_enchanter_2.properties",
+      "source_png": "auto_enchanter_2.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/auto_enchanter_2.png"
+      ]
+    },
+    {
+      "sf_id": "CHARGING_BENCH",
+      "bound": "slimefun:charging_bench",
+      "prop": "electric/machine/charging_bench.properties",
+      "source_png": "charging_bench.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/charging_bench.png"
+      ]
+    },
+    {
+      "sf_id": "ELECTRIC_FURNACE",
+      "bound": "slimefun:electric_furnace",
+      "prop": "electric/machine/electric_furnace.properties",
+      "source_png": "electric_furnace.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/electric_furnace.png"
+      ]
+    },
+    {
+      "sf_id": "ELECTRIC_FURNACE_2",
+      "bound": "slimefun:electric_furnace_2",
+      "prop": "electric/machine/electric_furnace2.properties",
+      "source_png": "electric_furnace2.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/electric_furnace_2.png"
+      ]
+    },
+    {
+      "sf_id": "ELECTRIC_FURNACE_3",
+      "bound": "slimefun:electric_furnace_3",
+      "prop": "electric/machine/electric_furnace3.properties",
+      "source_png": "electric_furnace3.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/electric_furnace_3.png"
+      ]
+    },
+    {
+      "sf_id": "ELECTRIC_GOLD_PAN",
+      "bound": "slimefun:electric_gold_pan",
+      "prop": "electric/machine/electric_gold_pan.properties",
+      "source_png": "electric_gold_pan.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/electric_gold_pan.png"
+      ]
+    },
+    {
+      "sf_id": "ELECTRIC_GOLD_PAN_2",
+      "bound": "slimefun:electric_gold_pan_2",
+      "prop": "electric/machine/electric_gold_pan2.properties",
+      "source_png": "electric_gold_pan2.png",
+      "replaced": [
+        "assets/slimefun/textures/machines/electric_gold_pan_2.png"
+      ]
+    },
+    {
+      "sf_id": "ELECTRIC_GOLD_PAN_3",
+      "bound": "slimefun:electric_gold_pan_3",
+      "prop": "electric/machine/electric_gold_pan3.properties",
+      "source_png": "electric_gold_pan3.png",
+      "replaced": [
+        "assets/slimefun/textures/machines/electric_gold_pan_3.png"
+      ]
+    },
+    {
+      "sf_id": "ELECTRIC_INGOT_PULVERIZER",
+      "bound": "slimefun:electric_ingot_pulverizer",
+      "prop": "electric/machine/electric_ingot_pulverizer.properties",
+      "source_png": "electric_ingot_pulverizer.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/electric_ingot_pulverizer.png"
+      ]
+    },
+    {
+      "sf_id": "ELECTRIC_ORE_GRINDER",
+      "bound": "slimefun:electric_ore_grinder",
+      "prop": "electric/machine/electric_ore_grinder.properties",
+      "source_png": "electric_ore_grinder.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/electric_ore_grinder.png"
+      ]
+    },
+    {
+      "sf_id": "ELECTRIC_ORE_GRINDER_2",
+      "bound": "slimefun:electric_ore_grinder_2",
+      "prop": "electric/machine/electric_ore_grinder2.properties",
+      "source_png": "electric_ore_grinder2.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/electric_ore_grinder_2.png"
+      ]
+    },
+    {
+      "sf_id": "ELECTRIC_ORE_GRINDER_3",
+      "bound": "slimefun:electric_ore_grinder_3",
+      "prop": "electric/machine/electric_ore_grinder3.properties",
+      "source_png": "electric_ore_grinder3.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/electric_ore_grinder_3.png"
+      ]
+    },
+    {
+      "sf_id": "ELECTRIC_PRESS",
+      "bound": "slimefun:electric_press",
+      "prop": "electric/machine/electric_press.properties",
+      "source_png": "electric_press.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/electric_press.png"
+      ]
+    },
+    {
+      "sf_id": "ELECTRIC_PRESS_2",
+      "bound": "slimefun:electric_press_2",
+      "prop": "electric/machine/electric_press2.properties",
+      "source_png": "electric_press2.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/electric_press_2.png"
+      ]
+    },
+    {
+      "sf_id": "ELECTRIC_SMELTERY",
+      "bound": "slimefun:electric_smeltery",
+      "prop": "electric/machine/electric_smeltery.properties",
+      "source_png": "electric_smeltery.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/electric_smeltery.png"
+      ]
+    },
+    {
+      "sf_id": "ELECTRIC_SMELTERY_2",
+      "bound": "slimefun:electric_smeltery_2",
+      "prop": "electric/machine/electric_smeltery2.properties",
+      "source_png": "electric_smeltery2.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/electric_smeltery_2.png"
+      ]
+    },
+    {
+      "sf_id": "ELECTRIFIED_CRUCIBLE",
+      "bound": "slimefun:electrified_crucible",
+      "prop": "electric/machine/electrified_crucible.properties",
+      "source_png": "electrified_crucible.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/electrified_crucible.png"
+      ]
+    },
+    {
+      "sf_id": "ELECTRIFIED_CRUCIBLE_2",
+      "bound": "slimefun:electrified_crucible_2",
+      "prop": "electric/machine/electrified_crucible2.properties",
+      "source_png": "electrified_crucible2.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/electrified_crucible_2.png"
+      ]
+    },
+    {
+      "sf_id": "ELECTRIFIED_CRUCIBLE_3",
+      "bound": "slimefun:electrified_crucible_3",
+      "prop": "electric/machine/electrified_crucible3.properties",
+      "source_png": "electrified_crucible3.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/electrified_crucible_3.png"
+      ]
+    },
+    {
+      "sf_id": "XP_COLLECTOR",
+      "bound": "slimefun:xp_collector",
+      "prop": "electric/machine/exp_collector.properties",
+      "source_png": "exp_collector.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/xp_collector.png"
+      ]
+    },
+    {
+      "sf_id": "FOOD_FABRICATOR",
+      "bound": "slimefun:food_fabricator",
+      "prop": "electric/machine/food_fabricator.properties",
+      "source_png": "food_fabricator.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/food_fabricator.png"
+      ]
+    },
+    {
+      "sf_id": "FOOD_FABRICATOR_2",
+      "bound": "slimefun:food_fabricator_2",
+      "prop": "electric/machine/food_fabricator2.properties",
+      "source_png": "food_fabricator2.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/food_fabricator_2.png"
+      ]
+    },
+    {
+      "sf_id": "HEATED_PRESSURE_CHAMBER",
+      "bound": "slimefun:heated_pressure_chamber",
+      "prop": "electric/machine/heated_pressure_chamber.properties",
+      "source_png": "heated_pressure_chamber.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/heated_pressure_chamber.png"
+      ]
+    },
+    {
+      "sf_id": "HEATED_PRESSURE_CHAMBER_2",
+      "bound": "slimefun:heated_pressure_chamber_2",
+      "prop": "electric/machine/heated_pressure_chamber2.properties",
+      "source_png": "heated_pressure_chamber2.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/heated_pressure_chamber_2.png"
+      ]
+    },
+    {
+      "sf_id": "REFINERY",
+      "bound": "slimefun:refinery",
+      "prop": "electric/machine/refinery.properties",
+      "source_png": "refinery.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/refinery.png"
+      ]
+    },
+    {
+      "sf_id": "TREE_GROWTH_ACCELERATOR",
+      "bound": "slimefun:tree_growth_accelerator",
+      "prop": "electric/machine/tree_growth_accelerator.properties",
+      "source_png": "tree_growth_accelerator.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/tree_growth_accelerator.png"
+      ]
+    },
+    {
+      "sf_id": "WITHER_ASSEMBLER",
+      "bound": "slimefun:wither_assembler",
+      "prop": "electric/machine/wither_assembler.properties",
+      "source_png": "wither_assembler.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/wither_assembler.png"
+      ]
+    },
+    {
+      "sf_id": "MEDIUM_CAPACITOR",
+      "bound": "slimefun:medium_capacitor",
+      "prop": "electric/medium_energy_capacitor.properties",
+      "source_png": "medium_energy_capacitor.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/medium_capacitor.png"
+      ]
+    },
+    {
+      "sf_id": "SMALL_CAPACITOR",
+      "bound": "slimefun:small_capacitor",
+      "prop": "electric/small_energy_capacitor.properties",
+      "source_png": "small_energy_capacitor.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/small_capacitor.png"
+      ]
+    },
+    {
+      "sf_id": "SOLAR_GENERATOR",
+      "bound": "slimefun:solar_generator",
+      "prop": "electric/solar_panel/solar_generator.properties",
+      "source_png": "solar_panel.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/solar_generator.png"
+      ]
+    },
+    {
+      "sf_id": "SOLAR_GENERATOR_2",
+      "bound": "slimefun:solar_generator_2",
+      "prop": "electric/solar_panel/solar_generator2.properties",
+      "source_png": "solar_panel.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/solar_generator_2.png"
+      ]
+    },
+    {
+      "sf_id": "SOLAR_GENERATOR_3",
+      "bound": "slimefun:solar_generator_3",
+      "prop": "electric/solar_panel/solar_generator3.properties",
+      "source_png": "solar_panel.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/solar_generator_3.png"
+      ]
+    },
+    {
+      "sf_id": "SOLAR_GENERATOR_4",
+      "bound": "slimefun:solar_generator_4",
+      "prop": "electric/solar_panel/solar_generator4.properties",
+      "source_png": "solar_panel.png",
+      "replaced": [
+        "assets/slimefun/textures/energy/solar_generator_4.png"
+      ]
+    },
+    {
+      "sf_id": "FORTUNE_COOKIE",
+      "bound": "slimefun:fortune_cookie",
+      "prop": "food/fortune_cookie.properties",
+      "source_png": "fortune_cookie.png",
+      "replaced": [
+        "assets/slimefun/textures/item/fortune_cookie.png"
+      ]
+    },
+    {
+      "sf_id": "MAGIC_SUGAR",
+      "bound": "slimefun:magic_sugar",
+      "prop": "food/magic_sugar.properties",
+      "source_png": "magic_sugar.png",
+      "replaced": [
+        "assets/slimefun/textures/item/magic_sugar.png"
+      ]
+    },
+    {
+      "sf_id": "ELEVATOR_PLATE",
+      "bound": "slimefun:elevator_plate",
+      "prop": "gps/elevator_plate.properties",
+      "source_png": "elevator_plate.png",
+      "replaced": [
+        "assets/slimefun/textures/gps/elevator_plate.png"
+      ]
+    },
+    {
+      "sf_id": "GEO_MINER",
+      "bound": "slimefun:geo_miner",
+      "prop": "gps/geo_miner.properties",
+      "source_png": "geo_miner.png",
+      "replaced": [
+        "assets/slimefun/textures/gps/geo_miner.png"
+      ]
+    },
+    {
+      "sf_id": "GPS_ACTIVATION_DEVICE_PERSONAL",
+      "bound": "slimefun:gps_activation_device_personal",
+      "prop": "gps/gps_activation_device_personal.properties",
+      "source_png": "gps_activation_device_personal.png",
+      "replaced": [
+        "assets/slimefun/textures/gps/gps_activation_device_personal.png"
+      ]
+    },
+    {
+      "sf_id": "GPS_ACTIVATION_DEVICE_SHARED",
+      "bound": "slimefun:gps_activation_device_shared",
+      "prop": "gps/gps_activation_device_shared.properties",
+      "source_png": "gps_activation_device_shared.png",
+      "replaced": [
+        "assets/slimefun/textures/gps/gps_activation_device_shared.png"
+      ]
+    },
+    {
+      "sf_id": "GPS_CONTROL_PANEL",
+      "bound": "slimefun:gps_control_panel",
+      "prop": "gps/gps_control_panel.properties",
+      "source_png": "gps_control_panel.png",
+      "replaced": [
+        "assets/slimefun/textures/gps/gps_control_panel.png"
+      ]
+    },
+    {
+      "sf_id": "GPS_EMERGENCY_TRANSMITTER",
+      "bound": "slimefun:gps_emergency_transmitter",
+      "prop": "gps/gps_emergency_transmitter.properties",
+      "source_png": "gps_emergency_transmitter.png",
+      "replaced": [
+        "assets/slimefun/textures/gps/gps_emergency_transmitter.png"
+      ]
+    },
+    {
+      "sf_id": "GPS_GEO_SCANNER",
+      "bound": "slimefun:gps_geo_scanner",
+      "prop": "gps/gps_geo_scanner.properties",
+      "source_png": "gps_geo_scanner.png",
+      "replaced": [
+        "assets/slimefun/textures/gps/gps_geo_scanner.png"
+      ]
+    },
+    {
+      "sf_id": "GPS_TRANSMITTER",
+      "bound": "slimefun:gps_transmitter",
+      "prop": "gps/gps_transmitter.properties",
+      "source_png": "gps_transmitter.png",
+      "replaced": [
+        "assets/slimefun/textures/gps/gps_transmitter.png"
+      ]
+    },
+    {
+      "sf_id": "GPS_TRANSMITTER_2",
+      "bound": "slimefun:gps_transmitter_2",
+      "prop": "gps/gps_transmitter_advanced.properties",
+      "source_png": "gps_transmitter_advanced.png",
+      "replaced": [
+        "assets/slimefun/textures/gps/gps_transmitter_2.png"
+      ]
+    },
+    {
+      "sf_id": "GPS_TRANSMITTER_3",
+      "bound": "slimefun:gps_transmitter_3",
+      "prop": "gps/gps_transmitter_carbonado.properties",
+      "source_png": "gps_transmitter_carbonado.png",
+      "replaced": [
+        "assets/slimefun/textures/gps/gps_transmitter_3.png"
+      ]
+    },
+    {
+      "sf_id": "GPS_TRANSMITTER_4",
+      "bound": "slimefun:gps_transmitter_4",
+      "prop": "gps/gps_transmitter_energized.properties",
+      "source_png": "gps_transmitter_energized.png",
+      "replaced": [
+        "assets/slimefun/textures/gps/gps_transmitter_4.png"
+      ]
+    },
+    {
+      "sf_id": "GPS_MARKER_TOOL",
+      "bound": "slimefun:gps_marker_tool",
+      "prop": "gps/non_block/gps_marker.properties",
+      "source_png": "gps_marker.png",
+      "replaced": [
+        "assets/slimefun/textures/gps/gps_marker_tool.png"
+      ]
+    },
+    {
+      "sf_id": "PORTABLE_GEO_SCANNER",
+      "bound": "slimefun:portable_geo_scanner",
+      "prop": "gps/non_block/portable_geo_scanner.properties",
+      "source_png": "portable_geo_scanner.png",
+      "replaced": [
+        "assets/slimefun/textures/item/portable_geo_scanner.png"
+      ]
+    },
+    {
+      "sf_id": "OIL_PUMP",
+      "bound": "slimefun:oil_pump",
+      "prop": "gps/oil_pump.properties",
+      "source_png": "oil_pump.png",
+      "replaced": [
+        "assets/slimefun/textures/gps/oil_pump.png"
+      ]
+    },
+    {
+      "sf_id": "ANCIENT_ALTAR",
+      "bound": "slimefun:ancient_altar",
+      "prop": "magic_gadget/blocks/ancient_altar.properties",
+      "source_png": "ancient_altar.png",
+      "replaced": [
+        "assets/slimefun/textures/magical_gadgets/ancient_altar.png"
+      ]
+    },
+    {
+      "sf_id": "ENDER_BACKPACK",
+      "bound": "slimefun:ender_backpack",
+      "prop": "magic_gadget/blocks/backpack_ender.properties",
+      "source_png": "backpack_ender.png",
+      "replaced": [
+        "assets/slimefun/textures/items/ender_backpack.png"
+      ]
+    },
+    {
+      "sf_id": "BOUND_BACKPACK",
+      "bound": "slimefun:bound_backpack",
+      "prop": "magic_gadget/blocks/backpack_soulbound.properties",
+      "source_png": "backpack_soulbound.png",
+      "replaced": [
+        "assets/slimefun/textures/items/bound_backpack.png"
+      ]
+    },
+    {
+      "sf_id": "INFUSED_HOPPER",
+      "bound": "slimefun:infused_hopper",
+      "prop": "magic_gadget/blocks/infused_hopper.properties",
+      "source_png": "infused_hopper.png",
+      "replaced": [
+        "assets/slimefun/textures/magical_gadgets/infused_hopper.png"
+      ]
+    },
+    {
+      "sf_id": "INFUSED_MAGNET",
+      "bound": "slimefun:infused_magnet",
+      "prop": "magic_gadget/blocks/infused_magnet.properties",
+      "source_png": "infused_magnet.png",
+      "replaced": [
+        "assets/slimefun/textures/item/infused_magnet.png"
+      ]
+    },
+    {
+      "sf_id": "STAFF_ELEMENTAL",
+      "bound": "slimefun:staff_elemental",
+      "prop": "magic_gadget/elemental_staff.properties",
+      "source_png": "elemental_staff.png",
+      "replaced": [
+        "assets/slimefun/textures/magical_gadgets/staff_elemental.png"
+      ]
+    },
+    {
+      "sf_id": "ELYTRA_SCALE",
+      "bound": "slimefun:elytra_scale",
+      "prop": "magic_gadget/elytra_scale.properties",
+      "source_png": "elytra_scale.png",
+      "replaced": [
+        "assets/slimefun/textures/item/elytra_scale.png"
+      ]
+    },
+    {
+      "sf_id": "STAFF_ELEMENTAL_FIRE",
+      "bound": "slimefun:staff_elemental_fire",
+      "prop": "magic_gadget/fire_staff.properties",
+      "source_png": "fire_staff.png",
+      "replaced": [
+        "assets/slimefun/textures/magical_gadgets/staff_elemental_fire.png"
+      ]
+    },
+    {
+      "sf_id": "INFERNAL_BONEMEAL",
+      "bound": "slimefun:infernal_bonemeal",
+      "prop": "magic_gadget/infernal_bonemeal.properties",
+      "source_png": "infernal_bonemeal.png",
+      "replaced": [
+        "assets/slimefun/textures/item/infernal_bonemeal.png"
+      ]
+    },
+    {
+      "sf_id": "FLASK_OF_KNOWLEDGE",
+      "bound": "slimefun:flask_of_knowledge",
+      "prop": "magic_gadget/knowledge_flask.properties",
+      "source_png": "knowledge_flask.png",
+      "replaced": [
+        "assets/slimefun/textures/magical_gadgets/flask_of_knowledge.png"
+      ]
+    },
+    {
+      "sf_id": "TOME_OF_KNOWLEDGE_SHARING",
+      "bound": "slimefun:tome_of_knowledge_sharing",
+      "prop": "magic_gadget/knowledge_tome.properties",
+      "source_png": "knowledge_tome.png",
+      "replaced": [
+        "assets/slimefun/textures/magical_gadgets/tome_of_knowledge_sharing.png"
+      ]
+    },
+    {
+      "sf_id": "MAGIC_EYE_OF_ENDER",
+      "bound": "slimefun:magic_eye_of_ender",
+      "prop": "magic_gadget/magic_ender_eye.properties",
+      "source_png": "magic_ender_eye.png",
+      "replaced": [
+        "assets/slimefun/textures/magical_gadgets/magic_eye_of_ender.png"
+      ]
+    },
+    {
+      "sf_id": "MAGICAL_ZOMBIE_PILLS",
+      "bound": "slimefun:magical_zombie_pills",
+      "prop": "magic_gadget/magical_zombie_pills.properties",
+      "source_png": "magical_zombie_pills.png",
+      "replaced": [
+        "assets/slimefun/textures/magical_gadgets/magical_zombie_pills.png"
+      ]
+    },
+    {
+      "sf_id": "SOULBOUND_ELYTRA",
+      "bound": "slimefun:soulbound_elytra",
+      "prop": "magic_gadget/soulbound_elytra.properties",
+      "source_png": "soulbound_elytra.png",
+      "replaced": [
+        "assets/slimefun/textures/item/soulbound_elytra.png"
+      ]
+    },
+    {
+      "sf_id": "STAFF_ELEMENTAL_STORM",
+      "bound": "slimefun:staff_elemental_storm",
+      "prop": "magic_gadget/storm_staff.properties",
+      "source_png": "storm_staff.png",
+      "replaced": [
+        "assets/slimefun/textures/magical_gadgets/staff_elemental_storm.png"
+      ]
+    },
+    {
+      "sf_id": "STAFF_ELEMENTAL_WATER",
+      "bound": "slimefun:staff_elemental_water",
+      "prop": "magic_gadget/water_staff.properties",
+      "source_png": "water_staff.png",
+      "replaced": [
+        "assets/slimefun/textures/magical_gadgets/staff_elemental_water.png"
+      ]
+    },
+    {
+      "sf_id": "STAFF_ELEMENTAL_WIND",
+      "bound": "slimefun:staff_elemental_wind",
+      "prop": "magic_gadget/wind_staff.properties",
+      "source_png": "wind_staff.png",
+      "replaced": [
+        "assets/slimefun/textures/magical_gadgets/staff_elemental_wind.png"
+      ]
+    },
+    {
+      "sf_id": "ENDER_LUMP_1",
+      "bound": "slimefun:ender_lump_1",
+      "prop": "magic_item/ender_lump.properties",
+      "source_png": "ender_lump.png",
+      "replaced": [
+        "assets/slimefun/textures/magical_items/ender_lump_1.png"
+      ]
+    },
+    {
+      "sf_id": "ENDER_LUMP_2",
+      "bound": "slimefun:ender_lump_2",
+      "prop": "magic_item/ender_lump2.properties",
+      "source_png": "ender_lump2.png",
+      "replaced": [
+        "assets/slimefun/textures/magical_items/ender_lump_2.png"
+      ]
+    },
+    {
+      "sf_id": "ENDER_LUMP_3",
+      "bound": "slimefun:ender_lump_3",
+      "prop": "magic_item/ender_lump3.properties",
+      "source_png": "ender_lump3.png",
+      "replaced": [
+        "assets/slimefun/textures/magical_items/ender_lump_3.png"
+      ]
+    },
+    {
+      "sf_id": "ESSENCE_OF_AFTERLIFE",
+      "bound": "slimefun:essence_of_afterlife",
+      "prop": "magic_item/essence_of_afterlife.properties",
+      "source_png": "essence_of_afterlife.png",
+      "replaced": [
+        "assets/slimefun/textures/item/essence_of_afterlife.png"
+      ]
+    },
+    {
+      "sf_id": "MAGICAL_BOOK_COVER",
+      "bound": "slimefun:magical_book_cover",
+      "prop": "magic_item/magical_book_cover.properties",
+      "source_png": "magical_book_cover.png",
+      "replaced": [
+        "assets/slimefun/textures/item/magical_book_cover.png"
+      ]
+    },
+    {
+      "sf_id": "MAGICAL_GLASS",
+      "bound": "slimefun:magical_glass",
+      "prop": "magic_item/magical_glass.properties",
+      "source_png": "magical_glass.png",
+      "replaced": [
+        "assets/slimefun/textures/item/magical_glass.png"
+      ]
+    },
+    {
+      "sf_id": "MAGIC_LUMP_1",
+      "bound": "slimefun:magic_lump_1",
+      "prop": "magic_item/magical_lump.properties",
+      "source_png": "magical_lump.png",
+      "replaced": [
+        "assets/slimefun/textures/magical_items/magic_lump_1.png"
+      ]
+    },
+    {
+      "sf_id": "MAGIC_LUMP_2",
+      "bound": "slimefun:magic_lump_2",
+      "prop": "magic_item/magical_lump2.properties",
+      "source_png": "magical_lump2.png",
+      "replaced": [
+        "assets/slimefun/textures/magical_items/magic_lump_2.png"
+      ]
+    },
+    {
+      "sf_id": "MAGIC_LUMP_3",
+      "bound": "slimefun:magic_lump_3",
+      "prop": "magic_item/magical_lump3.properties",
+      "source_png": "magical_lump3.png",
+      "replaced": [
+        "assets/slimefun/textures/magical_items/magic_lump_3.png"
+      ]
+    },
+    {
+      "sf_id": "ANCIENT_RUNE_AIR",
+      "bound": "slimefun:ancient_rune_air",
+      "prop": "magic_item/rune_air.properties",
+      "source_png": "rune_air.png",
+      "replaced": [
+        "assets/slimefun/textures/magical_items/ancient_rune_air.png"
+      ]
+    },
+    {
+      "sf_id": "BLANK_RUNE",
+      "bound": "slimefun:blank_rune",
+      "prop": "magic_item/rune_blank.properties",
+      "source_png": "rune_blank.png",
+      "replaced": [
+        "assets/slimefun/textures/magical_items/blank_rune.png"
+      ]
+    },
+    {
+      "sf_id": "ANCIENT_RUNE_EARTH",
+      "bound": "slimefun:ancient_rune_earth",
+      "prop": "magic_item/rune_earth.properties",
+      "source_png": "rune_earth.png",
+      "replaced": [
+        "assets/slimefun/textures/magical_items/ancient_rune_earth.png"
+      ]
+    },
+    {
+      "sf_id": "ANCIENT_RUNE_ENDER",
+      "bound": "slimefun:ancient_rune_ender",
+      "prop": "magic_item/rune_ender.properties",
+      "source_png": "rune_ender.png",
+      "replaced": [
+        "assets/slimefun/textures/magical_items/ancient_rune_ender.png"
+      ]
+    },
+    {
+      "sf_id": "ANCIENT_RUNE_FIRE",
+      "bound": "slimefun:ancient_rune_fire",
+      "prop": "magic_item/rune_fire.properties",
+      "source_png": "rune_fire.png",
+      "replaced": [
+        "assets/slimefun/textures/magical_items/ancient_rune_fire.png"
+      ]
+    },
+    {
+      "sf_id": "ANCIENT_RUNE_LIGHTNING",
+      "bound": "slimefun:ancient_rune_lightning",
+      "prop": "magic_item/rune_lightning.properties",
+      "source_png": "rune_lightning.png",
+      "replaced": [
+        "assets/slimefun/textures/magical_items/ancient_rune_lightning.png"
+      ]
+    },
+    {
+      "sf_id": "ANCIENT_RUNE_WATER",
+      "bound": "slimefun:ancient_rune_water",
+      "prop": "magic_item/rune_water.properties",
+      "source_png": "rune_water.png",
+      "replaced": [
+        "assets/slimefun/textures/magical_items/ancient_rune_water.png"
+      ]
+    },
+    {
+      "sf_id": "DUCT_TAPE",
+      "bound": "slimefun:duct_tape",
+      "prop": "misc/block/duct_tape.properties",
+      "source_png": "duct_tape.png",
+      "replaced": [
+        "assets/slimefun/textures/miscellaneous/duct_tape.png"
+      ]
+    },
+    {
+      "sf_id": "SMALL_URANIUM",
+      "bound": "slimefun:small_uranium",
+      "prop": "misc/block/small_chunk_of_uranium.properties",
+      "source_png": "small_chunk_of_uranium.png",
+      "replaced": [
+        "assets/slimefun/textures/item/small_uranium.png"
+      ]
+    },
+    {
+      "sf_id": "STONE_CHUNK",
+      "bound": "slimefun:stone_chunk",
+      "prop": "misc/block/stone_chunk.properties",
+      "source_png": "stone_chunk.png",
+      "replaced": [
+        "assets/slimefun/textures/item/stone_chunk.png"
+      ]
+    },
+    {
+      "sf_id": "CAN",
+      "bound": "slimefun:can",
+      "prop": "misc/block/tin_can.properties",
+      "source_png": "tin_can.png",
+      "replaced": [
+        "assets/slimefun/textures/item/can.png"
+      ]
+    },
+    {
+      "sf_id": "TINY_URANIUM",
+      "bound": "slimefun:tiny_uranium",
+      "prop": "misc/block/tiny_pile_of_uranium.properties",
+      "source_png": "tiny_pile_of_uranium.png",
+      "replaced": [
+        "assets/slimefun/textures/item/tiny_uranium.png"
+      ]
+    },
+    {
+      "sf_id": "CHAIN",
+      "bound": "slimefun:chain",
+      "prop": "misc/chain.properties",
+      "source_png": "chain.png",
+      "replaced": [
+        "assets/slimefun/textures/item/chain.png"
+      ]
+    },
+    {
+      "sf_id": "CLOTH",
+      "bound": "slimefun:cloth",
+      "prop": "misc/cloth.properties",
+      "source_png": "cloth.png",
+      "replaced": [
+        "assets/slimefun/textures/item/cloth.png"
+      ]
+    },
+    {
+      "sf_id": "CRUSHED_ORE",
+      "bound": "slimefun:crushed_ore",
+      "prop": "misc/crushed_ore.properties",
+      "source_png": "crushed_ore.png",
+      "replaced": [
+        "assets/slimefun/textures/item/crushed_ore.png"
+      ]
+    },
+    {
+      "sf_id": "HOOK",
+      "bound": "slimefun:hook",
+      "prop": "misc/hook.properties",
+      "source_png": "hook.png",
+      "replaced": [
+        "assets/slimefun/textures/item/hook.png"
+      ]
+    },
+    {
+      "sf_id": "PULVERIZED_ORE",
+      "bound": "slimefun:pulverized_ore",
+      "prop": "misc/pulverized_ore.properties",
+      "source_png": "pulverized_ore.png",
+      "replaced": [
+        "assets/slimefun/textures/item/pulverized_ore.png"
+      ]
+    },
+    {
+      "sf_id": "PURE_ORE_CLUSTER",
+      "bound": "slimefun:pure_ore_cluster",
+      "prop": "misc/pure_ore_cluster.properties",
+      "source_png": "pure_ore_cluster.png",
+      "replaced": [
+        "assets/slimefun/textures/item/pure_ore_cluster.png"
+      ]
+    },
+    {
+      "sf_id": "REINFORCED_PLATE",
+      "bound": "slimefun:reinforced_plate",
+      "prop": "misc/reinforced_plate.properties",
+      "source_png": "reinforced_plate.png",
+      "replaced": [
+        "assets/slimefun/textures/item/reinforced_plate.png"
+      ]
+    },
+    {
+      "sf_id": "SALT",
+      "bound": "slimefun:salt",
+      "prop": "misc/salt.properties",
+      "source_png": "salt.png",
+      "replaced": [
+        "assets/slimefun/textures/item/salt.png"
+      ]
+    },
+    {
+      "sf_id": "SIFTED_ORE",
+      "bound": "slimefun:sifted_ore",
+      "prop": "misc/sifted_ore.properties",
+      "source_png": "sifted_ore.png",
+      "replaced": [
+        "assets/slimefun/textures/item/sifted_ore.png"
+      ]
+    },
+    {
+      "sf_id": "STEEL_PLATE",
+      "bound": "slimefun:steel_plate",
+      "prop": "misc/steel_plate.properties",
+      "source_png": "steel_plate.png",
+      "replaced": [
+        "assets/slimefun/textures/item/steel_plate.png"
+      ]
+    },
+    {
+      "sf_id": "PROGRAMMABLE_ANDROID_BUTCHER",
+      "bound": "slimefun:programmable_android_butcher",
+      "prop": "prorammable_androids/android1/butcher.properties",
+      "source_png": "butcher.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/programmable_android_butcher.png"
+      ]
+    },
+    {
+      "sf_id": "PROGRAMMABLE_ANDROID_FARMER",
+      "bound": "slimefun:programmable_android_farmer",
+      "prop": "prorammable_androids/android1/farmer.properties",
+      "source_png": "farmer.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/programmable_android_farmer.png"
+      ]
+    },
+    {
+      "sf_id": "PROGRAMMABLE_ANDROID_FISHERMAN",
+      "bound": "slimefun:programmable_android_fisherman",
+      "prop": "prorammable_androids/android1/fisherman.properties",
+      "source_png": "fisherman.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/programmable_android_fisherman.png"
+      ]
+    },
+    {
+      "sf_id": "PROGRAMMABLE_ANDROID_MINER",
+      "bound": "slimefun:programmable_android_miner",
+      "prop": "prorammable_androids/android1/miner.properties",
+      "source_png": "miner.png",
+      "replaced": [
+        "assets/slimefun/textures/androids/android/programmable_android_miner.png"
+      ]
+    },
+    {
+      "sf_id": "PROGRAMMABLE_ANDROID",
+      "bound": "slimefun:programmable_android",
+      "prop": "prorammable_androids/android1/normal.properties",
+      "source_png": "normal.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/programmable_android.png"
+      ]
+    },
+    {
+      "sf_id": "PROGRAMMABLE_ANDROID_WOODCUTTER",
+      "bound": "slimefun:programmable_android_woodcutter",
+      "prop": "prorammable_androids/android1/woodcutter.properties",
+      "source_png": "woodcutter.png",
+      "replaced": [
+        "assets/slimefun/textures/androids/android/programmable_android_woodcutter.png"
+      ]
+    },
+    {
+      "sf_id": "PROGRAMMABLE_ANDROID_2_BUTCHER",
+      "bound": "slimefun:programmable_android_2_butcher",
+      "prop": "prorammable_androids/android2/butcher.properties",
+      "source_png": "butcher.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/programmable_android_2_butcher.png"
+      ]
+    },
+    {
+      "sf_id": "PROGRAMMABLE_ANDROID_2_FARMER",
+      "bound": "slimefun:programmable_android_2_farmer",
+      "prop": "prorammable_androids/android2/farmer.properties",
+      "source_png": "farmer.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/programmable_android_2_farmer.png"
+      ]
+    },
+    {
+      "sf_id": "PROGRAMMABLE_ANDROID_2_FISHERMAN",
+      "bound": "slimefun:programmable_android_2_fisherman",
+      "prop": "prorammable_androids/android2/fisherman.properties",
+      "source_png": "fisherman.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/programmable_android_2_fisherman.png"
+      ]
+    },
+    {
+      "sf_id": "PROGRAMMABLE_ANDROID_2",
+      "bound": "slimefun:programmable_android_2",
+      "prop": "prorammable_androids/android2/normal.properties",
+      "source_png": "normal.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/programmable_android_2.png"
+      ]
+    },
+    {
+      "sf_id": "PROGRAMMABLE_ANDROID_3_BUTCHER",
+      "bound": "slimefun:programmable_android_3_butcher",
+      "prop": "prorammable_androids/android3/butcher.properties",
+      "source_png": "butcher.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/programmable_android_3_butcher.png"
+      ]
+    },
+    {
+      "sf_id": "PROGRAMMABLE_ANDROID_3_FISHERMAN",
+      "bound": "slimefun:programmable_android_3_fisherman",
+      "prop": "prorammable_androids/android3/fisherman.properties",
+      "source_png": "fisherman.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/programmable_android_3_fisherman.png"
+      ]
+    },
+    {
+      "sf_id": "PROGRAMMABLE_ANDROID_3",
+      "bound": "slimefun:programmable_android_3",
+      "prop": "prorammable_androids/android3/normal.properties",
+      "source_png": "normal.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/programmable_android_3.png"
+      ]
+    },
+    {
+      "sf_id": "ANDROID_INTERFACE_FUEL",
+      "bound": "slimefun:android_interface_fuel",
+      "prop": "prorammable_androids/interface_fuel.properties",
+      "source_png": "interface_fuel.png",
+      "replaced": [
+        "assets/slimefun/textures/androids/android_interface_fuel.png"
+      ]
+    },
+    {
+      "sf_id": "ANDROID_INTERFACE_ITEMS",
+      "bound": "slimefun:android_interface_items",
+      "prop": "prorammable_androids/interface_items.properties",
+      "source_png": "interface_items.png",
+      "replaced": [
+        "assets/slimefun/textures/androids/android_interface_items.png"
+      ]
+    },
+    {
+      "sf_id": "BRONZE_INGOT",
+      "bound": "slimefun:bronze_ingot",
+      "prop": "resource/brick/bronze_ingot.properties",
+      "source_png": "bronze_ingot.png",
+      "replaced": [
+        "assets/slimefun/textures/item/bronze_ingot.png"
+      ]
+    },
+    {
+      "sf_id": "COPPER_INGOT",
+      "bound": "slimefun:copper_ingot",
+      "prop": "resource/brick/copper_ingot.properties",
+      "source_png": "copper_ingot.png",
+      "replaced": [
+        "assets/slimefun/textures/item/copper_ingot.png"
+      ]
+    },
+    {
+      "sf_id": "REDSTONE_ALLOY",
+      "bound": "slimefun:redstone_alloy",
+      "prop": "resource/brick/redstone_alloy_ingot.properties",
+      "source_png": "redstone_alloy_ingot.png",
+      "replaced": [
+        "assets/slimefun/textures/resources/ingots/redstone_alloy.png"
+      ]
+    },
+    {
+      "sf_id": "ALUMINUM_DUST",
+      "bound": "slimefun:aluminum_dust",
+      "prop": "resource/dust/aluminum_dust.properties",
+      "source_png": "aluminum_dust.png",
+      "replaced": [
+        "assets/slimefun/textures/item/aluminum_dust.png"
+      ]
+    },
+    {
+      "sf_id": "COPPER_DUST",
+      "bound": "slimefun:copper_dust",
+      "prop": "resource/dust/copper_dust.properties",
+      "source_png": "copper_dust.png",
+      "replaced": [
+        "assets/slimefun/textures/item/copper_dust.png"
+      ]
+    },
+    {
+      "sf_id": "GOLD_DUST",
+      "bound": "slimefun:gold_dust",
+      "prop": "resource/dust/gold_dust.properties",
+      "source_png": "gold_dust.png",
+      "replaced": [
+        "assets/slimefun/textures/item/gold_dust.png"
+      ]
+    },
+    {
+      "sf_id": "IRON_DUST",
+      "bound": "slimefun:iron_dust",
+      "prop": "resource/dust/iron_dust.properties",
+      "source_png": "iron_dust.png",
+      "replaced": [
+        "assets/slimefun/textures/item/iron_dust.png"
+      ]
+    },
+    {
+      "sf_id": "LEAD_DUST",
+      "bound": "slimefun:lead_dust",
+      "prop": "resource/dust/lead_dust.properties",
+      "source_png": "lead_dust.png",
+      "replaced": [
+        "assets/slimefun/textures/item/lead_dust.png"
+      ]
+    },
+    {
+      "sf_id": "MAGNESIUM_DUST",
+      "bound": "slimefun:magnesium_dust",
+      "prop": "resource/dust/magnesium_dust.properties",
+      "source_png": "magnesium_dust.png",
+      "replaced": [
+        "assets/slimefun/textures/item/magnesium_dust.png"
+      ]
+    },
+    {
+      "sf_id": "SILVER_DUST",
+      "bound": "slimefun:silver_dust",
+      "prop": "resource/dust/silver_dust.properties",
+      "source_png": "silver_dust.png",
+      "replaced": [
+        "assets/slimefun/textures/item/silver_dust.png"
+      ]
+    },
+    {
+      "sf_id": "TIN_DUST",
+      "bound": "slimefun:tin_dust",
+      "prop": "resource/dust/tin_dust.properties",
+      "source_png": "tin_dust.png",
+      "replaced": [
+        "assets/slimefun/textures/item/tin_dust.png"
+      ]
+    },
+    {
+      "sf_id": "ZINC_DUST",
+      "bound": "slimefun:zinc_dust",
+      "prop": "resource/dust/zinc_dust.properties",
+      "source_png": "zinc_dust.png",
+      "replaced": [
+        "assets/slimefun/textures/item/zinc_dust.png"
+      ]
+    },
+    {
+      "sf_id": "ALUMINUM_BRASS_INGOT",
+      "bound": "slimefun:aluminum_brass_ingot",
+      "prop": "resource/gold_ingot/aluminum_brass_ingot.properties",
+      "source_png": "aluminum_brass_ingot.png",
+      "replaced": [
+        "assets/slimefun/textures/item/aluminum_brass_ingot.png"
+      ]
+    },
+    {
+      "sf_id": "ALUMINUM_BRONZE_INGOT",
+      "bound": "slimefun:aluminum_bronze_ingot",
+      "prop": "resource/gold_ingot/aluminum_bronze_ingot.properties",
+      "source_png": "aluminum_bronze_ingot.png",
+      "replaced": [
+        "assets/slimefun/textures/resources/ingots/aluminum_bronze_ingot.png"
+      ]
+    },
+    {
+      "sf_id": "BLISTERING_INGOT_3",
+      "bound": "slimefun:blistering_ingot_3",
+      "prop": "resource/gold_ingot/blistering_ingot_100.properties",
+      "source_png": "blistering_ingot_100.png",
+      "replaced": [
+        "assets/slimefun/textures/resources/radioactive_materials/blistering_ingot_3.png"
+      ]
+    },
+    {
+      "sf_id": "BLISTERING_INGOT",
+      "bound": "slimefun:blistering_ingot",
+      "prop": "resource/gold_ingot/blistering_ingot_33.properties",
+      "source_png": "blistering_ingot_33.png",
+      "replaced": [
+        "assets/slimefun/textures/resources/radioactive_materials/blistering_ingot.png"
+      ]
+    },
+    {
+      "sf_id": "BLISTERING_INGOT_2",
+      "bound": "slimefun:blistering_ingot_2",
+      "prop": "resource/gold_ingot/blistering_ingot_66.properties",
+      "source_png": "blistering_ingot_66.png",
+      "replaced": [
+        "assets/slimefun/textures/resources/radioactive_materials/blistering_ingot_2.png"
+      ]
+    },
+    {
+      "sf_id": "BRASS_INGOT",
+      "bound": "slimefun:brass_ingot",
+      "prop": "resource/gold_ingot/brass_ingot.properties",
+      "source_png": "brass_ingot.png",
+      "replaced": [
+        "assets/slimefun/textures/item/brass_ingot.png"
+      ]
+    },
+    {
+      "sf_id": "CORINTHIAN_BRONZE_INGOT",
+      "bound": "slimefun:corinthian_bronze_ingot",
+      "prop": "resource/gold_ingot/corinthian_bronze_ingot.properties",
+      "source_png": "corinthian_bronze_ingot.png",
+      "replaced": [
+        "assets/slimefun/textures/resources/ingots/corinthian_bronze_ingot.png"
+      ]
+    },
+    {
+      "sf_id": "GILDED_IRON",
+      "bound": "slimefun:gilded_iron",
+      "prop": "resource/gold_ingot/gilded_iron.properties",
+      "source_png": "gilded_iron.png",
+      "replaced": [
+        "assets/slimefun/textures/resources/ingots/gilded_iron.png"
+      ]
+    },
+    {
+      "sf_id": "GOLD_10K",
+      "bound": "slimefun:gold_10k",
+      "prop": "resource/gold_ingot/gold_ingot_10.properties",
+      "source_png": "gold_ingot_10.png",
+      "replaced": [
+        "assets/slimefun/textures/resources/gold_ingots/gold_10k.png"
+      ]
+    },
+    {
+      "sf_id": "GOLD_12K",
+      "bound": "slimefun:gold_12k",
+      "prop": "resource/gold_ingot/gold_ingot_12.properties",
+      "source_png": "gold_ingot_12.png",
+      "replaced": [
+        "assets/slimefun/textures/resources/gold_ingots/gold_12k.png"
+      ]
+    },
+    {
+      "sf_id": "GOLD_14K",
+      "bound": "slimefun:gold_14k",
+      "prop": "resource/gold_ingot/gold_ingot_14.properties",
+      "source_png": "gold_ingot_14.png",
+      "replaced": [
+        "assets/slimefun/textures/resources/gold_ingots/gold_14k.png"
+      ]
+    },
+    {
+      "sf_id": "GOLD_16K",
+      "bound": "slimefun:gold_16k",
+      "prop": "resource/gold_ingot/gold_ingot_16.properties",
+      "source_png": "gold_ingot_16.png",
+      "replaced": [
+        "assets/slimefun/textures/resources/gold_ingots/gold_16k.png"
+      ]
+    },
+    {
+      "sf_id": "GOLD_18K",
+      "bound": "slimefun:gold_18k",
+      "prop": "resource/gold_ingot/gold_ingot_18.properties",
+      "source_png": "gold_ingot_18.png",
+      "replaced": [
+        "assets/slimefun/textures/resources/gold_ingots/gold_18k.png"
+      ]
+    },
+    {
+      "sf_id": "GOLD_20K",
+      "bound": "slimefun:gold_20k",
+      "prop": "resource/gold_ingot/gold_ingot_20.properties",
+      "source_png": "gold_ingot_20.png",
+      "replaced": [
+        "assets/slimefun/textures/resources/gold_ingots/gold_20k.png"
+      ]
+    },
+    {
+      "sf_id": "GOLD_22K",
+      "bound": "slimefun:gold_22k",
+      "prop": "resource/gold_ingot/gold_ingot_22.properties",
+      "source_png": "gold_ingot_22.png",
+      "replaced": [
+        "assets/slimefun/textures/resources/gold_ingots/gold_22k.png"
+      ]
+    },
+    {
+      "sf_id": "GOLD_24K",
+      "bound": "slimefun:gold_24k",
+      "prop": "resource/gold_ingot/gold_ingot_24.properties",
+      "source_png": "gold_ingot_24.png",
+      "replaced": [
+        "assets/slimefun/textures/resources/gold_ingots/gold_24k.png"
+      ]
+    },
+    {
+      "sf_id": "GOLD_4K",
+      "bound": "slimefun:gold_4k",
+      "prop": "resource/gold_ingot/gold_ingot_4.properties",
+      "source_png": "gold_ingot_4.png",
+      "replaced": [
+        "assets/slimefun/textures/resources/gold_ingots/gold_4k.png"
+      ]
+    },
+    {
+      "sf_id": "GOLD_6K",
+      "bound": "slimefun:gold_6k",
+      "prop": "resource/gold_ingot/gold_ingot_6.properties",
+      "source_png": "gold_ingot_6.png",
+      "replaced": [
+        "assets/slimefun/textures/resources/gold_ingots/gold_6k.png"
+      ]
+    },
+    {
+      "sf_id": "GOLD_8K",
+      "bound": "slimefun:gold_8k",
+      "prop": "resource/gold_ingot/gold_ingot_8.properties",
+      "source_png": "gold_ingot_8.png",
+      "replaced": [
+        "assets/slimefun/textures/resources/gold_ingots/gold_8k.png"
+      ]
+    },
+    {
+      "sf_id": "ALUMINUM_INGOT",
+      "bound": "slimefun:aluminum_ingot",
+      "prop": "resource/iron_ingot/aluminum_ingot.properties",
+      "source_png": "aluminum_ingot.png",
+      "replaced": [
+        "assets/slimefun/textures/item/aluminum_ingot.png"
+      ]
+    },
+    {
+      "sf_id": "BILLON_INGOT",
+      "bound": "slimefun:billon_ingot",
+      "prop": "resource/iron_ingot/billon_ingot.properties",
+      "source_png": "billon_ingot.png",
+      "replaced": [
+        "assets/slimefun/textures/item/billon_ingot.png"
+      ]
+    },
+    {
+      "sf_id": "COBALT_INGOT",
+      "bound": "slimefun:cobalt_ingot",
+      "prop": "resource/iron_ingot/cobalt_ingot.properties",
+      "source_png": "cobalt_ingot.png",
+      "replaced": [
+        "assets/slimefun/textures/item/cobalt_ingot.png"
+      ]
+    },
+    {
+      "sf_id": "DAMASCUS_STEEL_INGOT",
+      "bound": "slimefun:damascus_steel_ingot",
+      "prop": "resource/iron_ingot/damascus_steel_ingot.properties",
+      "source_png": "damascus_steel_ingot.png",
+      "replaced": [
+        "assets/slimefun/textures/item/damascus_steel_ingot.png"
+      ]
+    },
+    {
+      "sf_id": "DURALUMIN_INGOT",
+      "bound": "slimefun:duralumin_ingot",
+      "prop": "resource/iron_ingot/duralumin_ingot.properties",
+      "source_png": "duralumin_ingot.png",
+      "replaced": [
+        "assets/slimefun/textures/item/duralumin_ingot.png"
+      ]
+    },
+    {
+      "sf_id": "FERROSILICON",
+      "bound": "slimefun:ferrosilicon",
+      "prop": "resource/iron_ingot/ferrosilicon.properties",
+      "source_png": "ferrosilicon.png",
+      "replaced": [
+        "assets/slimefun/textures/item/ferrosilicon.png"
+      ]
+    },
+    {
+      "sf_id": "HARDENED_METAL_INGOT",
+      "bound": "slimefun:hardened_metal_ingot",
+      "prop": "resource/iron_ingot/hardened_metal.properties",
+      "source_png": "hardened_metal.png",
+      "replaced": [
+        "assets/slimefun/textures/item/hardened_metal_ingot.png"
+      ]
+    },
+    {
+      "sf_id": "LEAD_INGOT",
+      "bound": "slimefun:lead_ingot",
+      "prop": "resource/iron_ingot/lead_ingot.properties",
+      "source_png": "lead_ingot.png",
+      "replaced": [
+        "assets/slimefun/textures/item/lead_ingot.png"
+      ]
+    },
+    {
+      "sf_id": "MAGNESIUM_INGOT",
+      "bound": "slimefun:magnesium_ingot",
+      "prop": "resource/iron_ingot/magnesium_ingot.properties",
+      "source_png": "magnesium_ingot.png",
+      "replaced": [
+        "assets/slimefun/textures/item/magnesium_ingot.png"
+      ]
+    },
+    {
+      "sf_id": "NICKEL_INGOT",
+      "bound": "slimefun:nickel_ingot",
+      "prop": "resource/iron_ingot/nickel_ingot.properties",
+      "source_png": "nickel_ingot.png",
+      "replaced": [
+        "assets/slimefun/textures/item/nickel_ingot.png"
+      ]
+    },
+    {
+      "sf_id": "REINFORCED_ALLOY_INGOT",
+      "bound": "slimefun:reinforced_alloy_ingot",
+      "prop": "resource/iron_ingot/reinforced_alloy.properties",
+      "source_png": "reinforced_alloy.png",
+      "replaced": [
+        "assets/slimefun/textures/item/reinforced_alloy_ingot.png"
+      ]
+    },
+    {
+      "sf_id": "SILVER_INGOT",
+      "bound": "slimefun:silver_ingot",
+      "prop": "resource/iron_ingot/silver_ingot.properties",
+      "source_png": "silver_ingot.png",
+      "replaced": [
+        "assets/slimefun/textures/item/silver_ingot.png"
+      ]
+    },
+    {
+      "sf_id": "SOLDER_INGOT",
+      "bound": "slimefun:solder_ingot",
+      "prop": "resource/iron_ingot/solder_ingot.properties",
+      "source_png": "solder_ingot.png",
+      "replaced": [
+        "assets/slimefun/textures/resources/ingots/solder_ingot.png"
+      ]
+    },
+    {
+      "sf_id": "STEEL_INGOT",
+      "bound": "slimefun:steel_ingot",
+      "prop": "resource/iron_ingot/steel_ingot.properties",
+      "source_png": "steel_ingot.png",
+      "replaced": [
+        "assets/slimefun/textures/item/steel_ingot.png"
+      ]
+    },
+    {
+      "sf_id": "TIN_INGOT",
+      "bound": "slimefun:tin_ingot",
+      "prop": "resource/iron_ingot/tin_ingot.properties",
+      "source_png": "tin_ingot.png",
+      "replaced": [
+        "assets/slimefun/textures/item/tin_ingot.png"
+      ]
+    },
+    {
+      "sf_id": "ZINC_INGOT",
+      "bound": "slimefun:zinc_ingot",
+      "prop": "resource/iron_ingot/zinc_ingot.properties",
+      "source_png": "zinc_ingot.png",
+      "replaced": [
+        "assets/slimefun/textures/item/zinc_ingot.png"
+      ]
+    },
+    {
+      "sf_id": "MAGNESIUM_SALT",
+      "bound": "slimefun:magnesium_salt",
+      "prop": "resource/magnesium_salt.properties",
+      "source_png": "magnesium_salt.png",
+      "replaced": [
+        "assets/slimefun/textures/resources/valuables/magnesium_salt.png"
+      ]
+    },
+    {
+      "sf_id": "CARBON",
+      "bound": "slimefun:carbon",
+      "prop": "resource/player_head/carbon.properties",
+      "source_png": "carbon.png",
+      "replaced": [
+        "assets/slimefun/textures/item/carbon.png"
+      ]
+    },
+    {
+      "sf_id": "CARBON_CHUNK",
+      "bound": "slimefun:carbon_chunk",
+      "prop": "resource/player_head/carbon_chunk.properties",
+      "source_png": "carbon_chunk.png",
+      "replaced": [
+        "assets/slimefun/textures/item/carbon_chunk.png"
+      ]
+    },
+    {
+      "sf_id": "CARBONADO",
+      "bound": "slimefun:carbonado",
+      "prop": "resource/player_head/carbonado.properties",
+      "source_png": "carbonado.png",
+      "replaced": [
+        "assets/slimefun/textures/item/carbonado.png"
+      ]
+    },
+    {
+      "sf_id": "COMPRESSED_CARBON",
+      "bound": "slimefun:compressed_carbon",
+      "prop": "resource/player_head/compressed_carbon.properties",
+      "source_png": "compressed_carbon.png",
+      "replaced": [
+        "assets/slimefun/textures/item/compressed_carbon.png"
+      ]
+    },
+    {
+      "sf_id": "ENRICHED_NETHER_ICE",
+      "bound": "slimefun:enriched_nether_ice",
+      "prop": "resource/player_head/enriched_nether_ice.properties",
+      "source_png": "enriched_nether_ice.png",
+      "replaced": [
+        "assets/slimefun/textures/resources/valuables/enriched_nether_ice.png"
+      ]
+    },
+    {
+      "sf_id": "NETHER_ICE",
+      "bound": "slimefun:nether_ice",
+      "prop": "resource/player_head/nether_ice.properties",
+      "source_png": "nether_ice.png",
+      "replaced": [
+        "assets/slimefun/textures/resources/valuables/nether_ice.png"
+      ]
+    },
+    {
+      "sf_id": "RAW_CARBONADO",
+      "bound": "slimefun:raw_carbonado",
+      "prop": "resource/player_head/raw_carbonado.properties",
+      "source_png": "raw_carbonado.png",
+      "replaced": [
+        "assets/slimefun/textures/item/raw_carbonado.png"
+      ]
+    },
+    {
+      "sf_id": "SYNTHETIC_SAPPHIRE",
+      "bound": "slimefun:synthetic_sapphire",
+      "prop": "resource/player_head/synthetic_sapphire.properties",
+      "source_png": "synthetic_sapphire.png",
+      "replaced": [
+        "assets/slimefun/textures/item/synthetic_sapphire.png"
+      ]
+    },
+    {
+      "sf_id": "BOOSTED_URANIUM",
+      "bound": "slimefun:boosted_uranium",
+      "prop": "resource/radioactive/boosted_uranium.properties",
+      "source_png": "boosted_uranium.png",
+      "replaced": [
+        "assets/slimefun/textures/item/boosted_uranium.png"
+      ]
+    },
+    {
+      "sf_id": "NEPTUNIUM",
+      "bound": "slimefun:neptunium",
+      "prop": "resource/radioactive/neptunium.properties",
+      "source_png": "neptunium.png",
+      "replaced": [
+        "assets/slimefun/textures/item/neptunium.png"
+      ]
+    },
+    {
+      "sf_id": "PLUTONIUM",
+      "bound": "slimefun:plutonium",
+      "prop": "resource/radioactive/plutonium.properties",
+      "source_png": "plutonium.png",
+      "replaced": [
+        "assets/slimefun/textures/item/plutonium.png"
+      ]
+    },
+    {
+      "sf_id": "URANIUM",
+      "bound": "slimefun:uranium",
+      "prop": "resource/radioactive/uranium.properties",
+      "source_png": "uranium.png",
+      "replaced": [
+        "assets/slimefun/textures/item/uranium.png"
+      ]
+    },
+    {
+      "sf_id": "SILICON",
+      "bound": "slimefun:silicon",
+      "prop": "resource/silicon.properties",
+      "source_png": "silicon.png",
+      "replaced": [
+        "assets/slimefun/textures/item/silicon.png"
+      ]
+    },
+    {
+      "sf_id": "SULFATE",
+      "bound": "slimefun:sulfate",
+      "prop": "resource/sulfate.properties",
+      "source_png": "sulfate.png",
+      "replaced": [
+        "assets/slimefun/textures/item/sulfate.png"
+      ]
+    },
+    {
+      "sf_id": "SYNTHETIC_DIAMOND",
+      "bound": "slimefun:synthetic_diamond",
+      "prop": "resource/synthetic_diamond.properties",
+      "source_png": "synthetic_diamond.png",
+      "replaced": [
+        "assets/slimefun/textures/resources/valuables/synthetic_diamond.png"
+      ]
+    },
+    {
+      "sf_id": "SYNTHETIC_EMERALD",
+      "bound": "slimefun:synthetic_emerald",
+      "prop": "resource/synthetic_emerald.properties",
+      "source_png": "synthetic_emerald.png",
+      "replaced": [
+        "assets/slimefun/textures/item/synthetic_emerald.png"
+      ]
+    },
+    {
+      "sf_id": "COMMON_TALISMAN",
+      "bound": "slimefun:common_talisman",
+      "prop": "talisman/1/0_default.properties",
+      "source_png": "0_default.png",
+      "replaced": [
+        "assets/slimefun/textures/magical_items/common_talisman.png"
+      ]
+    },
+    {
+      "sf_id": "ANGEL_TALISMAN",
+      "bound": "slimefun:angel_talisman",
+      "prop": "talisman/1/angel.properties",
+      "source_png": "angel.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/angel_talisman.png"
+      ]
+    },
+    {
+      "sf_id": "ANVIL_TALISMAN",
+      "bound": "slimefun:anvil_talisman",
+      "prop": "talisman/1/anvil.properties",
+      "source_png": "anvil.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/anvil_talisman.png"
+      ]
+    },
+    {
+      "sf_id": "CAVEMAN_TALISMAN",
+      "bound": "slimefun:caveman_talisman",
+      "prop": "talisman/1/caveman.properties",
+      "source_png": "caveman.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/caveman_talisman.png"
+      ]
+    },
+    {
+      "sf_id": "FARMER_TALISMAN",
+      "bound": "slimefun:farmer_talisman",
+      "prop": "talisman/1/farmer.properties",
+      "source_png": "farmer.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/farmer_talisman.png"
+      ]
+    },
+    {
+      "sf_id": "FIRE_TALISMAN",
+      "bound": "slimefun:fire_talisman",
+      "prop": "talisman/1/firefighter.properties",
+      "source_png": "firefighter.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/fire_talisman.png"
+      ]
+    },
+    {
+      "sf_id": "HUNTER_TALISMAN",
+      "bound": "slimefun:hunter_talisman",
+      "prop": "talisman/1/hunter.properties",
+      "source_png": "hunter.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/hunter_talisman.png"
+      ]
+    },
+    {
+      "sf_id": "KNIGHT_TALISMAN",
+      "bound": "slimefun:knight_talisman",
+      "prop": "talisman/1/knight.properties",
+      "source_png": "knight.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/knight_talisman.png"
+      ]
+    },
+    {
+      "sf_id": "LAVA_TALISMAN",
+      "bound": "slimefun:lava_talisman",
+      "prop": "talisman/1/lava_walker.properties",
+      "source_png": "lava_walker.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/lava_talisman.png"
+      ]
+    },
+    {
+      "sf_id": "MAGICIAN_TALISMAN",
+      "bound": "slimefun:magician_talisman",
+      "prop": "talisman/1/magician.properties",
+      "source_png": "magican.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/magician_talisman.png"
+      ]
+    },
+    {
+      "sf_id": "MINER_TALISMAN",
+      "bound": "slimefun:miner_talisman",
+      "prop": "talisman/1/miner.properties",
+      "source_png": "miner.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/miner_talisman.png"
+      ]
+    },
+    {
+      "sf_id": "TRAVELLER_TALISMAN",
+      "bound": "slimefun:traveller_talisman",
+      "prop": "talisman/1/traveller.properties",
+      "source_png": "traveller.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/traveller_talisman.png"
+      ]
+    },
+    {
+      "sf_id": "WARRIOR_TALISMAN",
+      "bound": "slimefun:warrior_talisman",
+      "prop": "talisman/1/warrior.properties",
+      "source_png": "warrior.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/warrior_talisman.png"
+      ]
+    },
+    {
+      "sf_id": "WATER_TALISMAN",
+      "bound": "slimefun:water_talisman",
+      "prop": "talisman/1/water_breather.properties",
+      "source_png": "water_breather.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/water_talisman.png"
+      ]
+    },
+    {
+      "sf_id": "WHIRLWIND_TALISMAN",
+      "bound": "slimefun:whirlwind_talisman",
+      "prop": "talisman/1/whirlwind.properties",
+      "source_png": "whirlwind.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/whirlwind_talisman.png"
+      ]
+    },
+    {
+      "sf_id": "WISE_TALISMAN",
+      "bound": "slimefun:wise_talisman",
+      "prop": "talisman/1/wise.properties",
+      "source_png": "wise.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/wise_talisman.png"
+      ]
+    },
+    {
+      "sf_id": "WIZARD_TALISMAN",
+      "bound": "slimefun:wizard_talisman",
+      "prop": "talisman/1/wizard.properties",
+      "source_png": "wizard.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/wizard_talisman.png"
+      ]
+    },
+    {
+      "sf_id": "ENDER_TALISMAN",
+      "bound": "slimefun:ender_talisman",
+      "prop": "talisman/2/0_default.properties",
+      "source_png": "0_default.png",
+      "replaced": [
+        "assets/slimefun/textures/misc/ender_talisman.png"
+      ]
+    },
+    {
+      "sf_id": "ADVANCED_CIRCUIT_BOARD",
+      "bound": "slimefun:advanced_circuit_board",
+      "prop": "tech_component/advanced_circuit_board.properties",
+      "source_png": "advanced_circuit_board.png",
+      "replaced": [
+        "assets/slimefun/textures/item/advanced_circuit_board.png"
+      ]
+    },
+    {
+      "sf_id": "BASIC_CIRCUIT_BOARD",
+      "bound": "slimefun:basic_circuit_board",
+      "prop": "tech_component/basic_circuit_board.properties",
+      "source_png": "basic_circuit_board.png",
+      "replaced": [
+        "assets/slimefun/textures/item/basic_circuit_board.png"
+      ]
+    },
+    {
+      "sf_id": "ANDROID_MEMORY_CORE",
+      "bound": "slimefun:android_memory_core",
+      "prop": "tech_component/blocks/android_memory_core.properties",
+      "source_png": "android_memory_core.png",
+      "replaced": [
+        "assets/slimefun/textures/item/android_memory_core.png"
+      ]
+    },
+    {
+      "sf_id": "BATTERY",
+      "bound": "slimefun:battery",
+      "prop": "tech_component/blocks/battery.properties",
+      "source_png": "battery.png",
+      "replaced": [
+        "assets/slimefun/textures/item/battery.png"
+      ]
+    },
+    {
+      "sf_id": "COOLING_UNIT",
+      "bound": "slimefun:cooling_unit",
+      "prop": "tech_component/blocks/cooling_unit.properties",
+      "source_png": "cooling_unit.png",
+      "replaced": [
+        "assets/slimefun/textures/technical_components/cooling_unit.png"
+      ]
+    },
+    {
+      "sf_id": "ELECTRIC_MOTOR",
+      "bound": "slimefun:electric_motor",
+      "prop": "tech_component/blocks/electric_motor.properties",
+      "source_png": "electric_motor.png",
+      "replaced": [
+        "assets/slimefun/textures/technical_components/electric_motor.png"
+      ]
+    },
+    {
+      "sf_id": "ELECTRO_MAGNET",
+      "bound": "slimefun:electro_magnet",
+      "prop": "tech_component/blocks/electromagnet.properties",
+      "source_png": "electromagnet.png",
+      "replaced": [
+        "assets/slimefun/textures/item/electro_magnet.png"
+      ]
+    },
+    {
+      "sf_id": "HEATING_COIL",
+      "bound": "slimefun:heating_coil",
+      "prop": "tech_component/blocks/heating_coil.properties",
+      "source_png": "heating_coil.png",
+      "replaced": [
+        "assets/slimefun/textures/technical_components/heating_coil.png"
+      ]
+    },
+    {
+      "sf_id": "MAGNET",
+      "bound": "slimefun:magnet",
+      "prop": "tech_component/blocks/magnet.properties",
+      "source_png": "magnet.png",
+      "replaced": [
+        "assets/slimefun/textures/item/magnet.png"
+      ]
+    },
+    {
+      "sf_id": "NETHER_ICE_COOLANT_CELL",
+      "bound": "slimefun:nether_ice_coolant_cell",
+      "prop": "tech_component/blocks/nether_ice_coolant_cell.properties",
+      "source_png": "nether_ice_coolant_cell.png",
+      "replaced": [
+        "assets/slimefun/textures/item/nether_ice_coolant_cell.png"
+      ]
+    },
+    {
+      "sf_id": "POWER_CRYSTAL",
+      "bound": "slimefun:power_crystal",
+      "prop": "tech_component/blocks/powered_crystal.properties",
+      "source_png": "powered_crystal.png",
+      "replaced": [
+        "assets/slimefun/textures/item/power_crystal.png"
+      ]
+    },
+    {
+      "sf_id": "REACTOR_COLLANT_CELL",
+      "bound": "slimefun:reactor_collant_cell",
+      "prop": "tech_component/blocks/reactor_coolant_cell.properties",
+      "source_png": "reactor_coolant_cell.png",
+      "replaced": [
+        "assets/slimefun/textures/item/reactor_collant_cell.png"
+      ]
+    },
+    {
+      "sf_id": "WITHER_PROOF_GLASS",
+      "bound": "slimefun:wither_proof_glass",
+      "prop": "tech_component/blocks/wither_proof_glass.properties",
+      "source_png": "wither_proof_glass.png",
+      "replaced": [
+        "assets/slimefun/textures/technical_components/wither_proof_glass.png"
+      ]
+    },
+    {
+      "sf_id": "WITHER_PROOF_OBSIDIAN",
+      "bound": "slimefun:wither_proof_obsidian",
+      "prop": "tech_component/blocks/wither_proof_obsidian.properties",
+      "source_png": "wither_proof_obsidian.png",
+      "replaced": [
+        "assets/slimefun/textures/technical_components/wither_proof_obsidian.png"
+      ]
+    },
+    {
+      "sf_id": "COPPER_WIRE",
+      "bound": "slimefun:copper_wire",
+      "prop": "tech_component/copper_wire.properties",
+      "source_png": "copper_wire.png",
+      "replaced": [
+        "assets/slimefun/textures/item/copper_wire.png"
+      ]
+    },
+    {
+      "sf_id": "PLASTIC_SHEET",
+      "bound": "slimefun:plastic_sheet",
+      "prop": "tech_component/plastic_sheet.properties",
+      "source_png": "plastic_sheet.png",
+      "replaced": [
+        "assets/slimefun/textures/item/plastic_sheet.png"
+      ]
+    },
+    {
+      "sf_id": "REINFORCED_CLOTH",
+      "bound": "slimefun:reinforced_cloth",
+      "prop": "tech_component/reinforced_cloth.properties",
+      "source_png": "reinforced_cloth.png",
+      "replaced": [
+        "assets/slimefun/textures/item/reinforced_cloth.png"
+      ]
+    },
+    {
+      "sf_id": "STEEL_THRUSTER",
+      "bound": "slimefun:steel_thruster",
+      "prop": "tech_component/steel_thruster.properties",
+      "source_png": "steel_thruster.png",
+      "replaced": [
+        "assets/slimefun/textures/item/steel_thruster.png"
+      ]
+    },
+    {
+      "sf_id": "HOLOGRAM_PROJECTOR",
+      "bound": "slimefun:hologram_projector",
+      "prop": "tech_item/block/hologram_projector.properties",
+      "source_png": "hologram_projector.png",
+      "replaced": [
+        "assets/slimefun/textures/technical_gadgets/hologram_projector.png"
+      ]
+    },
+    {
+      "sf_id": "BILLON_MULTI_TOOL",
+      "bound": "slimefun:billon_multi_tool",
+      "prop": "tech_item/multi_tool/billon_multi_tool.properties",
+      "source_png": "billon_multi_tool.png",
+      "replaced": [
+        "assets/slimefun/textures/technical_gadgets/billon_multi_tool.png"
+      ]
+    },
+    {
+      "sf_id": "CARBONADO_MULTI_TOOL",
+      "bound": "slimefun:carbonado_multi_tool",
+      "prop": "tech_item/multi_tool/carbonado_multi_tool.properties",
+      "source_png": "carbonado_multi_tool.png",
+      "replaced": [
+        "assets/slimefun/textures/technical_gadgets/carbonado_multi_tool.png"
+      ]
+    },
+    {
+      "sf_id": "DAMASCUS_STEEL_MULTI_TOOL",
+      "bound": "slimefun:damascus_steel_multi_tool",
+      "prop": "tech_item/multi_tool/damascus_multi_tool.properties",
+      "source_png": "damascus_multi_tool.png",
+      "replaced": [
+        "assets/slimefun/textures/technical_gadgets/damascus_steel_multi_tool.png"
+      ]
+    },
+    {
+      "sf_id": "DURALUMIN_MULTI_TOOL",
+      "bound": "slimefun:duralumin_multi_tool",
+      "prop": "tech_item/multi_tool/duralumin_multi_tool.properties",
+      "source_png": "duralumin_multi_tool.png",
+      "replaced": [
+        "assets/slimefun/textures/technical_gadgets/duralumin_multi_tool.png"
+      ]
+    },
+    {
+      "sf_id": "REINFORCED_ALLOY_MULTI_TOOL",
+      "bound": "slimefun:reinforced_alloy_multi_tool",
+      "prop": "tech_item/multi_tool/reinforced_alloy_multi_tool.properties",
+      "source_png": "reinforced_alloy_multi_tool.png",
+      "replaced": [
+        "assets/slimefun/textures/technical_gadgets/reinforced_alloy_multi_tool.png"
+      ]
+    },
+    {
+      "sf_id": "SOLDER_MULTI_TOOL",
+      "bound": "slimefun:solder_multi_tool",
+      "prop": "tech_item/multi_tool/solder_multi_tool.properties",
+      "source_png": "solder_multi_tool.png",
+      "replaced": [
+        "assets/slimefun/textures/technical_gadgets/solder_multi_tool.png"
+      ]
+    },
+    {
+      "sf_id": "STEEL_MULTI_TOOL",
+      "bound": "slimefun:steel_multi_tool",
+      "prop": "tech_item/multi_tool/steel_multi_tool.properties",
+      "source_png": "steel_multi_tool.png",
+      "replaced": [
+        "assets/slimefun/textures/technical_gadgets/steel_multi_tool.png"
+      ]
+    },
+    {
+      "sf_id": "MULTIMETER",
+      "bound": "slimefun:multimeter",
+      "prop": "tech_item/multimeter.properties",
+      "source_png": "multimeter.png",
+      "replaced": [
+        "assets/slimefun/textures/item/multimeter.png"
+      ]
+    },
+    {
+      "sf_id": "CLIMBING_PICK",
+      "bound": "slimefun:climbing_pick",
+      "prop": "tools/climbing_pick.properties",
+      "source_png": "climbing_pick.png",
+      "replaced": [
+        "assets/slimefun/textures/item/climbing_pick.png"
+      ]
+    },
+    {
+      "sf_id": "COBALT_PICKAXE",
+      "bound": "slimefun:cobalt_pickaxe",
+      "prop": "tools/cobalt_pickaxe.properties",
+      "source_png": "cobalt_pickaxe.png",
+      "replaced": [
+        "assets/slimefun/textures/tools/cobalt_pickaxe.png"
+      ]
+    },
+    {
+      "sf_id": "EXPLOSIVE_PICKAXE",
+      "bound": "slimefun:explosive_pickaxe",
+      "prop": "tools/explosive_pickaxe.properties",
+      "source_png": "explosive_pickaxe.png",
+      "replaced": [
+        "assets/slimefun/textures/tools/explosive_pickaxe.png"
+      ]
+    },
+    {
+      "sf_id": "EXPLOSIVE_SHOVEL",
+      "bound": "slimefun:explosive_shovel",
+      "prop": "tools/explosive_shovel.properties",
+      "source_png": "explosive_shovel.png",
+      "replaced": [
+        "assets/slimefun/textures/tools/explosive_shovel.png"
+      ]
+    },
+    {
+      "sf_id": "GOLD_PAN",
+      "bound": "slimefun:gold_pan",
+      "prop": "tools/gold_pan.properties",
+      "source_png": "gold_pan.png",
+      "replaced": [
+        "assets/slimefun/textures/item/gold_pan.png"
+      ]
+    },
+    {
+      "sf_id": "GRAPPLING_HOOK",
+      "bound": "slimefun:grappling_hook",
+      "prop": "tools/grappling_hook.properties",
+      "source_png": "grappling_hook.png",
+      "replaced": [
+        "assets/slimefun/textures/item/grappling_hook.png"
+      ]
+    },
+    {
+      "sf_id": "HERCULES_PICKAXE",
+      "bound": "slimefun:hercules_pickaxe",
+      "prop": "tools/hercules_pickaxe.properties",
+      "source_png": "hercules_pickaxe_1.png",
+      "replaced": [
+        "assets/slimefun/textures/item/hercules_pickaxe.png"
+      ]
+    },
+    {
+      "sf_id": "LUMBER_AXE",
+      "bound": "slimefun:lumber_axe",
+      "prop": "tools/lumber_axe.properties",
+      "source_png": "lumber_axe.png",
+      "replaced": [
+        "assets/slimefun/textures/tools/lumber_axe.png"
+      ]
+    },
+    {
+      "sf_id": "NETHER_GOLD_PAN",
+      "bound": "slimefun:nether_gold_pan",
+      "prop": "tools/nether_gold_pan.properties",
+      "source_png": "nether_gold_pan.png",
+      "replaced": [
+        "assets/slimefun/textures/item/nether_gold_pan.png"
+      ]
+    },
+    {
+      "sf_id": "PICKAXE_OF_CONTAINMENT",
+      "bound": "slimefun:pickaxe_of_containment",
+      "prop": "tools/pickaxe_of_containment.properties",
+      "source_png": "pickaxe_of_containment.png",
+      "replaced": [
+        "assets/slimefun/textures/item/pickaxe_of_containment.png"
+      ]
+    },
+    {
+      "sf_id": "PICKAXE_OF_THE_SEEKER",
+      "bound": "slimefun:pickaxe_of_the_seeker",
+      "prop": "tools/seeker_pickaxe.properties",
+      "source_png": "seeker_pickaxe.png",
+      "replaced": [
+        "assets/slimefun/textures/tools/pickaxe_of_the_seeker.png"
+      ]
+    },
+    {
+      "sf_id": "SMELTERS_PICKAXE",
+      "bound": "slimefun:smelters_pickaxe",
+      "prop": "tools/smelter_pickaxe.properties",
+      "source_png": "smelter_pickaxe.png",
+      "replaced": [
+        "assets/slimefun/textures/item/smelters_pickaxe.png"
+      ]
+    },
+    {
+      "sf_id": "PICKAXE_OF_VEIN_MINING",
+      "bound": "slimefun:pickaxe_of_vein_mining",
+      "prop": "tools/vein_pickaxe.properties",
+      "source_png": "vein_pickaxe.png",
+      "replaced": [
+        "assets/slimefun/textures/tools/pickaxe_of_vein_mining.png"
+      ]
+    },
+    {
+      "sf_id": "SMALL_BACKPACK",
+      "bound": "slimefun:small_backpack",
+      "prop": "useful_items/backpack.properties",
+      "source_png": "backpack.png",
+      "replaced": [
+        "assets/slimefun/textures/items/small_backpack.png"
+      ]
+    },
+    {
+      "sf_id": "GILDED_BACKPACK",
+      "bound": "slimefun:gilded_backpack",
+      "prop": "useful_items/backpack_gilded.properties",
+      "source_png": "backpack_gilded.png",
+      "replaced": [
+        "assets/slimefun/textures/items/gilded_backpack.png"
+      ]
+    },
+    {
+      "sf_id": "LARGE_BACKPACK",
+      "bound": "slimefun:large_backpack",
+      "prop": "useful_items/backpack_large.properties",
+      "source_png": "backpack_large.png",
+      "replaced": [
+        "assets/slimefun/textures/items/large_backpack.png"
+      ]
+    },
+    {
+      "sf_id": "MEDIUM_BACKPACK",
+      "bound": "slimefun:medium_backpack",
+      "prop": "useful_items/backpack_medium.properties",
+      "source_png": "backpack_medium.png",
+      "replaced": [
+        "assets/slimefun/textures/items/medium_backpack.png"
+      ]
+    },
+    {
+      "sf_id": "RADIANT_BACKPACK",
+      "bound": "slimefun:radiant_backpack",
+      "prop": "useful_items/backpack_radiant.properties",
+      "source_png": "backpack_radiant.png",
+      "replaced": [
+        "assets/slimefun/textures/items/radiant_backpack.png"
+      ]
+    },
+    {
+      "sf_id": "WOVEN_BACKPACK",
+      "bound": "slimefun:woven_backpack",
+      "prop": "useful_items/backpack_woven.properties",
+      "source_png": "backpack_woven.png",
+      "replaced": [
+        "assets/slimefun/textures/items/woven_backpack.png"
+      ]
+    },
+    {
+      "sf_id": "BANDAGE",
+      "bound": "slimefun:bandage",
+      "prop": "useful_items/bandage.properties",
+      "source_png": "bandage.png",
+      "replaced": [
+        "assets/slimefun/textures/items/bandage.png"
+      ]
+    },
+    {
+      "sf_id": "COOLER",
+      "bound": "slimefun:cooler",
+      "prop": "useful_items/cooler.properties",
+      "source_png": "cooler.png",
+      "replaced": [
+        "assets/slimefun/textures/items/cooler.png"
+      ]
+    },
+    {
+      "sf_id": "PORTABLE_CRAFTER",
+      "bound": "slimefun:portable_crafter",
+      "prop": "useful_items/portable_craftingtable.properties",
+      "source_png": "portable_craftingtable.png",
+      "replaced": [
+        "assets/slimefun/textures/item/portable_crafter.png"
+      ]
+    },
+    {
+      "sf_id": "RAG",
+      "bound": "slimefun:rag",
+      "prop": "useful_items/rag.properties",
+      "source_png": "rag.png",
+      "replaced": [
+        "assets/slimefun/textures/items/rag.png"
+      ]
+    },
+    {
+      "sf_id": "SPLINT",
+      "bound": "slimefun:splint",
+      "prop": "useful_items/splint.properties",
+      "source_png": "splint.png",
+      "replaced": [
+        "assets/slimefun/textures/items/splint.png"
+      ]
+    },
+    {
+      "sf_id": "VITAMINS",
+      "bound": "slimefun:vitamins",
+      "prop": "useful_items/vitamins.properties",
+      "source_png": "vitamins.png",
+      "replaced": [
+        "assets/slimefun/textures/items/vitamins.png"
+      ]
+    }
+  ],
+  "unmatched": [
+    {
+      "sf_id": "CPU",
+      "prop": "addons/bump/items/cpu.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "KSF_STUFF",
+      "prop": "addons/bump/items/ksf_stuff.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "MAKE",
+      "prop": "addons/bump/items/make.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "MECHA_GEAR",
+      "prop": "addons/bump/items/mecha_gear.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "OLD_COIN",
+      "prop": "addons/bump/items/old_coin.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "OLD_CPU",
+      "prop": "addons/bump/items/old_cpu.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "PEACH_WOOD",
+      "prop": "addons/bump/items/peach_wood.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "SOUL_PAPER",
+      "prop": "addons/bump/items/soul_paper.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "SUN_ENERGY",
+      "prop": "addons/bump/items/sun_energy.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "UPDATE_POWER",
+      "prop": "addons/bump/items/update_power.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "WATER_SUGAR",
+      "prop": "addons/bump/items/water_sugar.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "APPRAISAL",
+      "prop": "addons/bump/machines/appraisal.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "PROGRAMMABLE_ANDROID_2_MINER",
+      "prop": "prorammable_androids/android2/miner.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "PROGRAMMABLE_ANDROID_2_WOODCUTTER",
+      "prop": "prorammable_androids/android2/woodcutter.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "PROGRAMMABLE_ANDROID_3_FARMER",
+      "prop": "prorammable_androids/android3/farmer.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "PROGRAMMABLE_ANDROID_3_MINER",
+      "prop": "prorammable_androids/android3/miner.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "PROGRAMMABLE_ANDROID_3_WOODCUTTER",
+      "prop": "prorammable_androids/android3/woodcutter.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "_UI_BACK",
+      "prop": "sf_system/back.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "_UI_MENU",
+      "prop": "sf_system/menu.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "_UI_NEXT_INACTIVE",
+      "prop": "sf_system/next_off.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "_UI_NEXT_ACTIVE",
+      "prop": "sf_system/next_on.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "_UI_BACKGROUND",
+      "prop": "sf_system/pane_gray.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "_UI_PREVIOUS_INACTIVE",
+      "prop": "sf_system/previous_off.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "_UI_PREVIOUS_ACTIVE",
+      "prop": "sf_system/previous_on.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "_UI_SEARCH",
+      "prop": "sf_system/search.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "ENDER_ANGEL_TALISMAN",
+      "prop": "talisman/2/angel.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "ENDER_ANVIL_TALISMAN",
+      "prop": "talisman/2/anvil.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "ENDER_CAVEMAN_TALISMAN",
+      "prop": "talisman/2/caveman.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "ENDER_FARMER_TALISMAN",
+      "prop": "talisman/2/farmer.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "ENDER_FIRE_TALISMAN",
+      "prop": "talisman/2/firefighter.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "ENDER_HUNTER_TALISMAN",
+      "prop": "talisman/2/hunter.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "ENDER_KNIGHT_TALISMAN",
+      "prop": "talisman/2/knight.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "ENDER_LAVA_TALISMAN",
+      "prop": "talisman/2/lava_walker.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "ENDER_MAGICIAN_TALISMAN",
+      "prop": "talisman/2/magician.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "ENDER_MINER_TALISMAN",
+      "prop": "talisman/2/miner.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "ENDER_TRAVELLER_TALISMAN",
+      "prop": "talisman/2/traveller.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "ENDER_WARRIOR_TALISMAN",
+      "prop": "talisman/2/warrior.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "ENDER_WATER_TALISMAN",
+      "prop": "talisman/2/water_breather.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "ENDER_WHIRLWIND_TALISMAN",
+      "prop": "talisman/2/whirlwind.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "ENDER_WISE_TALISMAN",
+      "prop": "talisman/2/wise.properties",
+      "reason": "no_bound_id"
+    },
+    {
+      "sf_id": "ENDER_WIZARD_TALISMAN",
+      "prop": "talisman/2/wizard.properties",
+      "reason": "no_bound_id"
+    }
+  ],
+  "still_placeholder_sample": [
+    "advancedtech:advanced_assembler",
+    "advancedtech:advanced_circuit",
+    "advancedtech:advanced_solar_gen",
+    "advancedtech:boosted_carbonado",
+    "advancedtech:command_hub",
+    "advancedtech:command_hub_engine",
+    "advancedtech:fire_cake",
+    "advancedtech:framed_uranium",
+    "advancedtech:handheld_digger_1",
+    "advancedtech:handheld_digger_2",
+    "advancedtech:handheld_digger_3",
+    "advancedtech:matter_fabricator",
+    "advancedtech:nano_wire",
+    "advancedtech:quantum_dust",
+    "advancedtech:quantum_generator",
+    "advancedtech:tech_plate",
+    "betternucleargenerator:borium",
+    "betternucleargenerator:borium_rod",
+    "betternucleargenerator:coolant_cell",
+    "betternucleargenerator:coolant_injector",
+    "betternucleargenerator:fuel_enricher",
+    "betternucleargenerator:fuel_rod",
+    "betternucleargenerator:graphite",
+    "betternucleargenerator:heat_sensor",
+    "betternucleargenerator:heated_coolant",
+    "betternucleargenerator:lead_block",
+    "betternucleargenerator:lead_glass",
+    "betternucleargenerator:nuclear_reactor",
+    "betternucleargenerator:reactor_core",
+    "betternucleargenerator:reactor_hatch",
+    "betternucleargenerator:reactor_input",
+    "betternucleargenerator:reactor_output",
+    "betternucleargenerator:reactor_plating",
+    "betternucleargenerator:reactor_stop",
+    "betternucleargenerator:super_freezer",
+    "betternucleargenerator:uranium_pellet",
+    "coloredenderchests:blue_ender_chest",
+    "coloredenderchests:color_matrix",
+    "coloredenderchests:ender_chest_frame",
+    "coloredenderchests:ender_chest_linker",
+    "coloredenderchests:green_ender_chest",
+    "coloredenderchests:linked_pearl",
+    "coloredenderchests:red_ender_chest",
+    "coloredenderchests:white_ender_chest",
+    "compressioncraft:auto_compressor",
+    "compressioncraft:compactor",
+    "compressioncraft:compressed_cobblestone",
+    "compressioncraft:compressed_dirt",
+    "compressioncraft:compression_plate",
+    "compressioncraft:decompressor"
+  ]
+}

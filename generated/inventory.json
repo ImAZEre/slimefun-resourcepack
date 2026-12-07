@@ -10,7 +10,11 @@
     "mit_derived": 124,
     "mit_improved_addons": 245,
     "arr_blocked_ids": 1001,
-    "remake_path_aligned": 2686
+    "remake_path_aligned": 2686,
+    "sf4_mapped_bound_ids": 352,
+    "sf4_cit_entries": 393,
+    "sf4_unmatched": 41,
+    "still_placeholder_after_sf4": 2569
   },
   "core_registered": {
     "advanced_circuit_board": "item",
@@ -4666,6 +4670,17 @@
       "supreme:zirconium_plate"
     ]
   },
-  "placeholder_policy": "Addon/mechanization/core Bound* gameplay ids without redistributable art use original procedural 16x16 category placeholders on remake-compatible paths (tools/remake_path_index.json). Where an id matches Official Slimefun Resourcepack (MIT) art, that texture is reused or lightly derived (form badge). ARR remake packs (To Infinity, EpicTech, xMikux-style Slimefun 1.21.5+ remake) are client-side only and are not vendored \u2014 see arr_blocked_item_ids and generated/arr_blocked_ids.md.",
-  "remake_client_note": "Install your remake resource pack on the client above this pack for real art. This repo ships placeholders only at remake-compatible paths/namespaces (e.g. exotic_garden alias, machines/, foods/)."
+  "placeholder_policy": "Bound* IDs use SF4 (CC BY-SA 4.0) base textures when a CIT slimefun_item maps to a NeoForge path (vendor/sf4/mapped + tools/apply_sf4_base.py). Remaining ids without SF4 use Official Slimefun Resourcepack (MIT) when matched, MIT reuse/derive for addon aliases, or original procedural 16x16 placeholders on remake-compatible paths. ARR remake packs stay client-side only \u2014 see arr_blocked_item_ids and generated/arr_blocked_ids.md.",
+  "remake_client_note": "Optional: install a remake resource pack client-side above this pack for IDs SF4/MIT do not cover. This repo vendors SF4 CC base art and placeholders at remake-compatible paths/namespaces.",
+  "sf4": {
+    "license": "CC-BY-SA-4.0",
+    "modrinth": "https://modrinth.com/resourcepack/sf4",
+    "mapped_bound_ids": 352,
+    "by_namespace": {
+      "slimefun": 303,
+      "infinityexpansion": 48,
+      "betternucleargenerator": 1
+    },
+    "note": "SF4 CIT textures vendored as Bound* base art; OptiFine not required. See ATTRIBUTION.md and generated/sf4_mapping.json."
+  }
 }
