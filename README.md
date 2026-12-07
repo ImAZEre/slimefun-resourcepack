@@ -12,28 +12,31 @@ Combined Minecraft **Java Edition** resource pack for the Slimefun NeoForge mods
 
 ## What is included
 
-1. **Official Slimefun Resourcepack (MIT)** textures under `assets/slimefun/`, adapted to 26.3 `items/` + `models/item` definitions.
-2. **MIT reuse / derived forms** for addon IDs that match official materials or curated aliases (see `generated/inventory.json`).
-3. **Coverage for every registered NeoForge item/block** in `slimefun-addons-neoforge` (Wave 1–3 + Mechanization) and core bridge samples — each gets `assets/<modid>/items/<path>.json` plus a model and texture.
-4. **Original procedural placeholders** (MIT/CC0-style generator output) where redistributable art is unavailable. Paths follow typical remake layouts (`machines/`, `foods/`, `exotic_garden`, …) so a **client-side remake pack** can override art by path.
+1. **SF4 base art (CC BY-SA 4.0)** — textures from [Modrinth SF4](https://modrinth.com/resourcepack/sf4) mapped from OptiFine/CIT onto NeoForge Bound* paths (no OptiFine required at runtime). See `ATTRIBUTION.md`.
+2. **Official Slimefun Resourcepack (MIT)** textures under `assets/slimefun/` where SF4 has no match, adapted to 26.3 `items/` + `models/item` definitions.
+3. **MIT reuse / derived forms** for addon IDs that match official materials or curated aliases (see `generated/inventory.json`).
+4. **Coverage for every registered NeoForge item/block** in `slimefun-addons-neoforge` (Wave 1–3 + Mechanization) and core bridge samples — each gets `assets/<modid>/items/<path>.json` plus a model and texture.
+5. **Original procedural placeholders** where neither SF4 nor redistributable MIT art matches. Paths follow typical remake layouts so a **client-side remake pack** can still override.
 
-**Credits / art policy:** this repo ships **placeholders only** for addon coverage. Install your remake pack (e.g. Slimefun 1.21.5+ v2 / xMikux-style) **on the client** above this pack for real textures. ARR remake art is **not** vendored, copied, or committed here.
-
-See `THIRD_PARTY.md`, `generated/inventory.json`, and `generated/arr_blocked_ids.md` for license notes, counts, and ARR-blocked ID TODOs.
+**Credits / art policy:** SF4 CC may be vendored as base art; ARR remake packs are **not** committed. See `THIRD_PARTY.md`, `ATTRIBUTION.md`, `generated/sf4_mapping.md`, and `generated/arr_blocked_ids.md`.
 
 ## Layout
 
 ```
 pack.mcmeta
 pack.png
+ATTRIBUTION.md
 assets/
   slimefun/{items,models,textures,blockstates}/
   <addon-modid>/{items,models,textures,blockstates}/
+vendor/sf4/mapped/<modid>/*.png
 generated/
   inventory.json
   covered-ids.txt
+  sf4_mapping.json
 tools/
   generate_pack.py
+  apply_sf4_base.py
   validate_pack.py
 ```
 
@@ -49,7 +52,9 @@ Requires sibling checkouts (or edit paths in the script):
 
 ```bash
 pip install pillow
-python3 tools/generate_pack.py
+python3 tools/generate_pack.py          # re-applies vendor/sf4/mapped when present
+python3 tools/apply_sf4_base.py /path/to/Sft4.zip   # refresh mapping from SF4 zip
+python3 tools/apply_sf4_base.py --from-vendor       # re-copy vendored PNGs only
 python3 tools/validate_pack.py
 ```
 
@@ -57,6 +62,7 @@ python3 tools/validate_pack.py
 
 | Source | License | Status |
 | --- | --- | --- |
+| **SF4** | CC BY-SA 4.0 | **Vendored as Bound* base** (mapped; no CIT runtime) |
 | **To Infinity** | ARR | Blocked — client optional; not in this repo |
 | **EpicTech: Slimefun Chronicles** | ARR | Blocked — client optional; not in this repo |
 | **xMikux / Infinity OptiFine / 1.21.5+ remake** | Mixed / ARR | Blocked — install client-side for art; see `THIRD_PARTY.md` |
@@ -73,4 +79,4 @@ Addon placeholders use remake-compatible folders/namespaces (`tools/remake_path_
 
 ## Status
 
-Playable coverage pack: official MIT core art, MIT reuse/derive for matching addon IDs, and remake-aligned category placeholders elsewhere. Players should load their remake pack client-side for full art; ARR packs stay blocked from this repo.
+Playable coverage pack: SF4 CC base textures where mapped, official MIT + MIT reuse/derive elsewhere, and remake-aligned category placeholders for the rest. ARR packs stay blocked from this repo.
