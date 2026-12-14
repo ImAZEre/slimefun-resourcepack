@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "galactifun:misc/launch_pad_floor"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "galactifun:block/environmental_forcefield_generator"
+    }
+  }
+}

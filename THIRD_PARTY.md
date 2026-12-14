@@ -20,7 +20,7 @@ Do **not** vendor these without explicit permission from the authors:
 
 | Source | Link | Why excluded |
 | --- | --- | --- |
-| **To Infinity** | [modrinth.com/resourcepack/to-infinity](https://modrinth.com/resourcepack/to-infinity) | ARR (Racingsky) — InfinityExpansion / high-tier fantasy art |
+| **To Infinity** | [modrinth.com/resourcepack/to-infinity](https://modrinth.com/resourcepack/to-infinity) | ARR (Racingsky) — InfinityExpansion / high-tier fantasy art; also the only pack that lists **Galactifun** overlays — **not vendored** |
 | **EpicTech: Slimefun Chronicles** | [CurseForge EpicTech](https://www.curseforge.com/minecraft/texture-packs/epictech-slimefun-chronicles) | ARR (MechanicalOdyssey) — machine/CIT art |
 | **xMikux Slimefun Resourcepack / 1.21.5+ remake** | [github.com/xMikux/Slimefun-Resourcepack](https://github.com/xMikux/Slimefun-Resourcepack) | Author warns most textures retain original authors' rights — **client-side only** |
 | **InfinityTextures OptiFine** | [Mooy1/InfinityExpansion releases](https://github.com/Mooy1/InfinityExpansion/releases/tag/v1) | No clear redistribution grant found |

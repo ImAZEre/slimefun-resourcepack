@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "galactifun:machines/environmental_forcefield_generator"
+  }
+}

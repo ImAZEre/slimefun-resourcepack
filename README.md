@@ -63,7 +63,7 @@ python3 tools/validate_pack.py
 | Source | License | Status |
 | --- | --- | --- |
 | **SF4** | CC BY-SA 4.0 | **Vendored as Bound* base** (mapped; no CIT runtime) |
-| **To Infinity** | ARR | Blocked — client optional; not in this repo |
+| **To Infinity** | ARR | Blocked — client optional; not in this repo (includes Galactifun overlays) |
 | **EpicTech: Slimefun Chronicles** | ARR | Blocked — client optional; not in this repo |
 | **xMikux / Infinity OptiFine / 1.21.5+ remake** | Mixed / ARR | Blocked — install client-side for art; see `THIRD_PARTY.md` |
 | **Official Slimefun Resourcepack** | MIT | Merged (+ addon reuse/derive where IDs match) |
