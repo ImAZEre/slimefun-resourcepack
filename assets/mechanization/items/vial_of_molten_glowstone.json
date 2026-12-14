@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "mechanization:misc/vial_of_molten_glowstone"
+    "model": "mechanization:materials/vial_of_molten_glowstone"
   }
 }

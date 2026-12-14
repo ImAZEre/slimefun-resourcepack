@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "sfcalc:misc/recipe_analyzer"
+    "model": "sfcalc:machines/recipe_analyzer"
   }
 }

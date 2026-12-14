@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:misc/super_fan"
+    "model": "galactifun:machines/super_fan"
   }
 }

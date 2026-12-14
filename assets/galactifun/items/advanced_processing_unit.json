@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:misc/advanced_processing_unit"
+    "model": "galactifun:components/advanced_processing_unit"
   }
 }

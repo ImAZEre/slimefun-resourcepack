@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:misc/chorus_ice_cream"
+    "model": "gastronomicon:materials/chorus_ice_cream"
   }
 }

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "extratools:block/cobblestone_generator"
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "galactifun:misc/oxygen_collector"
+    "all": "galactifun:machines/oxygen_collector"
   }
 }

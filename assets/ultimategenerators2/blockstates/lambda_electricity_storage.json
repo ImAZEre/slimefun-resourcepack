@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "ultimategenerators2:block/lambda_electricity_storage"
+    }
+  }
+}

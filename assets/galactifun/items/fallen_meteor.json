@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:misc/fallen_meteor"
+    "model": "galactifun:materials/fallen_meteor"
   }
 }

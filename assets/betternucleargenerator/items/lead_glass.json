@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "betternucleargenerator:misc/lead_glass"
+    "model": "betternucleargenerator:materials/lead_glass"
   }
 }

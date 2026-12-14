@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:misc/oxygen_canister"
+    "model": "galactifun:tools/oxygen_canister"
   }
 }

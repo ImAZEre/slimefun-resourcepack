@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fnamplifications:materials/fn_gem_upgrader"
+    "model": "fnamplifications:machines/fn_gem_upgrader"
   }
 }

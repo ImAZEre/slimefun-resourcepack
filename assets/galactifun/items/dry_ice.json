@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:misc/dry_ice"
+    "model": "galactifun:materials/dry_ice"
   }
 }

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "galactifun:materials/aluminum_composite_sheet"
+  }
+}

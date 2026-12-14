@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "ultimategenerators2:machines/phi_electricity_storage"
+  }
+}

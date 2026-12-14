@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "fnamplifications:misc/fn_power_xpansion_power_r6"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "galactifun:misc/cooling_unit_1"
+    "all": "galactifun:machines/cooling_unit_1"
   }
 }

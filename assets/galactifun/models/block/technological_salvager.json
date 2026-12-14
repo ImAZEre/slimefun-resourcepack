@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "galactifun:misc/technological_salvager"
+    "all": "galactifun:machines/technological_salvager"
   }
 }

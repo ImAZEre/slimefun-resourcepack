@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "galactifun:misc/stargate_ring"
+    "all": "galactifun:machines/stargate_ring"
   }
 }

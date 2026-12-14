@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:misc/lunar_glass"
+    "model": "galactifun:materials/lunar_glass"
   }
 }

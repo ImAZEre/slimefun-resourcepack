@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "galactifun:misc/ion_disperser_2"
+    "all": "galactifun:machines/ion_disperser_2"
   }
 }

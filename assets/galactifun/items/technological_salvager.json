@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:misc/technological_salvager"
+    "model": "galactifun:machines/technological_salvager"
   }
 }

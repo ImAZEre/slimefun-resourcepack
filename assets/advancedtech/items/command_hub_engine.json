@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "advancedtech:misc/command_hub_engine"
+    "model": "advancedtech:tools/command_hub_engine"
   }
 }

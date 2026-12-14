@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:misc/electrolyzer"
+    "model": "galactifun:machines/electrolyzer"
   }
 }

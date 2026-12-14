@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:misc/enchanted_glistering_melon_slice"
+    "model": "gastronomicon:materials/enchanted_glistering_melon_slice"
   }
 }

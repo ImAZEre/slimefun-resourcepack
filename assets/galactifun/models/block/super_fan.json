@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "galactifun:misc/super_fan"
+    "all": "galactifun:machines/super_fan"
   }
 }

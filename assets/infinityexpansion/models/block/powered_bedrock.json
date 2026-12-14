@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "infinityexpansion:misc/powered_bedrock"
+    "all": "infinityexpansion:materials/powered_bedrock"
   }
 }

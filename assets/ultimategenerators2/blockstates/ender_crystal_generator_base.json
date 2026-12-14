@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "ultimategenerators2:block/ender_crystal_generator_base"
+    }
+  }
+}

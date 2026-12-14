@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:misc/orange_ice_cream"
+    "model": "gastronomicon:materials/orange_ice_cream"
   }
 }

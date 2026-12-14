@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:misc/stargate_controller"
+    "model": "galactifun:machines/stargate_controller"
   }
 }
