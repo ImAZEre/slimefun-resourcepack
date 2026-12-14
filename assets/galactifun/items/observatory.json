@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:misc/observatory"
+    "model": "galactifun:machines/observatory"
   }
 }

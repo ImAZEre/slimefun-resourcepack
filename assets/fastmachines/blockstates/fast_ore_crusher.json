@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "fastmachines:block/fast_ore_crusher"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "ultimategenerators2:block/phi_electricity_storage"
+    }
+  }
+}

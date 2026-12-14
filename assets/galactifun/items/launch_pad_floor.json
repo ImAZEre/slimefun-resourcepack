@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:misc/launch_pad_floor"
+    "model": "galactifun:machines/launch_pad_floor"
   }
 }

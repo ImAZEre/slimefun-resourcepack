@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:misc/oxygen_filler"
+    "model": "galactifun:machines/oxygen_filler"
   }
 }

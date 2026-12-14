@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "fnamplifications:machines/fn_fal_compressor_1"
+  }
+}

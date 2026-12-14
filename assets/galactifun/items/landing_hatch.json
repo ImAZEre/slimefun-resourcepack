@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:misc/landing_hatch"
+    "model": "galactifun:machines/landing_hatch"
   }
 }

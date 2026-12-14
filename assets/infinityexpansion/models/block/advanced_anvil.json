@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "infinityexpansion:misc/advanced_anvil"
+    "all": "infinityexpansion:machines/advanced_anvil"
   }
 }

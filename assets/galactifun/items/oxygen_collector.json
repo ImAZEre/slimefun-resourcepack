@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:misc/oxygen_collector"
+    "model": "galactifun:machines/oxygen_collector"
   }
 }

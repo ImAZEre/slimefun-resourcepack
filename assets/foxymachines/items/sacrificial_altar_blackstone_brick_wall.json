@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "foxymachines:misc/sacrificial_altar_blackstone_brick_wall"
+    "model": "foxymachines:materials/sacrificial_altar_blackstone_brick_wall"
   }
 }

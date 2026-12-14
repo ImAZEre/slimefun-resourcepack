@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "galactifun:misc/assembly_table"
+    "all": "galactifun:machines/assembly_table"
   }
 }

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "galactifun:misc/landing_hatch"
+    "all": "galactifun:machines/landing_hatch"
   }
 }

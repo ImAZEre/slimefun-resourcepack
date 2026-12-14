@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "ultimategenerators2:block/biofuel_generator"
+    }
+  }
+}

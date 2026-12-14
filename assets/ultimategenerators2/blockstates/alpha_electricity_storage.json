@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "ultimategenerators2:block/alpha_electricity_storage"
+    }
+  }
+}

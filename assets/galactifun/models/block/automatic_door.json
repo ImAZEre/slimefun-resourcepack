@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "galactifun:misc/automatic_door"
+    "all": "galactifun:machines/automatic_door"
   }
 }

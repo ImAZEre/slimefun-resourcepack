@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "ultimategenerators2:block/dragon_breath_generator"
+    }
+  }
+}

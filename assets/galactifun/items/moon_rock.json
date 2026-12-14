@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:misc/moon_rock"
+    "model": "galactifun:materials/moon_rock"
   }
 }

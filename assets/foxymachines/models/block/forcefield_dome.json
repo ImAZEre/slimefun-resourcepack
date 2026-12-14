@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "foxymachines:misc/forcefield_dome"
+    "all": "foxymachines:machines/forcefield_dome"
   }
 }

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "ultimategenerators2:block/biomass_extraction_machine"
+    }
+  }
+}

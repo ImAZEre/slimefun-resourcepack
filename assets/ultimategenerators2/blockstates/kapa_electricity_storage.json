@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "ultimategenerators2:block/kapa_electricity_storage"
+    }
+  }
+}

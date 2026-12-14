@@ -419,6 +419,72 @@ def classify(path: str) -> str:
     return "misc"
 
 
+# Vanilla-inspired base colors for CompressionCraft jc_<material>_<tier> families.
+# Original procedural art — not traced from ARR remake packs.
+CC_MATERIAL_COLORS: dict[str, tuple[int, int, int]] = {
+    "cobblestone": (120, 120, 120),
+    "stone": (125, 125, 125),
+    "andesite": (136, 136, 136),
+    "diorite": (188, 188, 188),
+    "granite": (149, 103, 86),
+    "cobbled_deepslate": (70, 70, 80),
+    "deepslate": (70, 70, 80),
+    "flint": (60, 60, 60),
+    "gravel": (136, 126, 126),
+    "dirt": (134, 96, 67),
+    "clay_ball": (160, 166, 179),
+    "clay": (160, 166, 179),
+    "snow_ball": (240, 250, 250),
+    "snow_block": (240, 250, 250),
+    "obsidian": (20, 15, 30),
+    "crying_obsidian": (40, 10, 60),
+    "charcoal": (45, 40, 35),
+    "coal": (30, 30, 30),
+    "coal_block": (25, 25, 25),
+    "iron_nugget": (200, 200, 200),
+    "iron_ingot": (216, 216, 216),
+    "iron_block": (220, 220, 220),
+    "gold_nugget": (230, 200, 60),
+    "gold_ingot": (246, 210, 60),
+    "gold_block": (249, 220, 70),
+    "redstone": (170, 30, 30),
+    "redstone_block": (160, 20, 20),
+    "lapis_lazuli": (40, 80, 180),
+    "lapis_block": (35, 70, 170),
+    "diamond": (90, 220, 220),
+    "diamond_block": (80, 210, 210),
+    "emerald": (40, 200, 90),
+    "emerald_block": (30, 190, 80),
+    "amethyst_shard": (150, 100, 200),
+    "amethyst_block": (140, 90, 190),
+    "small_amethyst_bud": (150, 100, 200),
+    "medium_amethyst_bud": (150, 100, 200),
+    "large_amethyst_bud": (150, 100, 200),
+    "amethyst_cluster": (150, 100, 200),
+    "oak_log": (110, 85, 50),
+    "birch_log": (200, 190, 140),
+    "spruce_log": (80, 60, 40),
+    "dark_oak_log": (55, 40, 25),
+    "jungle_log": (120, 90, 50),
+    "acacia_log": (140, 80, 45),
+    "oak_planks": (162, 130, 78),
+    "birch_planks": (192, 175, 121),
+    "spruce_planks": (114, 84, 48),
+    "dark_oak_planks": (66, 43, 20),
+    "jungle_planks": (160, 115, 60),
+    "acacia_planks": (168, 90, 50),
+}
+
+
+def parse_compressioncraft(path: str) -> tuple[str, int] | None:
+    """Return (material, tier) for jc_<material>_<1-6>, else None."""
+    base = path.rsplit("/", 1)[-1].lower()
+    m = re.fullmatch(r"jc_(.+)_([1-6])", base)
+    if not m:
+        return None
+    return m.group(1), int(m.group(2))
+
+
 def palette_for(namespace: str, path: str) -> tuple[tuple[int, int, int], tuple[int, int, int]]:
     digest = hashlib.sha1(f"{namespace}:{path}".encode()).digest()
     if namespace == "galactifun":
@@ -455,6 +521,30 @@ def palette_for(namespace: str, path: str) -> tuple[tuple[int, int, int], tuple[
         bg, fg = families[key]
         nudge = digest[0] % 24 - 12
         bg = tuple(max(16, min(220, c + nudge)) for c in bg)
+        return bg, fg  # type: ignore[return-value]
+    if namespace == "compressioncraft":
+        low = path.lower()
+        if "decompressor" in low:
+            bg, fg = (55, 70, 90), (200, 230, 255)
+            return bg, fg
+        if "compressor" in low or "compactor" in low or "compression" in low:
+            bg, fg = (70, 70, 80), (220, 200, 120)
+            return bg, fg
+        parsed = parse_compressioncraft(path)
+        if parsed:
+            material, tier = parsed
+            base = CC_MATERIAL_COLORS.get(material)
+            if base is None:
+                # Fallback: hash material name into a muted block color.
+                md = hashlib.sha1(material.encode()).digest()
+                base = (60 + md[0] % 140, 60 + md[1] % 140, 60 + md[2] % 140)
+            # Higher tiers densify / darken — coherent family look.
+            darken = 1.0 - 0.08 * (tier - 1)
+            bg = tuple(max(12, min(240, int(c * darken))) for c in base)
+            fg = tuple(min(255, c + 70) for c in bg)
+            return bg, fg  # type: ignore[return-value]
+        bg = (80 + digest[0] % 60, 80 + digest[1] % 60, 90 + digest[2] % 50)
+        fg = (230, 220, 180)
         return bg, fg  # type: ignore[return-value]
     bg = (40 + digest[0] % 180, 40 + digest[1] % 180, 40 + digest[2] % 180)
     fg = (255 - bg[0], 255 - bg[1], 255 - bg[2])
@@ -570,6 +660,41 @@ def draw_galactifun_silhouette(
     return False
 
 
+def draw_compressioncraft_silhouette(
+    img: Image.Image, path: str, fg: tuple[int, int, int], accent: tuple[int, int, int]
+) -> bool:
+    """Vanilla-inspired compressed block / compressor glyphs + tier badge."""
+    draw = ImageDraw.Draw(img)
+    fga = (*fg, 255)
+    aca = (*accent, 255)
+    low = path.rsplit("/", 1)[-1].lower()
+
+    if "decompressor" in low:
+        draw.rectangle([3, 3, 12, 12], outline=fga, fill=aca)
+        draw.polygon([(5, 6), (11, 6), (8, 11)], fill=fga)
+        return True
+    if "compressor" in low or "compactor" in low:
+        draw.rectangle([3, 3, 12, 12], outline=fga, fill=aca)
+        draw.polygon([(5, 10), (11, 10), (8, 5)], fill=fga)
+        return True
+
+    parsed = parse_compressioncraft(path)
+    if not parsed:
+        return False
+    _material, tier = parsed
+    # Block face with nested compression rings denser by tier.
+    draw.rectangle([2, 2, 13, 13], outline=fga, fill=aca)
+    for i in range(min(tier, 4)):
+        inset = 3 + i
+        if inset >= 7:
+            break
+        draw.rectangle([inset, inset, 15 - inset, 15 - inset], outline=fga)
+    # Speckle overlay suggesting denser matter at higher tiers.
+    for ox, oy in ((4, 5), (9, 4), (6, 9), (10, 10), (5, 11))[: tier + 1]:
+        draw.point((ox, oy), fill=fga)
+    return True
+
+
 def make_placeholder_png(dest: Path, namespace: str, path: str, size: int = 16) -> None:
     dest.parent.mkdir(parents=True, exist_ok=True)
     bg, fg = palette_for(namespace, path)
@@ -580,7 +705,12 @@ def make_placeholder_png(dest: Path, namespace: str, path: str, size: int = 16) 
     draw = ImageDraw.Draw(img)
     draw.rectangle([0, 0, size - 1, size - 1], outline=(*fg, 200))
     category = classify(path)
-    if namespace != "galactifun" or not draw_galactifun_silhouette(img, path, fg, accent):
+    drawn = False
+    if namespace == "galactifun":
+        drawn = draw_galactifun_silhouette(img, path, fg, accent)
+    elif namespace == "compressioncraft":
+        drawn = draw_compressioncraft_silhouette(img, path, fg, accent)
+    if not drawn:
         draw_category_silhouette(img, category, fg, accent)
 
     glyphs = {
@@ -623,7 +753,12 @@ def make_placeholder_png(dest: Path, namespace: str, path: str, size: int = 16) 
         "9": ["010", "101", "011", "001", "110"],
         "_": ["000", "000", "000", "000", "111"],
     }
-    initial = path.rsplit("/", 1)[-1][:1].upper() or "?"
+    # CompressionCraft: corner shows compression tier (1–6). Else first letter.
+    cc = parse_compressioncraft(path) if namespace == "compressioncraft" else None
+    if cc is not None:
+        initial = str(cc[1])
+    else:
+        initial = path.rsplit("/", 1)[-1][:1].upper() or "?"
     pattern = glyphs.get(initial, glyphs["?"])
     ox, oy = 12, 11
     for y, row in enumerate(pattern):
@@ -879,6 +1014,12 @@ def extract_bound_ids(addons_root: Path) -> dict[str, dict[str, str]]:
         r"registerBound(Item|Block|Machine)\(\s*\w+\s*,\s*"
         r"(?:(?:[A-Za-z0-9_]+\.)?item\(\s*|new\s+SlimefunItem\(\s*)?([A-Z0-9_]+)"
     )
+    # Inline literals: registerBound*(items, new SlimefunItem(id("path"), …))
+    # Used heavily by CompressionCraft upstream catalog ports.
+    bound_literal_pat = re.compile(
+        r"registerBound(Item|Block|Machine)\(\s*\w+\s*,\s*new\s+SlimefunItem\(\s*"
+        r"(?:[A-Za-z0-9_]+\.)?id\(\s*\"([a-z0-9_./-]+)\"\s*\)"
+    )
     reg_item_pat = re.compile(
         r"register(?:Item|Block|Machine)\(\s*\w+\s*,\s*\w+\s*,\s*([A-Z0-9_]+)\s*,"
     )
@@ -907,6 +1048,11 @@ def extract_bound_ids(addons_root: Path) -> dict[str, dict[str, str]]:
             path = fields.get(field)
             if not path:
                 continue
+            if path.startswith(("guide_", "research_", "group_")):
+                continue
+            result[ns][path] = kind.lower()
+
+        for kind, path in bound_literal_pat.findall(text):
             if path.startswith(("guide_", "research_", "group_")):
                 continue
             result[ns][path] = kind.lower()
@@ -1110,9 +1256,37 @@ def main() -> None:
     for path, kind in sorted(core.items()):
         # Official MIT models already emitted flat ids under items/<id>.json — skip
         # duplicate asset write, but keep the Bound* id in core_registered / covered.
+        # Still emit cube blockstates when the Bound* kind is placeable.
         if path in official_item_set and (
             assets / "slimefun" / "items" / f"{path}.json"
         ).is_file():
+            if kind in ("block", "machine"):
+                item_def = json.loads(
+                    (assets / "slimefun" / "items" / f"{path}.json").read_text(
+                        encoding="utf-8"
+                    )
+                )
+                model_ref = item_def["model"]["model"]
+                mns, mpath = model_ref.split(":", 1)
+                model_file = assets / mns / "models" / f"{mpath}.json"
+                tex_rel = f"item/{path}"
+                tex_ns = "slimefun"
+                if model_file.is_file():
+                    mdata = json.loads(model_file.read_text(encoding="utf-8"))
+                    layer = mdata.get("textures", {}).get("layer0", "")
+                    if ":" in layer:
+                        tex_ns, tex_rel = layer.split(":", 1)
+                write_json(
+                    assets / "slimefun" / "models" / "block" / f"{path}.json",
+                    {
+                        "parent": "minecraft:block/cube_all",
+                        "textures": {"all": f"{tex_ns}:{tex_rel}"},
+                    },
+                )
+                write_json(
+                    assets / "slimefun" / "blockstates" / f"{path}.json",
+                    {"variants": {"": {"model": f"slimefun:block/{path}"}}},
+                )
             continue
         asset_ns, texture_rel, model_rel = resolve_remake_layout(
             "slimefun", path, remake_index
@@ -1344,6 +1518,54 @@ def main() -> None:
             spec.loader.exec_module(mod)
             print("Re-applying vendored SF4 base textures…")
             mod.reapply_from_vendor()
+
+        # Merge SF4 mapping stats into inventory (kept across regenerations).
+        mapping_path = REPO_ROOT / "generated" / "sf4_mapping.json"
+        if mapping_path.is_file():
+            mapping = json.loads(mapping_path.read_text(encoding="utf-8"))
+            by_ns: dict[str, int] = defaultdict(int)
+            mapped_bounds = set()
+            for entry in mapping.get("mapped", []):
+                bound = entry.get("bound", "")
+                if ":" in bound:
+                    by_ns[bound.split(":", 1)[0]] += 1
+                    mapped_bounds.add(bound)
+            covered_ids = {
+                ln.strip()
+                for ln in (REPO_ROOT / "generated" / "covered-ids.txt")
+                .read_text(encoding="utf-8")
+                .splitlines()
+                if ln.strip()
+            }
+            still_after = sorted(covered_ids - mapped_bounds)
+            mapping["still_placeholder_bound_ids"] = len(still_after)
+            mapping["still_placeholder_sample"] = still_after[:50]
+            mapping_path.write_text(json.dumps(mapping, indent=2) + "\n", encoding="utf-8")
+
+            slim["sf4"] = {
+                "license": mapping.get("license", "CC-BY-SA-4.0"),
+                "modrinth": mapping.get("modrinth", "https://modrinth.com/resourcepack/sf4"),
+                "mapped_bound_ids": mapping.get("mapped_bound_ids", len(mapped_bounds)),
+                "by_namespace": dict(sorted(by_ns.items())),
+                "note": (
+                    "SF4 CIT textures vendored as Bound* base art; OptiFine not "
+                    "required. See ATTRIBUTION.md and generated/sf4_mapping.json."
+                ),
+            }
+            slim["counts"]["sf4_mapped_bound_ids"] = slim["sf4"]["mapped_bound_ids"]
+            slim["counts"]["sf4_cit_entries"] = mapping.get("sf4_cit_entries", 0)
+            slim["counts"]["sf4_unmatched"] = mapping.get("unmatched_sf4", 0)
+            slim["counts"]["still_placeholder_after_sf4"] = len(still_after)
+            slim["placeholder_policy"] = (
+                "Bound* IDs use SF4 (CC BY-SA 4.0) base textures when a CIT "
+                "slimefun_item maps to a NeoForge path (vendor/sf4/mapped + "
+                "tools/apply_sf4_base.py). Remaining ids without SF4 use Official "
+                "Slimefun Resourcepack (MIT) reuse/derive when possible, else "
+                "original procedural 16x16 category placeholders (addon families "
+                "such as Galactifun / CompressionCraft get coherent palettes). "
+                "ARR remake packs are not vendored — see arr_blocked_item_ids."
+            )
+            out.write_text(json.dumps(slim, indent=2) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

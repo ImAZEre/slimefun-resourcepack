@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:misc/stargate_ring"
+    "model": "galactifun:machines/stargate_ring"
   }
 }

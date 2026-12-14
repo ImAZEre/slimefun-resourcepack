@@ -5,7 +5,7 @@ Do **not** vendor or invent lookalike textures from ARR Spigot resource packs.
 
 ## Sources (not redistributed)
 
-- **to_infinity**: ARR (Racingsky) — https://modrinth.com/resourcepack/to-infinity — InfinityExpansion / high-tier fantasy art not vendored
+- **to_infinity**: ARR (Racingsky) — https://modrinth.com/resourcepack/to-infinity — InfinityExpansion / high-tier fantasy art and Galactifun machine overlays not vendored (ARR)
 - **epictech**: ARR (MechanicalOdyssey) — https://www.curseforge.com/minecraft/texture-packs/epictech-slimefun-chronicles — Machine/CIT EpicTech art not vendored
 - **xmikux_slimefun_resourcepack**: Mixed / third-party ARR textures (author warning) — https://github.com/xMikux/Slimefun-Resourcepack — Not vendored; remix pack warns most textures retain original authors' rights
 - **infinity_textures_optifine**: Unclear / no redistribution grant found — https://github.com/Mooy1/InfinityExpansion/releases/tag/v1 — InfinityExpansion OptiFine pack not vendored without explicit rights

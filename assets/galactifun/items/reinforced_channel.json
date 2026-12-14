@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "galactifun:misc/reinforced_channel"
+    "model": "galactifun:materials/reinforced_channel"
   }
 }

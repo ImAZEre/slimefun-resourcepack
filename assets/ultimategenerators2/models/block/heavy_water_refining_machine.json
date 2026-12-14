@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "ultimategenerators2:machines/heavy_water_refining_machine"
+  }
+}

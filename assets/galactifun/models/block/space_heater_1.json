@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "galactifun:misc/space_heater_1"
+    "all": "galactifun:machines/space_heater_1"
   }
 }

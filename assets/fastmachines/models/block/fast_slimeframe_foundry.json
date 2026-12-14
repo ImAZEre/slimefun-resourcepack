@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "fastmachines:misc/fast_slimeframe_foundry"
+  }
+}

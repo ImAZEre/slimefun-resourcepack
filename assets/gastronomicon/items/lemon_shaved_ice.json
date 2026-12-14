@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "gastronomicon:misc/lemon_shaved_ice"
+    "model": "gastronomicon:materials/lemon_shaved_ice"
   }
 }
