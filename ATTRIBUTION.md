@@ -20,3 +20,13 @@ This pack vendors selected textures from **SF4** as Bound* base art (no OptiFine
 ## Official Slimefun Resourcepack (MIT)
 
 See `THIRD_PARTY.md` and `licenses/OFFICIAL_SLIMEFUN_RESOURCEPACK_MIT.txt`.
+
+## Galactifun textures (original procedural)
+
+| Field | Value |
+| --- | --- |
+| Upstream addon | [Slimefun-Addon-Community/Galactifun](https://github.com/Slimefun-Addon-Community/Galactifun) (**GPL-3.0** code; **no PNG resource pack** in-repo or linked) |
+| Candidate remake art | [To Infinity](https://modrinth.com/resourcepack/to-infinity) lists Galactifun machine overlays — **ARR**, blocked from this repo |
+| SF4 / official MIT | No Galactifun CIT/texture matches found |
+| Decision | **Do not vendor** ARR/unclear art. Ship **original procedural 16×16** textures under `assets/galactifun/` (space-themed palettes + silhouettes), mapped to NeoForge Bound* IDs for Minecraft **26.3** |
+| Generator | `tools/generate_pack.py` + `tools/refresh_galactifun.py` |

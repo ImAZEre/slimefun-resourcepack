@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "galactifun:materials/broken_solar_panel_relic"
+  }
+}

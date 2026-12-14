@@ -263,6 +263,7 @@ CATEGORY_RULES: list[tuple[str, tuple[str, ...]]] = [
             "furnace",
             "fabricator",
             "assembler",
+            "assembly",
             "extractor",
             "refinery",
             "centrifuge",
@@ -280,6 +281,24 @@ CATEGORY_RULES: list[tuple[str, tuple[str, ...]]] = [
             "charger",
             "enchanter",
             "forge",
+            "stargate",
+            "launch_pad",
+            "observatory",
+            "analyzer",
+            "cooling_unit",
+            "space_heater",
+            "ion_disperser",
+            "oxygen_sealer",
+            "oxygen_filler",
+            "oxygen_collector",
+            "landing_hatch",
+            "super_fan",
+            "automatic_door",
+            "forcefield",
+            "salvager",
+            "anvil",
+            "electrolyzer",
+            "upgrader",
         ),
     ),
     ("armor", ("helmet", "chestplate", "leggings", "boots", "armor", "suit", "goggles", "crown")),
@@ -302,14 +321,19 @@ CATEGORY_RULES: list[tuple[str, tuple[str, ...]]] = [
             "multimeter",
             "shield",
             "scoop",
+            "rocket",
+            "engine",
+            "nozzle",
+            "nose_cone",
+            "canister",
         ),
     ),
     ("singularity", ("singularity",)),
-    ("ingot", ("ingot", "alloy", "plate", "nugget", "gear", "rod")),
-    ("dust", ("dust", "powder", "chunk", "ore", "pellet", "scrap", "raw")),
-    ("circuit", ("circuit", "chip", "board", "cpu", "memory", "processor", "card")),
-    ("fluid", ("bucket", "cell", "tank", "coolant", "fuel", "oil", "vial", "fluid")),
-    ("gem", ("gem", "crystal", "diamond", "emerald", "shard", "pearl", "panel")),
+    ("ingot", ("ingot", "alloy", "plate", "nugget", "gear", "rod", "sheet", "foil", "channel")),
+    ("dust", ("dust", "powder", "chunk", "ore", "pellet", "scrap", "raw", "rock", "stone", "meteor")),
+    ("circuit", ("circuit", "chip", "board", "cpu", "memory", "processor", "card", "processing_unit")),
+    ("fluid", ("bucket", "cell", "tank", "coolant", "fuel", "oil", "vial", "fluid", "atmospheric_gas", "gas_")),
+    ("gem", ("gem", "crystal", "diamond", "emerald", "shard", "pearl", "panel", "laserite", "ice", "glass")),
 ]
 
 
@@ -397,6 +421,41 @@ def classify(path: str) -> str:
 
 def palette_for(namespace: str, path: str) -> tuple[tuple[int, int, int], tuple[int, int, int]]:
     digest = hashlib.sha1(f"{namespace}:{path}".encode()).digest()
+    if namespace == "galactifun":
+        # Cool space palette (slate / cyan / ember) — original, not remake-derived.
+        families = {
+            "suit": ((36, 48, 72), (180, 220, 255)),
+            "rocket": ((48, 42, 58), (255, 170, 90)),
+            "stargate": ((28, 34, 64), (120, 220, 255)),
+            "launch": ((52, 56, 64), (220, 200, 120)),
+            "gas": ((40, 70, 90), (140, 230, 200)),
+            "planet": ((90, 70, 55), (210, 190, 160)),
+            "machine": ((42, 48, 62), (150, 200, 255)),
+            "relic": ((70, 55, 40), (230, 190, 110)),
+        }
+        key = "machine"
+        low = path.lower()
+        if "suit" in low:
+            key = "suit"
+        elif "rocket" in low or "engine" in low or "nose_cone" in low:
+            key = "rocket"
+        elif "stargate" in low:
+            key = "stargate"
+        elif "launch_pad" in low:
+            key = "launch"
+        elif "gas" in low or low.startswith("atmospheric_") or "methane" in low:
+            key = "gas"
+        elif any(
+            s in low
+            for s in ("moon", "mars", "dust", "rock", "ice", "meteor", "vent", "sulfur")
+        ):
+            key = "planet"
+        elif "relic" in low:
+            key = "relic"
+        bg, fg = families[key]
+        nudge = digest[0] % 24 - 12
+        bg = tuple(max(16, min(220, c + nudge)) for c in bg)
+        return bg, fg  # type: ignore[return-value]
     bg = (40 + digest[0] % 180, 40 + digest[1] % 180, 40 + digest[2] % 180)
     fg = (255 - bg[0], 255 - bg[1], 255 - bg[2])
     return bg, fg
@@ -430,6 +489,8 @@ def draw_category_silhouette(
         draw.polygon([(4, 5), (7, 3), (8, 3), (11, 5), (11, 8), (8, 10), (7, 10), (4, 8)], outline=fga)
         draw.rectangle([5, 6, 10, 8], fill=aca)
     elif category == "tool":
+        # Rocket / thruster silhouette when path hints are rocket-like is drawn
+        # by callers via category; default remains a handheld tool.
         draw.line([(4, 12), (10, 4)], fill=fga, width=2)
         draw.polygon([(9, 3), (12, 3), (12, 6)], fill=aca)
     elif category == "ingot":
@@ -456,6 +517,59 @@ def draw_category_silhouette(
         draw.line([(11, 4), (4, 11)], fill=fga)
 
 
+def draw_galactifun_silhouette(
+    img: Image.Image, path: str, fg: tuple[int, int, int], accent: tuple[int, int, int]
+) -> bool:
+    """Original Galactifun-specific glyphs (rockets, gate, suit, pad). Returns True if drawn."""
+    draw = ImageDraw.Draw(img)
+    fga = (*fg, 255)
+    aca = (*accent, 255)
+    low = path.lower()
+
+    if "rocket_tier" in low or low in {"ion_rocket"}:
+        draw.polygon([(8, 2), (11, 7), (11, 12), (5, 12), (5, 7)], fill=aca, outline=fga)
+        draw.rectangle([6, 12, 7, 14], fill=fga)
+        draw.rectangle([9, 12, 10, 14], fill=fga)
+        draw.point((8, 5), fill=fga)
+        return True
+    if "rocket_engine" in low or low == "ion_engine" or "spark_plug" in low:
+        draw.rectangle([5, 3, 10, 9], outline=fga, fill=aca)
+        draw.polygon([(5, 9), (10, 9), (12, 14), (3, 14)], fill=fga)
+        return True
+    if "stargate" in low:
+        draw.ellipse([2, 2, 13, 13], outline=fga)
+        draw.ellipse([5, 5, 10, 10], outline=aca)
+        draw.rectangle([7, 1, 8, 3], fill=fga)
+        return True
+    if "launch_pad" in low:
+        draw.rectangle([2, 11, 13, 14], fill=aca, outline=fga)
+        draw.rectangle([5, 5, 10, 11], outline=fga, fill=aca)
+        draw.rectangle([7, 2, 8, 5], fill=fga)
+        return True
+    if "space_suit" in low:
+        if "helmet" in low:
+            draw.ellipse([3, 3, 12, 12], outline=fga, fill=aca)
+            draw.rectangle([5, 6, 10, 9], fill=fga)
+        elif "chest" in low:
+            draw.rectangle([4, 3, 11, 12], outline=fga, fill=aca)
+            draw.rectangle([6, 5, 9, 8], fill=fga)
+        elif "pants" in low or "leggings" in low:
+            draw.rectangle([4, 3, 11, 8], outline=fga, fill=aca)
+            draw.rectangle([4, 8, 6, 14], fill=fga)
+            draw.rectangle([9, 8, 11, 14], fill=fga)
+        elif "boots" in low:
+            draw.rectangle([3, 8, 7, 13], fill=aca, outline=fga)
+            draw.rectangle([8, 8, 12, 13], fill=aca, outline=fga)
+        else:
+            draw.rectangle([4, 3, 11, 12], outline=fga, fill=aca)
+        return True
+    if "atmospheric_gas" in low or low.endswith("_gas"):
+        draw.polygon([(5, 2), (10, 2), (12, 5), (12, 13), (3, 13), (3, 5)], outline=fga)
+        draw.rectangle([4, 7, 11, 12], fill=aca)
+        return True
+    return False
+
+
 def make_placeholder_png(dest: Path, namespace: str, path: str, size: int = 16) -> None:
     dest.parent.mkdir(parents=True, exist_ok=True)
     bg, fg = palette_for(namespace, path)
@@ -466,7 +580,8 @@ def make_placeholder_png(dest: Path, namespace: str, path: str, size: int = 16) 
     draw = ImageDraw.Draw(img)
     draw.rectangle([0, 0, size - 1, size - 1], outline=(*fg, 200))
     category = classify(path)
-    draw_category_silhouette(img, category, fg, accent)
+    if namespace != "galactifun" or not draw_galactifun_silhouette(img, path, fg, accent):
+        draw_category_silhouette(img, category, fg, accent)
 
     glyphs = {
         "A": ["010", "101", "111", "101", "101"],
@@ -759,12 +874,19 @@ def extract_bound_ids(addons_root: Path) -> dict[str, dict[str, str]]:
         r"public\s+static\s+final\s+SlimefunItemId\s+([A-Z0-9_]+)\s*=\s*"
         r"(?:[A-Za-z0-9_]+\.)?id\(\s*\"([a-z0-9_./-]+)\"\s*\)"
     )
+    # Direct calls: registerBound*(items, FIELD) | item(FIELD) | new SlimefunItem(FIELD)
     bound_pat = re.compile(
         r"registerBound(Item|Block|Machine)\(\s*\w+\s*,\s*"
-        r"(?:(?:[A-Za-z0-9_]+\.)?item\(\s*)?([A-Z0-9_]+)"
+        r"(?:(?:[A-Za-z0-9_]+\.)?item\(\s*|new\s+SlimefunItem\(\s*)?([A-Z0-9_]+)"
     )
     reg_item_pat = re.compile(
         r"register(?:Item|Block|Machine)\(\s*\w+\s*,\s*\w+\s*,\s*([A-Z0-9_]+)\s*,"
+    )
+    # Helpers like Galactifun registerBlock(...) { bridge.registerBoundMachine(...); }
+    helper_kind_pat = re.compile(
+        r"static\s+void\s+(register(?:Item|Block|Machine))\s*\([^)]*\)\s*\{"
+        r".{0,500}?registerBound(Item|Block|Machine)",
+        re.S,
     )
 
     for p in addons_root.rglob("*.java"):
@@ -777,6 +899,10 @@ def extract_bound_ids(addons_root: Path) -> dict[str, dict[str, str]]:
         text = p.read_text(errors="ignore")
         fields: dict[str, str] = dict(field_pat.findall(text))
 
+        helper_kinds = {
+            name: kind.lower() for name, kind in helper_kind_pat.findall(text)
+        }
+
         for kind, field in bound_pat.findall(text):
             path = fields.get(field)
             if not path:
@@ -784,6 +910,17 @@ def extract_bound_ids(addons_root: Path) -> dict[str, dict[str, str]]:
             if path.startswith(("guide_", "research_", "group_")):
                 continue
             result[ns][path] = kind.lower()
+
+        for helper, kind in helper_kinds.items():
+            call_pat = re.compile(
+                rf"{re.escape(helper)}\(\s*\w+\s*,\s*\w+\s*,\s*([A-Z0-9_]+)\s*,",
+                re.S,
+            )
+            for field in call_pat.findall(text):
+                path = fields.get(field)
+                if not path or path.startswith(("guide_", "research_", "group_")):
+                    continue
+                result[ns][path] = kind
 
         for field in reg_item_pat.findall(text):
             path = fields.get(field)
@@ -805,11 +942,15 @@ def extract_bound_ids(addons_root: Path) -> dict[str, dict[str, str]]:
             "Generators.java",
             "Gear.java",
             "Blocks.java",
+            "RocketsAndSuits.java",
+            "Gases.java",
+            "Relics.java",
         }:
             has_register = (
                 "registerBound" in text
                 or "registerItem(" in text
                 or "registerMachine(" in text
+                or "registerBlock(" in text
             )
             if has_register or "public static void register" in text:
                 for field, path in fields.items():
@@ -904,7 +1045,10 @@ def main() -> None:
             "to_infinity": {
                 "license": "ARR (Racingsky)",
                 "link": "https://modrinth.com/resourcepack/to-infinity",
-                "impact": "InfinityExpansion / high-tier fantasy art not vendored",
+                "impact": (
+                    "InfinityExpansion / high-tier fantasy art and Galactifun "
+                    "machine overlays not vendored (ARR)"
+                ),
             },
             "epictech": {
                 "license": "ARR (MechanicalOdyssey)",
